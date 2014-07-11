@@ -52,12 +52,6 @@
         2. [Comments](#2102-comments)
         3. [Old Code and Commented-out Code](#2103-old-code-and-commented-out-code)
         4. [Temporary Code](#2104-temporary-code)
-3. [Ruby Coding Standards](#3-ruby-coding-standards)
-    1. [Project Layout](#31-project-layout)
-    2. [Naming](#32-naming)
-    3. [Unit Tests](#33-unit-tests)
-    4. [Indentation and Wrapping](#34-ndentation-and-wrapping)
-    5. [Comments](#35-comments)
 
 ## 1. Introduction
 The purpose of NREL's coding standard is to manage the complexity of the programming languages used in OpenStudio development while maintaining access to powerful features. The coding standard will help existing developers, new team members, and subcontractors work together in a cohesive team to create high quality software. Requiring the use of certain language features while prohibiting or restricting the use of others is one aspect of a coding standard. The other aspect is enforcing common idioms, styles, and conventions to help developers understand each other's code.
@@ -803,35 +797,3 @@ There are times when a developer needs to put temporary code into the project. F
 ```
 
 If START/END does not make sense or is not practical for the temporary code block, at least the TEMPCODE markup.
-
-## 3. Ruby Coding Standards
-The Ruby bindings to OpenStudio include a mix of compiled Swig generated extensions, pure Ruby libraries, unit tests of both the extensions and Ruby libraries, and example scripts to help users get started. These elements are packaged together and included in the OpenStudio installer. Centralizing all OpenStudio functionality to a single install location allows user scripts to reference the OpenStudio API in a standard way across computers and projects. Users reference the OpenStudio API from project specific scripts that are out of the scope of the OpenStudio project. However, as user scripts become more developed and mature we encourage them to be added back into the official OpenStudio distribution either as example scripts (low complexity) or pure Ruby libraries (higher complexity). Ruby-only functionality that is widely used will be ported to C++ so it can be available in bindings to other languages as well as the core C++ tools. The Ruby coding standards generally follow the C++ standards. In this chapter we only describe points of departure or clarify places where the C++ coding standards conflict with normal Ruby conventions.
-
-### 3.1. Project Layout
-The following name conventions are in place for Ruby files:
-
-1. Ruby file extension - .rb
-2. Directory names - lowercase
-3. File names (other than openstudio.rb) - UpperCamelCase
-4. Ruby unit tests extension - *_Test.rb
-
-To limit complexity of Ruby include paths, all Ruby tests and scripts are assumed to be part of the OpenStudio library, that the `lib` directory is in the user's Ruby path, and that all required shared libraries are in the system's path (this is achieved during the `require 'openstudio'` call). Therefore, all Ruby scripts and libraries should refer to each other relative to the `lib` directory.
-
-### 3.2. Naming
-The top level module for OpenStudio code is `OpenStudio`. Sub modules are also used and follow the C++ namespaces for Swig extensions. Other conventions are:
-- Classes are upper camel case, e.g. `DetailedGeometry`
-- Member functions and local variables are lower camel case, e.g. `addVertex()` and `timeOfDay`
-- Enumerations as well as the enumerated items are upper camel case, e.g. `enum Items{SmallItem, BigItem}` not `enum Items{smallItem, bigItem}`
-- Unit test cases are upper camel case and post-fixed with `_Test`, individual tests are upper camel cased and prefixed by `test_`. The idea is that test cases be easily recognizable in standard output when running a large number of tests, use `_` to indicate spaces for greater readability.
-
-### 3.3. Unit Tests
-We assume that C++ portions of OpenStudio are sufficiently tested using the C++ unit tests. Therefore, we do not require that all tests be duplicated for Ruby. However, we do encourage some testing of the Ruby extensions, particularly in areas where Swig does something novel to the exported classes (e.g. changes a name, maps types, etc). Pure Ruby libraries should be tested completely in Ruby. These tests are then ported to C++ unit tests when the functionality is added to the C++ code base.
-
-### 3.4. Indentation and Wrapping
-We standardize on the following formatting conventions to improve code readability:
-
-1. Wrap lines at 100 columns. If a line needs to be split, then the split should occur at some functional location (e.g., before/after the operator) and not just after the 100<sup>th</sup> character.
-2. Tab character is two spaces
-
-### 3.5. Comments
-Documentation is an important part of any source code. Even the most well written code is hard to understand or maintain if it is not properly commented. Comments should be made in RDoc format for documentation generation. The developer is encouraged to insert as many comments as needed to explain the code, not just the minimum required.

@@ -9,9 +9,9 @@
 * [[Using OpenStudio with Git and GitHub]]
 * [[Configuring OpenStudio Build Environments]]
 * [[Suggested Visual Studio 2013 Configuration]]
-* [C++ Coding Standards](Cpp-Coding-Standards)
+* [C++ Coding Standards](Cpp-Coding-Standards) (Under development)
 
 ### Additional Documentation
 * [[Measure Writing Guide]]
-* [[Ruby Coding Standards]]
+* [[Ruby Coding Standards]] (Under development)
 * [[EnergyPlus Version Change]]
