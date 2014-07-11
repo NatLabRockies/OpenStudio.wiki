@@ -9,7 +9,7 @@
 * [[Using OpenStudio with Git and GitHub]]
 * [[Configuring OpenStudio Build Environments]]
 * [[Suggested Visual Studio 2013 Configuration]]
-* [C++ Coding Standards](Cpp-Coding-Standards.md)
+* [C++ Coding Standards](Cpp-Coding-Standards)
 
 ### Additional Documentation
 * [[Measure Writing Guide]]
