@@ -21,7 +21,7 @@
 This is the fastest, most reliable method of getting a working OpenStudio build.  These instructions assume that you have successfully [cloned the OpenStudio repository](Using-OpenStudio-with-Git-and-GitHub#cloning-the-repository-to-your-local-computer) already, and installed [Qt](http://qt-project.org/downloads) (Note that creating a universal mac build will require that you build Qt yourself - follow the instructions below).
 
 ### Windows
-Install Visual Studio 2013, [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.0-win32-x86.exe), and [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/register.cfm?goto=eplus).
+Install Visual Studio 2013, [Visual Studio 2013 Update 2](http://www.microsoft.com/en-us/download/details.aspx?id=42666), [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.0-win32-x86.exe), [Qt](http://qt.mirror.constant.com/archive/qt/5.3/5.3.1/qt-opensource-windows-x86-msvc2013_opengl-5.3.1.exe), and [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/register.cfm?goto=eplus).
 
 Clone the repository, create a build directory, and launch CMake:
 
