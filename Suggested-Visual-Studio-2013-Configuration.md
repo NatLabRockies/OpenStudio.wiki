@@ -16,9 +16,6 @@ The following settings file will automatically configure Visual Studio's C++ for
 
 ## Optional:
 
-#### Line Numbers
-Enable `TOOLS -> Options -> Text Editor -> All Languages -> Line numbers`
-
 #### Close File Shortcut
 In `TOOLS -> Options -> Environment -> Keyboard`, search for the `File.Close` command and add the `Ctrl+W` shortcut in the `Text Editor` context.
 
