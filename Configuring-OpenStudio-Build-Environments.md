@@ -83,8 +83,8 @@ Install [NSIS](http://prdownloads.sourceforge.net/nsis/nsis-2.46-setup.exe?downl
 > _v2.46 tested and working_
 
 ### Windows 7/8.1, Visual Studio 2013
-Install [Boost](http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/boost_1_55_0-msvc-12.0-32.exe/download) to the default directory of `C:\local`
-> _v1.55.0 tested and working_
+Install [Boost](http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/boost_1_55_0-msvc-12.0-32.exe/download)
+> _v1.55.0 build2 tested and working_
 
 Install [Qt](http://download.qt-project.org/official_releases/qt/5.3/5.3.1/qt-opensource-windows-x86-msvc2013_opengl-5.3.1.exe)
 > _v5.3.1 VS2013 OpenGL tested and working_
@@ -95,7 +95,11 @@ Install [Visual Studio 2013 Update 2](http://www.microsoft.com/en-us/download/de
 #### Professional x64
 Follow the previous instructions above to configure the environment for VS2013 Professional.  Within CMake, choose _Visual Studio 12 2013 Win64_ as the generator for the project.
 
-Ensure that you have installed 64-bit Qt.
+Install [Boost](http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/boost_1_55_0-msvc-12.0-64.exe/download)
+> _v1.55.0 build2 x64 tested and working_
+
+Install [Qt](http://download.qt-project.org/official_releases/qt/5.3/5.3.1/qt-opensource-windows-x86-msvc2013_64_opengl-5.3.1.exe)
+> _v5.3.1 VS2013 x64 OpenGL tested and working_
 
 `BUILD_BOOST`, and `BUILD_SWIG` CMake options are _required_ for 64-bit builds, so they should be enabled.  Other options can be chosen like usual.
 
