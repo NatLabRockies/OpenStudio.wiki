@@ -1,4 +1,4 @@
-Tentative Table Of Contents:<br>
+**Tentative Table Of Contents:<br>**
 Purpose<br>
 Life Cycle Cost Parameters<br>
 Utility Rate Tariffs<br>
