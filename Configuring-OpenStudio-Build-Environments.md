@@ -82,41 +82,32 @@ Install [NSIS](http://prdownloads.sourceforge.net/nsis/nsis-2.46-setup.exe?downl
 > _v2.46 tested and working_
 
 ### Windows 7/8.1, Visual Studio 2013
-Install [Boost](http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/boost_1_55_0-msvc-12.0-32.exe/download)
-> _v1.55.0 build2 tested and working_
+
+Install Visual Studio 2013, as well as [Visual Studio 2013 Update 2](http://www.microsoft.com/en-us/download/details.aspx?id=42666)
+
+#### 32-bit
+
+Install [Boost](http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/boost_1_55_0-msvc-12.0-32.exe/download), or use the CMake option `BUILD_BOOST`
+> _Latest v1.55.0 build2 tested and working_
 
 Install [Qt](http://download.qt-project.org/official_releases/qt/5.3/5.3.1/qt-opensource-windows-x86-msvc2013_opengl-5.3.1.exe)
-> _v5.3.1 VS2013 OpenGL tested and working_
+> _Latest v5.3.1 VS2013 OpenGL tested and working_
 
-#### Professional
-Install [Visual Studio 2013 Update 2](http://www.microsoft.com/en-us/download/details.aspx?id=42666)
-
-#### Professional x64
-Follow the previous instructions above to configure the environment for VS2013 Professional.  Within CMake, choose _Visual Studio 12 2013 Win64_ as the generator for the project.
-
+#### 64-bit
 Install [Boost](http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/boost_1_55_0-msvc-12.0-64.exe/download)
 > _v1.55.0 build2 x64 tested and working_
 
 Install [Qt](http://download.qt-project.org/official_releases/qt/5.3/5.3.1/qt-opensource-windows-x86-msvc2013_64_opengl-5.3.1.exe)
 > _v5.3.1 VS2013 x64 OpenGL tested and working_
 
-`BUILD_BOOST`, and `BUILD_SWIG` CMake options are _required_ for 64-bit builds, so they should be enabled.  Other options can be chosen like usual.
-
-#### Express
-Install [Visual C++ 2013 Express](http://www.microsoft.com/en-us/download/details.aspx?id=40787) (all of the optional installs are unnecessary and may be unchecked)
-
-The `MSVC_IS_EXPRESS` CMake option is required and should be enabled.
-
-#### Express x64
-Follow the previous instructions to configure the environment for VS2013 Express.  
-
-Install Windows SDK 8, and then add `C:\Program Files\Microsoft SDKs\Windows\v7.1\Bin;C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\amd64` to the System `Path` variable.
+The `BUILD_SWIG` CMake option is _required_ for 64-bit builds, so it should be enabled.
 
 Within CMake, choose _Visual Studio 12 2013 Win64_ as the generator for the project.
 
-Ensure that you have installed 64-bit Qt.
+#### Express
+Install [Visual Studio Express 2013](http://www.microsoft.com/en-us/download/details.aspx?id=40787) (all of the optional installs are unnecessary and may be unchecked)
 
-The `BUILD_BOOST`, and `BUILD_SWIG` CMake options are _required_ for 64-bit builds, so they should be enabled.  Other options can be chosen like usual.
+Install [Visual Studio 2013 Update 2](http://www.microsoft.com/en-us/download/details.aspx?id=42666)
 
 The `MSVC_IS_EXPRESS` CMake option is required and should be enabled.
 
