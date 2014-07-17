@@ -10,10 +10,9 @@
 - [Windows Configuration](#windows-configuration)
     * [Prerequisites](#prerequisites)
     * [Windows 7/8.1, Visual Studio 2013](#windows-781-visual-studio-2013)
-        - [Professional](#professional)
-        - [Professional x64](#professional-x64)
+        - [32-bit](#32-bit)
+        - [64-bit](#64-bit)
         - [Express](#express)
-        - [Express x64](#express-x64)
 - [Linux Configuration](#linux-configuration)
     * [Ubuntu 14.04 (x86 and x64)](#ubuntu-1404-x86-and-x64)
 - [Mac Configuration](#mac-configuration)
@@ -105,9 +104,7 @@ The `BUILD_SWIG` CMake option is _required_ for 64-bit builds, so it should be e
 Within CMake, choose _Visual Studio 12 2013 Win64_ as the generator for the project.
 
 #### Express
-Install [Visual Studio Express 2013](http://www.microsoft.com/en-us/download/details.aspx?id=40787) (all of the optional installs are unnecessary and may be unchecked)
-
-Install [Visual Studio 2013 Update 2](http://www.microsoft.com/en-us/download/details.aspx?id=42666)
+Install [Visual Studio Express 2013](http://www.microsoft.com/en-us/download/details.aspx?id=40787) (all of the optional installs are unnecessary and may be unchecked), as well as [Visual Studio 2013 Update 2](http://www.microsoft.com/en-us/download/details.aspx?id=42666)
 
 The `MSVC_IS_EXPRESS` CMake option is required and should be enabled.
 
