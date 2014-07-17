@@ -56,10 +56,6 @@ Clone the repository, create a build directory, and launch CMake:
 ### Prerequisites
 Install [msysGit](http://msysgit.github.io/)
 
-Extract [SWIG](http://developer.nrel.gov/downloads/buildings/openstudio/src/swigwin-3.0.2.zip) to `C:\swig`
-Append `C:\swig\swigwin-3.0.2;` to the System `Path` variable
-> _Latest v3.0.2 tested and working_
-
 Install [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.0-win32-x86.exe)
 > _Latest v3.0.0 tested and working_
 
@@ -90,13 +86,19 @@ Install [Boost](http://sourceforge.net/projects/boost/files/boost-binaries/1.55.
 > _Latest v1.55.0 build2 tested and working_
 
 Install [Qt](http://download.qt-project.org/official_releases/qt/5.3/5.3.1/qt-opensource-windows-x86-msvc2013_opengl-5.3.1.exe)
+Append `C:\Qt\Qt5.3.1\5.3\msvc2013_opengl\bin;` to the System `Path` variable
 > _Latest v5.3.1 VS2013 OpenGL tested and working_
+
+Extract [SWIG](http://developer.nrel.gov/downloads/buildings/openstudio/src/swigwin-3.0.2.zip) to `C:\swig`
+Append `C:\swig\swigwin-3.0.2;` to the System `Path` variable
+> _Latest v3.0.2 tested and working_
 
 #### 64-bit
 Install [Boost](http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/boost_1_55_0-msvc-12.0-64.exe/download)
 > _v1.55.0 build2 x64 tested and working_
 
 Install [Qt](http://download.qt-project.org/official_releases/qt/5.3/5.3.1/qt-opensource-windows-x86-msvc2013_64_opengl-5.3.1.exe)
+Append `C:\Qt\Qt5.3.1\5.3\msvc2013_64_opengl\bin;` to the System `Path` variable
 > _v5.3.1 VS2013 x64 OpenGL tested and working_
 
 The `BUILD_SWIG` CMake option is _required_ for 64-bit builds, so it should be enabled.
