@@ -176,7 +176,7 @@ export MACOSX_DEPLOYMENT_TARGET=10.9
 ```
 
 #### For Building Installer Packages
-> Download the [Auxiliary Tools for Xcode - Late July 2012](http://adcdownload.apple.com/Developer_Tools/auxiliary_tools_for_xcode__late_july_2012/xcode44auxtools6938114a.dmg) then drag PackageMaker.app to `/Applications/`
+> Download the Auxiliary Tools for Xcode - Late July 2012 from https://developer.apple.com/downloads/ then drag PackageMaker.app to `/Applications/`
 
 #### For Building Documentation
 Download [Doxygen](http://ftp.stack.nl/pub/users/dimitri/Doxygen-1.8.6.dmg) and drag it to Applications
