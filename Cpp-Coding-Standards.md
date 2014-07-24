@@ -14,7 +14,7 @@
 10. [Portability](#10-portability) 
 
 ## 1. Introduction
-This coding standards documentation provides a starting point and reference for OpenStudio development. The purpose of this coding standard is to help existing developers, new team members, and subcontractors work together in a cohesive team to create high quality software. Requiring the use of certain language features while prohibiting or restricting the use of others is one aspect of this coding standard. The other aspect is enforcing common idioms, styles, and conventions to help developers understand each other's code. 
+This coding standards documentation provides a starting point and reference for OpenStudio development. The purpose of this coding standard is to help existing developers, new team members, and subcontractors work together as a cohesive team to create high quality software. Requiring the use of certain language features while prohibiting or restricting the use of others is one aspect of this coding standard. The other aspect is enforcing common idioms, styles, and conventions to help developers understand each other's code. 
 
 ## 2. General Guidelines
 These guidelines are not hard and fast rules, but rather general suggestions to keep in mind when making design decisions:
@@ -28,6 +28,7 @@ These guidelines are not hard and fast rules, but rather general suggestions to 
 - Use const to signify that a given method is not designed to modify a given class or input parameter, but do not worry about absolute const correctness. Instead use a limited interface to assure that object state remains valid.
 - Document all public classes and functions using Doxygen syntax.
 - Alphabetize long lists for easy searching.
+- Try to fit in.  Adopt the standards and conventions that you see in surrounding code.
 
 ### 3. External Dependencies
 Dependencies impose a significant burden on developers and on the project, therefore decisions to add or update dependencies must be discussed by the entire team. Removing unneeded dependencies is encouraged.  To add a new dependency the following conditions must be met:
