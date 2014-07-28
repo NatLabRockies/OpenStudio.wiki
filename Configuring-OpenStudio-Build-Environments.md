@@ -86,10 +86,12 @@ Install [Boost](http://sourceforge.net/projects/boost/files/boost-binaries/1.55.
 > _Latest v1.55.0 build2 tested and working_
 
 Install [Qt](http://download.qt-project.org/official_releases/qt/5.3/5.3.1/qt-opensource-windows-x86-msvc2013_opengl-5.3.1.exe)
+
 Append `C:\Qt\Qt5.3.1\5.3\msvc2013_opengl\bin;` to the System `Path` variable
 > _Latest v5.3.1 VS2013 OpenGL tested and working_
 
 Extract [SWIG](http://developer.nrel.gov/downloads/buildings/openstudio/src/swigwin-3.0.2.zip) to `C:\swig`
+
 Append `C:\swig\swigwin-3.0.2;` to the System `Path` variable
 > _Latest v3.0.2 tested and working_
 
