@@ -9,14 +9,13 @@
 
 ### 1. Introduction
 
-Our written documentation (currently at https://github.com/NREL/OpenStudio/wiki) is OpenStudio's public face to the world.  In order to project a polished and professional appearance, OpenStudio documentation needs to conform to some common standards.  This document will help OpenStudio team members to write with a common style.  
+Our written documentation, currently at https://github.com/NREL/OpenStudio/wiki, is OpenStudio's public face to the world.  In order to project a polished and professional appearance, OpenStudio documentation needs to conform to some common standards.  This document will help OpenStudio team members to write with a common style.  
 
 ### 2. Editing Process
 
-OpenStudio documentation is written using markdown syntax and is published by committing to the documentation repository (git@github.com:NREL/OpenStudio.wiki.git).  Minor updates to existing documentation may be made by committing directly to the documentation repository.  However, substantial modifications or new material should be reviewed before being published on the main documentation site.  To do this, we follow some of the same procedures that we follow when working on the OpenStudio source code.  Unfortunately, github does not support the same interfaces for branching and merging documentation repositories as it does for source code. Therefore, we have to modify this workflow somewhat for documentation tasks.
+OpenStudio documentation is written using markdown syntax and is published by committing to the main documentation repository , currently at `git@github.com:NREL/OpenStudio.wiki.git`.  Minor updates to existing documentation may be made by committing directly to the documentation repository.  However, substantial modifications or new material should be reviewed before being published on the main documentation site.  To do this, we follow some of the same procedures that we follow when working on the OpenStudio source code.  Unfortunately, github does not support the same interfaces for branching and merging documentation repositories as it does for source code. Therefore, we have to modify this workflow somewhat for documentation tasks.
 
-The first step is to create a fork of the main OpenStudio documentation repository.  To do this, first make a fork of the entire NREL/OpenStudio repository on github by clicking on the Fork button.  This will create a new OpenStudio repository under your github username, e.g. `git@github.com:yourname/OpenStudio.git`.  This will also create a fork of the OpenStudio documentation repository under your github username, e.g. `git@github.com:yourname/OpenStudio.wiki.git`.  Check out this new repository as you would check out any other repository.
-
+The first step (*only needs to be done once!*) is to create a fork of the main OpenStudio documentation repository.  To do this, first make a fork of the entire NREL/OpenStudio repository on github by clicking on the Fork button.  This will create a new OpenStudio repository under your github username, e.g. `git@github.com:yourname/OpenStudio.git`.  This will also create a fork of the OpenStudio documentation repository under your github username, e.g. `git@github.com:yourname/OpenStudio.wiki.git`.  Check out this new repository as you would check out any other repository.
 
 ```
 cd yourname-openstudio-wiki
@@ -43,6 +42,8 @@ When your edits are ready you can synch with the main documentation repository o
 ```
 git push upstream master
 ```
+
+If you are reviewing another team member's repository you can add a remote for their repository, merge their changes into your checkout, and push your changes back to their repository or to the main one when you are done.
 
 ### 3. Writing Style
 
