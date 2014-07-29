@@ -1,4 +1,4 @@
-> [Wiki](Home) ? **Writing Style Guide**
+> [Wiki](Home) ▸ **Writing Style Guide**
 
 ### Contents
 
@@ -15,7 +15,7 @@ Our written documentation (currently at https://github.com/NREL/OpenStudio/wiki)
 
 OpenStudio documentation is written using markdown syntax and is published by committing to the documentation repository (git@github.com:NREL/OpenStudio.wiki.git).  Minor updates to existing documentation may be made by committing directly to the documentation repository.  However, substantial modifications or new material should be reviewed before being published on the main documentation site.  To do this, we follow some of the same procedures that we follow when working on the OpenStudio source code.  Unfortunately, github does not support the same interfaces for branching and merging documentation repositories as it does for source code. Therefore, we have to modify this workflow somewhat for documentation tasks.
 
-The first step is to create a fork of the main OpenStudio documentation repository.  To do this, first make a fork of the entire NREL/OpenStudio repository on github by clicking on the Fork button.  This will create a new OpenStudio repository under your github username, e.g. git@github.com:yourname/OpenStudio.git.  This will also create a fork of the OpenStudio documentation repository under your github username, e.g. git@github.com:yourname/OpenStudio.wiki.git.  Check out this new repository as you would check out any other repository.
+The first step is to create a fork of the main OpenStudio documentation repository.  To do this, first make a fork of the entire NREL/OpenStudio repository on github by clicking on the Fork button.  This will create a new OpenStudio repository under your github username, e.g. `git@github.com:yourname/OpenStudio.git`.  This will also create a fork of the OpenStudio documentation repository under your github username, e.g. `git@github.com:yourname/OpenStudio.wiki.git`.  Check out this new repository as you would check out any other repository.
 
 
 ```
@@ -23,7 +23,7 @@ cd yourname-openstudio-wiki
 git clone git@github.com:yourname/OpenStudio.wiki.git .
 ```
 
-Next you will need to synch your checkout of the wiki with the main OpenStudio documentation repository. To do this, first add the main OpenStudio wiki repository as a remote.  You can give it any name you prefer, here we will use `upstream`.
+Next you will need to synch your checkout of the wiki with the main OpenStudio documentation repository. To do this, first add the main OpenStudio wiki repository as a remote.  You can give the remote any name you prefer, here we will use `upstream`.
 
 ```
 git remote add upstream git@github.com:NREL/OpenStudio.wiki.git
@@ -56,4 +56,8 @@ git push upstream master
 
 ### 4. Formatting
 
-Links to markdown syntax
+Here are some helpful links:
+
+- [Basic syntax] (http://daringfireball.net/projects/markdown/basics)
+- [GitHub Cheatsheet] (https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+- [Gollum Wiki Features] (https://github.com/gollum/gollum/wiki)
