@@ -17,11 +17,32 @@ OpenStudio documentation is written using markdown syntax and is published by co
 
 The first step is to create a fork of the main OpenStudio documentation repository.  To do this, first make a fork of the entire NREL/OpenStudio repository on github by clicking on the Fork button.  This will create a new OpenStudio repository under your github username, e.g. git@github.com:yourname/OpenStudio.git.  This will also create a fork of the OpenStudio documentation repository under your github username, e.g. git@github.com:yourname/OpenStudio.wiki.git.  Check out this new repository as you would check out any other repository.
 
-Next you will need to synch your checkout of the wiki with the main OpenStudio documentation repository. **TODO: git steps**
+
+```
+cd yourname-openstudio-wiki
+git clone git@github.com:yourname/OpenStudio.wiki.git .
+```
+
+Next you will need to synch your checkout of the wiki with the main OpenStudio documentation repository. To do this, first add the main OpenStudio wiki repository as a remote.  You can give it any name you prefer, here we will use `upstream`.
+
+```
+git remote add upstream git@github.com:NREL/OpenStudio.wiki.git
+```
+
+Now fetch the latest changes from the main repository and merge them into your checkout.
+
+```
+git fetch --all
+git merge upstream/master
+```
 
 You can now edit files and commit them to your repository, the pages will appear at https://github.com/yourname/OpenStudio/wiki.  
 
-When your edits are ready you can synch with the main documentation repository to ensure you are up to date and then force push your to the main documentation repository **TODO: git steps**
+When your edits are ready you can synch with the main documentation repository one last time to ensure you are up to date and then force push your to the main documentation repository.
+
+```
+git push upstream master
+```
 
 ### 3. Writing Style
 
