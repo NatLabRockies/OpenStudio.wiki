@@ -10,7 +10,9 @@
 - [Windows Configuration](#windows-configuration)
     * [Prerequisites](#prerequisites)
     * [Windows 7/8.1, Visual Studio 2013](#windows-781-visual-studio-2013)
-        - [Professional](#professional-1)
+        - [32-bit](#32-bit)
+        - [64-bit](#64-bit)
+        - [Express](#express)
 - [Linux Configuration](#linux-configuration)
     * [Ubuntu 14.04 (x86 and x64)](#ubuntu-1404-x86-and-x64)
 - [Mac Configuration](#mac-configuration)
@@ -21,7 +23,9 @@
 This is the fastest, most reliable method of getting a working OpenStudio build.  These instructions assume that you have successfully [cloned the OpenStudio repository](Using-OpenStudio-with-Git-and-GitHub#cloning-the-repository-to-your-local-computer) already, and installed [Qt](http://qt-project.org/downloads) (Note that creating a universal mac build will require that you build Qt yourself - follow the instructions below).
 
 ### Windows
-Install Visual Studio 2013, [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.0-win32-x86.exe), and [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/register.cfm?goto=eplus).
+Install Visual Studio 2013, [Visual Studio 2013 Update 2](http://www.microsoft.com/en-us/download/details.aspx?id=42666), [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.0-win32-x86.exe), [Qt](http://qt.mirror.constant.com/archive/qt/5.3/5.3.1/qt-opensource-windows-x86-msvc2013_opengl-5.3.1.exe), [msysGit](http://msysgit.github.io/), and [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/register.cfm?goto=eplus).
+
+Add `C:\Qt\Qt5.3.1\5.3\msvc2013_opengl\bin` to the System `Path` variable.
 
 Clone the repository, create a build directory, and launch CMake:
 
@@ -52,10 +56,6 @@ Clone the repository, create a build directory, and launch CMake:
 ### Prerequisites
 Install [msysGit](http://msysgit.github.io/)
 
-Extract [SWIG](http://developer.nrel.gov/downloads/buildings/openstudio/src/swigwin-3.0.2.zip) to `C:\swig`
-Append `C:\swig\swigwin-3.0.2;` to the System `Path` variable
-> _Latest v3.0.2 tested and working_
-
 Install [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.0-win32-x86.exe)
 > _Latest v3.0.0 tested and working_
 
@@ -68,10 +68,6 @@ Install [Doxygen](http://ftp.stack.nl/pub/users/dimitri/doxygen-1.8.7-setup.exe)
 Install [Graphviz](http://www.graphviz.org/pub/graphviz/stable/windows/graphviz-2.38.msi)
 > _Latest v2.38 tested and working_
 
-#### For Building C# Bindings
-Install [Sandcastle](http://sandcastle.codeplex.com/releases/view/47665?DownloadId=128770)
-> _Latest v2.6.1062.1 tested and working_
-
 #### For Using Radiance
 Install [Radiance](https://openstudio.nrel.gov/accept/file/1043) using the installer
 > _Latest v4.2a tested and working_
@@ -81,37 +77,38 @@ Install [NSIS](http://prdownloads.sourceforge.net/nsis/nsis-2.46-setup.exe?downl
 > _v2.46 tested and working_
 
 ### Windows 7/8.1, Visual Studio 2013
-Install [Boost](http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/boost_1_55_0-msvc-12.0-32.exe/download) to the default directory of `C:\local`
-> _v1.55.0 tested and working_
 
-Install [Qt](http://download.qt-project.org/official_releases/qt/5.3/5.3.0/qt-opensource-windows-x86-msvc2013_opengl-5.3.0.exe)
-> _v5.3.0 VS2013 OpenGL tested and working_
+Install Visual Studio 2013, as well as [Visual Studio 2013 Update 2](http://www.microsoft.com/en-us/download/details.aspx?id=42666)
 
-#### Professional
-Install [Visual Studio 2013 Update 2](http://www.microsoft.com/en-us/download/details.aspx?id=42666)
+#### 32-bit
 
-#### Professional x64
-Follow the previous instructions above to configure the environment for VS2013 Professional.  Within CMake, choose _Visual Studio 12 2013 Win64_ as the generator for the project.
+Install [Boost](http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/boost_1_55_0-msvc-12.0-32.exe/download), or use the CMake option `BUILD_BOOST`
+> _Latest v1.55.0 build2 tested and working_
 
-Ensure that you have installed 64-bit Qt.
+Install [Qt](http://download.qt-project.org/official_releases/qt/5.3/5.3.1/qt-opensource-windows-x86-msvc2013_opengl-5.3.1.exe)
 
-`BUILD_BOOST`, and `BUILD_SWIG` CMake options are _required_ for 64-bit builds, so they should be enabled.  Other options can be chosen like usual.
+Append `C:\Qt\Qt5.3.1\5.3\msvc2013_opengl\bin;` to the System `Path` variable
+> _Latest v5.3.1 VS2013 OpenGL tested and working_
 
-#### Express
-Install [Visual C++ 2013 Express](http://www.microsoft.com/en-us/download/details.aspx?id=40787) (all of the optional installs are unnecessary and may be unchecked)
+Extract [SWIG](http://developer.nrel.gov/downloads/buildings/openstudio/src/swigwin-3.0.2.zip) to `C:\swig`
 
-The `MSVC_IS_EXPRESS` CMake option is required and should be enabled.
+Append `C:\swig\swigwin-3.0.2;` to the System `Path` variable
+> _Latest v3.0.2 tested and working_
 
-#### Express x64
-Follow the previous instructions to configure the environment for VS2013 Express.  
+#### 64-bit
+Install [Boost](http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/boost_1_55_0-msvc-12.0-64.exe/download)
+> _v1.55.0 build2 x64 tested and working_
 
-Install Windows SDK 8, and then add `C:\Program Files\Microsoft SDKs\Windows\v7.1\Bin;C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\amd64` to the System `Path` variable.
+Install [Qt](http://download.qt-project.org/official_releases/qt/5.3/5.3.1/qt-opensource-windows-x86-msvc2013_64_opengl-5.3.1.exe)
+Append `C:\Qt\Qt5.3.1\5.3\msvc2013_64_opengl\bin;` to the System `Path` variable
+> _v5.3.1 VS2013 x64 OpenGL tested and working_
+
+The `BUILD_SWIG` CMake option is _required_ for 64-bit builds, so it should be enabled.
 
 Within CMake, choose _Visual Studio 12 2013 Win64_ as the generator for the project.
 
-Ensure that you have installed 64-bit Qt.
-
-The `BUILD_BOOST`, and `BUILD_SWIG` CMake options are _required_ for 64-bit builds, so they should be enabled.  Other options can be chosen like usual.
+#### Express
+Install [Visual Studio Express 2013](http://www.microsoft.com/en-us/download/details.aspx?id=40787) (all of the optional installs are unnecessary and may be unchecked), as well as [Visual Studio 2013 Update 2](http://www.microsoft.com/en-us/download/details.aspx?id=42666)
 
 The `MSVC_IS_EXPRESS` CMake option is required and should be enabled.
 

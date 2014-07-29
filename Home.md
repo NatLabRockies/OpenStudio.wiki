@@ -14,4 +14,5 @@
 ### Additional Documentation
 * [[Measure Writing Guide]]
 * [[Ruby Coding Standards]] (Under development)
+* [[OpenStudio Life Cycle Costing Examples]] (Under development) 
 * [[EnergyPlus Version Change]]
