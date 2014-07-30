@@ -20,7 +20,7 @@
     * [OS X 10.9](#os-x-109)
 
 # Using the Superbuild
-This is the fastest, most reliable method of getting a working OpenStudio build.  These instructions assume that you have successfully [cloned the OpenStudio repository](Using-OpenStudio-with-Git-and-GitHub#cloning-the-repository-to-your-local-computer) already, and installed [Qt](http://qt-project.org/downloads) (Note that creating a universal mac build will require that you build Qt yourself - follow the instructions below).
+This is the fastest, most reliable method of getting a working OpenStudio build.  These instructions assume that you have successfully [cloned the OpenStudio repository](Using-OpenStudio-with-Git-and-GitHub#cloning-the-repository-to-your-local-computer) already.
 
 ### Windows
 Install Visual Studio 2013, [Visual Studio 2013 Update 2](http://www.microsoft.com/en-us/download/details.aspx?id=42666), [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.0-win32-x86.exe), [Qt](http://qt.mirror.constant.com/archive/qt/5.3/5.3.1/qt-opensource-windows-x86-msvc2013_opengl-5.3.1.exe), [msysGit](http://msysgit.github.io/), and [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/register.cfm?goto=eplus).
@@ -86,10 +86,12 @@ Install [Boost](http://sourceforge.net/projects/boost/files/boost-binaries/1.55.
 > _Latest v1.55.0 build2 tested and working_
 
 Install [Qt](http://download.qt-project.org/official_releases/qt/5.3/5.3.1/qt-opensource-windows-x86-msvc2013_opengl-5.3.1.exe)
+
 Append `C:\Qt\Qt5.3.1\5.3\msvc2013_opengl\bin;` to the System `Path` variable
 > _Latest v5.3.1 VS2013 OpenGL tested and working_
 
 Extract [SWIG](http://developer.nrel.gov/downloads/buildings/openstudio/src/swigwin-3.0.2.zip) to `C:\swig`
+
 Append `C:\swig\swigwin-3.0.2;` to the System `Path` variable
 > _Latest v3.0.2 tested and working_
 
