@@ -163,6 +163,7 @@ curl -LO http://developer.nrel.gov/downloads/buildings/openstudio/src/swig-3.0.2
 tar -xzf swig-3.0.2.tar.gz
 rm swig-3.0.2.tar.gz
 cd swig-3.0.2
+patch -p1 < ~/openstudio/dependencies/swig_ruby_patch.patch
 ./configure
 make
 sudo make install
@@ -192,9 +193,9 @@ curl -LO http://downloads.sourceforge.net/project/boost/boost/1.55.0/boost_1_55_
 tar -xzf boost_1_55_0.tar.gz
 rm boost_1_55_0.tar.gz
 cd boost_1_55_0
+patch -p1 < ~/openstudio/dependencies/Boost/xcode_51.patch
 sh ./bootstrap.sh
-# *Deprecated*
-sudo ./b2 cxxflags="-stdlib=libstdc++" linkflags="-stdlib=libstdc++" variant=release variant=debug address-model=32_64 architecture=x86 --layout=tagged macosx-version-min=10.9 macosx-version=10.9 --without-python --without-math install --prefix=/usr/local -j2
+sudo ./b2 toolset=clang cxxflags="-arch i386 -arch x86_64 -std=c11 -std=c++11 -stdlib=libc++" linkflags="-arch i386 -arch x86_64 -std=c11 -std=c++11 -stdlib=libc++" variant=debug,release define=BOOST_CHRONO_HEADER_ONLY --layout=tagged --with-filesystem --with-regex --with-program_options --with-system --with-thread --with-date_time --with-log install --prefix=/usr/local -j2
 cd ..
 rm -rf boost_1_55_0
 ```
@@ -205,12 +206,11 @@ curl -LO http://qt.mirror.constant.com/archive/qt/5.3/5.3.1/single/qt-everywhere
 tar -xzf qt-everywhere-opensource-src-5.3.1.tar.gz
 rm qt-everywhere-opensource-src-5.3.1.tar.gz
 cd qt-everywhere-opensource-src-5.3.1
-# *Deprecated*
-./configure -sdk /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.8.sdk -debug-and-release -opensource -openssl -arch x86 -arch x86_64 -qt-sql-sqlite -plugin-sql-sqlite -nomake examples -nomake demos -nomake docs -no-phonon -no-phonon-backend -no-qt3support -confirm-license
+cp -r ~/openstudio/dependencies/qt/macx-clang-32-64 qtbase/mkspecs/
+./configure -v -sdk macosx10.9 -platform macx-clang-32-64 -release -opensource -openssl -no-pch -no-ssse3 -qt-sql-sqlite -plugin-sql-sqlite -skip enginio -no-compile-examples -nomake examples -nomake tests -nomake tools -skip qtmultimedia -confirm-license
 make -j2
 sudo make install
 cd ..
 rm -rf qt-everywhere-opensource-src-5.3.1
-# *Deprecated*
-echo 'export PATH=$PATH:/usr/local/Trolltech/Qt-5.3.1/bin' >> ~/.bash_profile
+echo 'export PATH=$PATH:/usr/local/Qt-5.3.1/bin' >> ~/.bash_profile
 ```
