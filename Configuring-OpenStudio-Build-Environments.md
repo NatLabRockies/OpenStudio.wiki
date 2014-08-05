@@ -23,7 +23,7 @@
 This is the fastest, most reliable method of getting a working OpenStudio build.  These instructions assume that you have successfully [cloned the OpenStudio repository](Using-OpenStudio-with-Git-and-GitHub#cloning-the-repository-to-your-local-computer) already.
 
 ### Windows
-Install Visual Studio 2013, [Visual Studio 2013 Update 2](http://www.microsoft.com/en-us/download/details.aspx?id=42666), [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.0-win32-x86.exe), [Qt](http://qt.mirror.constant.com/archive/qt/5.3/5.3.1/qt-opensource-windows-x86-msvc2013_opengl-5.3.1.exe), [msysGit](http://msysgit.github.io/), and [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/register.cfm?goto=eplus).
+Install Visual Studio 2013, [Visual Studio 2013 Update 3](http://www.microsoft.com/en-us/download/details.aspx?id=43721), [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.1-win32-x86.exe), [Qt](http://qt.mirror.constant.com/archive/qt/5.3/5.3.1/qt-opensource-windows-x86-msvc2013_opengl-5.3.1.exe), [msysGit](http://msysgit.github.io/), and [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/register.cfm?goto=eplus).
 
 Add `C:\Qt\Qt5.3.1\5.3\msvc2013_opengl\bin` to the System `Path` variable.
 
@@ -41,7 +41,7 @@ Clone the repository, create a build directory, and launch CMake:
 [[/images/Configuring-OpenStudio-Build-Environments/cmake.linux.png]]
 
 ### Mac
-Install Xcode, [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.0-Darwin64-universal.dmg), and [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/register.cfm?goto=eplus).
+Install Xcode, [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-universal.dmg), and [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/register.cfm?goto=eplus).
 
 Clone the repository, create a build directory, and launch CMake:
 
@@ -56,8 +56,8 @@ Clone the repository, create a build directory, and launch CMake:
 ### Prerequisites
 Install [msysGit](http://msysgit.github.io/)
 
-Install [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.0-win32-x86.exe)
-> _Latest v3.0.0 tested and working_
+Install [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.1-win32-x86.exe)
+> _Latest v3.0.1 tested and working_
 
 Install [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/register.cfm?goto=eplus)
 
@@ -78,7 +78,7 @@ Install [NSIS](http://prdownloads.sourceforge.net/nsis/nsis-2.46-setup.exe?downl
 
 ### Windows 7/8.1, Visual Studio 2013
 
-Install Visual Studio 2013, as well as [Visual Studio 2013 Update 2](http://www.microsoft.com/en-us/download/details.aspx?id=42666)
+Install Visual Studio 2013, as well as [Visual Studio 2013 Update 3](http://www.microsoft.com/en-us/download/details.aspx?id=43721)
 
 #### 32-bit
 
@@ -108,7 +108,7 @@ The `BUILD_SWIG` CMake option is _required_ for 64-bit builds, so it should be e
 Within CMake, choose _Visual Studio 12 2013 Win64_ as the generator for the project.
 
 #### Express
-Install [Visual Studio Express 2013](http://www.microsoft.com/en-us/download/details.aspx?id=40787) (all of the optional installs are unnecessary and may be unchecked), as well as [Visual Studio 2013 Update 2](http://www.microsoft.com/en-us/download/details.aspx?id=42666)
+Install [Visual Studio Express 2013](http://www.microsoft.com/en-us/download/details.aspx?id=40787) (all of the optional installs are unnecessary and may be unchecked), as well as [Visual Studio 2013 Update 3](http://www.microsoft.com/en-us/download/details.aspx?id=43721)
 
 The `MSVC_IS_EXPRESS` CMake option is required and should be enabled.
 
@@ -144,7 +144,7 @@ rm SetEPlusV810009-lin-64.sh
 ### Prerequisites
 Install [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/register.cfm?goto=eplus)
 
-Install [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.0-Darwin64-universal.dmg) with the option of creating symbolic links in /usr/bin
+Install [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-universal.dmg) with the option of creating symbolic links in /usr/bin
 
 Install Xcode from the App Store
 
