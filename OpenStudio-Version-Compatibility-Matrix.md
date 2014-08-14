@@ -83,3 +83,20 @@ OpenStudio Iteration Builds: http://developer.nrel.gov/downloads/buildings/opens
 | v0.4.2  | 6.0        | 7, 8       | 1.8  |
 | v0.4.1  | 6.0        | 7, 8       | 1.8  |
 | v0.4.0  | 6.0        | 7, 8       | 1.8  |
+
+Legacy OpenStudio SketchUp Plug-in: http://developer.nrel.gov/downloads/buildings/openstudio/legacy-plugin/
+
+| Legacy  | EnergyPlus | SketchUp      | 
+|---------|------------|---------------|
+| v1.0.11 | 8.1        | 8, 2013, 2014 | 
+| v1.0.10 | 8.0        | 8, 2013       | 
+| v1.0.9  | 7.2        | 8, 2013       | 
+| v1.0.8  | 7.1        | 7, 8          | 
+| v1.0.7  | 7.0        | 7, 8          | 
+| v1.0.6  | 6.0        | 7, 8          | 
+| v1.0.5  | 5.0        | 7             | 
+| v1.0.4  | 4.0        | 6, 7          | 
+| v1.0.3  | 3.1        | 6, 7          | 
+| v1.0.2  | 3.0        | 6, 7          | 
+| v1.0.1  | 3.0        | 6, 7          | 
+| v1.0.0  | 3.0        | 6, 7          | 
