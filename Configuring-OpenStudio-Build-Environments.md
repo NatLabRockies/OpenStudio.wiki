@@ -114,7 +114,7 @@ The `MSVC_IS_EXPRESS` CMake option is required and should be enabled.
 
 ## Linux Configuration
 
-### Ubuntu 14.04 (x86 and x64)
+### Ubuntu 14.04 (x64)
 Build Dependencies:
 ```bash
 sudo apt-get install dpkg-dev git cmake-curses-gui qt5-default libqt5webkit5-dev libboost1.55-all-dev swig libssl-dev libxt-dev doxygen graphviz
@@ -132,11 +132,25 @@ rm -rf ruby-2.0.0-p451
 sudo ln -fs /usr/local/bin/ruby /usr/bin/ruby
 ```
 
+For much faster builds, compile with Clang:
+```bash
+sudo su
+wget -O - http://llvm.org/apt/llvm-snapshot.gpg.key|apt-key add -
+apt-add-repository 'deb http://llvm.org/apt/trusty/ llvm-toolchain-trusty-3.5 main'
+exit
+echo 'export CC=/usr/bin/clang-3.5' >> ~/.bashrc
+echo 'export CXX=/usr/bin/clang++-3.5' >> ~/.bashrc
+
+```
+
 EnergyPlus 8.1
 ```bash
-# Download from http://apps1.eere.energy.gov/buildings/energyplus/register.cfm?goto=eplus with the correct architecture
-sudo sh SetEPlusV810009-lin-64.sh
-rm SetEPlusV810009-lin-64.sh
+sudo su
+wget -O - http://llvm.org/apt/llvm-snapshot.gpg.key|apt-key add -
+apt-add-repository 'deb http://llvm.org/apt/trusty/ llvm-toolchain-trusty-3.5 main'
+exit
+echo 'export CC=/usr/bin/clang-3.5' >> ~/.bashrc
+echo 'export CXX=/usr/bin/clang++-3.5' >> ~/.bashrc
 ```
 
 ## Mac Configuration
