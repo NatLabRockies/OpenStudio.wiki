@@ -14,7 +14,7 @@
         - [64-bit](#64-bit)
         - [Express](#express)
 - [Linux Configuration](#linux-configuration)
-    * [Ubuntu 14.04 (x86 and x64)](#ubuntu-1404-x86-and-x64)
+    * [Ubuntu 14.04 (x64)](#ubuntu-1404-x64)
 - [Mac Configuration](#mac-configuration)
     * [Prerequisites](#prerequisites-1)
     * [OS X 10.9](#os-x-109)
