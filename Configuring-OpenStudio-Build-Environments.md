@@ -14,7 +14,7 @@
         - [64-bit](#64-bit)
         - [Express](#express)
 - [Linux Configuration](#linux-configuration)
-    * [Ubuntu 14.04 (x86 and x64)](#ubuntu-1404-x86-and-x64)
+    * [Ubuntu 14.04 (x64)](#ubuntu-1404-x64)
 - [Mac Configuration](#mac-configuration)
     * [Prerequisites](#prerequisites-1)
     * [OS X 10.9](#os-x-109)
@@ -23,7 +23,7 @@
 This is the fastest, most reliable method of getting a working OpenStudio build.  These instructions assume that you have successfully [cloned the OpenStudio repository](Using-OpenStudio-with-Git-and-GitHub#cloning-the-repository-to-your-local-computer) already.
 
 ### Windows
-Install Visual Studio 2013, [Visual Studio 2013 Update 2](http://www.microsoft.com/en-us/download/details.aspx?id=42666), [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.0-win32-x86.exe), [Qt](http://qt.mirror.constant.com/archive/qt/5.3/5.3.1/qt-opensource-windows-x86-msvc2013_opengl-5.3.1.exe), [msysGit](http://msysgit.github.io/), and [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/register.cfm?goto=eplus).
+Install Visual Studio 2013, [Visual Studio 2013 Update 3](http://www.microsoft.com/en-us/download/details.aspx?id=43721), [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.1-win32-x86.exe), [Qt](http://qt.mirror.constant.com/archive/qt/5.3/5.3.1/qt-opensource-windows-x86-msvc2013_opengl-5.3.1.exe), [msysGit](http://msysgit.github.io/), and [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/register.cfm?goto=eplus).
 
 Add `C:\Qt\Qt5.3.1\5.3\msvc2013_opengl\bin` to the System `Path` variable.
 
@@ -41,7 +41,7 @@ Clone the repository, create a build directory, and launch CMake:
 [[/images/Configuring-OpenStudio-Build-Environments/cmake.linux.png]]
 
 ### Mac
-Install Xcode, [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.0-Darwin64-universal.dmg), and [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/register.cfm?goto=eplus).
+Install Xcode, [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-universal.dmg), and [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/register.cfm?goto=eplus).
 
 Clone the repository, create a build directory, and launch CMake:
 
@@ -56,8 +56,8 @@ Clone the repository, create a build directory, and launch CMake:
 ### Prerequisites
 Install [msysGit](http://msysgit.github.io/)
 
-Install [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.0-win32-x86.exe)
-> _Latest v3.0.0 tested and working_
+Install [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.1-win32-x86.exe)
+> _Latest v3.0.1 tested and working_
 
 Install [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/register.cfm?goto=eplus)
 
@@ -78,7 +78,7 @@ Install [NSIS](http://prdownloads.sourceforge.net/nsis/nsis-2.46-setup.exe?downl
 
 ### Windows 7/8.1, Visual Studio 2013
 
-Install Visual Studio 2013, as well as [Visual Studio 2013 Update 2](http://www.microsoft.com/en-us/download/details.aspx?id=42666)
+Install Visual Studio 2013, as well as [Visual Studio 2013 Update 3](http://www.microsoft.com/en-us/download/details.aspx?id=43721)
 
 #### 32-bit
 
@@ -108,13 +108,13 @@ The `BUILD_SWIG` CMake option is _required_ for 64-bit builds, so it should be e
 Within CMake, choose _Visual Studio 12 2013 Win64_ as the generator for the project.
 
 #### Express
-Install [Visual Studio Express 2013](http://www.microsoft.com/en-us/download/details.aspx?id=40787) (all of the optional installs are unnecessary and may be unchecked), as well as [Visual Studio 2013 Update 2](http://www.microsoft.com/en-us/download/details.aspx?id=42666)
+Install [Visual Studio Express 2013](http://www.microsoft.com/en-us/download/details.aspx?id=40787) (all of the optional installs are unnecessary and may be unchecked), as well as [Visual Studio 2013 Update 3](http://www.microsoft.com/en-us/download/details.aspx?id=43721)
 
 The `MSVC_IS_EXPRESS` CMake option is required and should be enabled.
 
 ## Linux Configuration
 
-### Ubuntu 14.04 (x86 and x64)
+### Ubuntu 14.04 (x64)
 Build Dependencies:
 ```bash
 sudo apt-get install dpkg-dev git cmake-curses-gui qt5-default libqt5webkit5-dev libboost1.55-all-dev swig libssl-dev libxt-dev doxygen graphviz
@@ -132,11 +132,25 @@ rm -rf ruby-2.0.0-p451
 sudo ln -fs /usr/local/bin/ruby /usr/bin/ruby
 ```
 
+For much faster builds, compile with Clang:
+```bash
+sudo su
+wget -O - http://llvm.org/apt/llvm-snapshot.gpg.key|apt-key add -
+apt-add-repository 'deb http://llvm.org/apt/trusty/ llvm-toolchain-trusty-3.5 main'
+exit
+echo 'export CC=/usr/bin/clang-3.5' >> ~/.bashrc
+echo 'export CXX=/usr/bin/clang++-3.5' >> ~/.bashrc
+
+```
+
 EnergyPlus 8.1
 ```bash
-# Download from http://apps1.eere.energy.gov/buildings/energyplus/register.cfm?goto=eplus with the correct architecture
-sudo sh SetEPlusV810009-lin-64.sh
-rm SetEPlusV810009-lin-64.sh
+sudo su
+wget -O - http://llvm.org/apt/llvm-snapshot.gpg.key|apt-key add -
+apt-add-repository 'deb http://llvm.org/apt/trusty/ llvm-toolchain-trusty-3.5 main'
+exit
+echo 'export CC=/usr/bin/clang-3.5' >> ~/.bashrc
+echo 'export CXX=/usr/bin/clang++-3.5' >> ~/.bashrc
 ```
 
 ## Mac Configuration
@@ -144,7 +158,7 @@ rm SetEPlusV810009-lin-64.sh
 ### Prerequisites
 Install [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/register.cfm?goto=eplus)
 
-Install [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.0-Darwin64-universal.dmg) with the option of creating symbolic links in /usr/bin
+Install [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-universal.dmg) with the option of creating symbolic links in /usr/bin
 
 Install Xcode from the App Store
 
@@ -163,6 +177,7 @@ curl -LO http://developer.nrel.gov/downloads/buildings/openstudio/src/swig-3.0.2
 tar -xzf swig-3.0.2.tar.gz
 rm swig-3.0.2.tar.gz
 cd swig-3.0.2
+patch -p1 < ~/openstudio/dependencies/swig_ruby_patch.patch
 ./configure
 make
 sudo make install
@@ -192,9 +207,9 @@ curl -LO http://downloads.sourceforge.net/project/boost/boost/1.55.0/boost_1_55_
 tar -xzf boost_1_55_0.tar.gz
 rm boost_1_55_0.tar.gz
 cd boost_1_55_0
+patch -p1 < ~/openstudio/dependencies/Boost/xcode_51.patch
 sh ./bootstrap.sh
-# *Deprecated*
-sudo ./b2 cxxflags="-stdlib=libstdc++" linkflags="-stdlib=libstdc++" variant=release variant=debug address-model=32_64 architecture=x86 --layout=tagged macosx-version-min=10.9 macosx-version=10.9 --without-python --without-math install --prefix=/usr/local -j2
+sudo ./b2 toolset=clang cxxflags="-arch i386 -arch x86_64 -std=c11 -std=c++11 -stdlib=libc++" linkflags="-arch i386 -arch x86_64 -std=c11 -std=c++11 -stdlib=libc++" variant=debug,release define=BOOST_CHRONO_HEADER_ONLY --layout=tagged --with-filesystem --with-regex --with-program_options --with-system --with-thread --with-date_time --with-log install --prefix=/usr/local -j2
 cd ..
 rm -rf boost_1_55_0
 ```
@@ -205,12 +220,11 @@ curl -LO http://qt.mirror.constant.com/archive/qt/5.3/5.3.1/single/qt-everywhere
 tar -xzf qt-everywhere-opensource-src-5.3.1.tar.gz
 rm qt-everywhere-opensource-src-5.3.1.tar.gz
 cd qt-everywhere-opensource-src-5.3.1
-# *Deprecated*
-./configure -sdk /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.8.sdk -debug-and-release -opensource -openssl -arch x86 -arch x86_64 -qt-sql-sqlite -plugin-sql-sqlite -nomake examples -nomake demos -nomake docs -no-phonon -no-phonon-backend -no-qt3support -confirm-license
+cp -r ~/openstudio/dependencies/qt/macx-clang-32-64 qtbase/mkspecs/
+./configure -v -sdk macosx10.9 -platform macx-clang-32-64 -release -opensource -openssl -no-pch -no-ssse3 -qt-sql-sqlite -plugin-sql-sqlite -skip enginio -no-compile-examples -nomake examples -nomake tests -nomake tools -skip qtmultimedia -confirm-license
 make -j2
 sudo make install
 cd ..
 rm -rf qt-everywhere-opensource-src-5.3.1
-# *Deprecated*
-echo 'export PATH=$PATH:/usr/local/Trolltech/Qt-5.3.1/bin' >> ~/.bash_profile
+echo 'export PATH=$PATH:/usr/local/Qt-5.3.1/bin' >> ~/.bash_profile
 ```

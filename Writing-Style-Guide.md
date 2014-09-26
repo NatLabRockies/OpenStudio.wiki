@@ -64,4 +64,4 @@ Here are some helpful links:
 - [GitHub Cheatsheet] (https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 - [Gollum Wiki Features] (https://github.com/gollum/gollum/wiki)
 
-If you would like to preview your rendered markdown before pushing it to a github repository the CuteMarkEd, http://cloose.github.io/CuteMarkEd/, is a good tool to try.
+If you would like to preview your rendered markdown before pushing it to a github repository the CuteMarkEd, http://cloose.github.io/CuteMarkEd/, is a good tool to try.  Mac users may wish to try http://mouapp.com.
