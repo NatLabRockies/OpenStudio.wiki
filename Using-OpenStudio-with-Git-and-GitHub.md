@@ -91,9 +91,10 @@ git config --global user.name "John Doe"
 git config --global user.email johndoe@example.com
 git config --global push.default simple
 git config --global remote.origin.prune true
+git config --global branch.autosetuprebase always
 ```
 
-The [user.name setting](https://help.github.com/articles/setting-your-username-in-git) can be anything, although we recommend using your real name.  The user.email setting should match an email that you have associated with your GitHub account.  The push.default setting is just to set the push behavior to the new default for Git 2.0 and avoid notices on the command line.  Finally, the remote.origin.prune setting will automatically remove remote branches that have been deleted from GitHub.com.
+The [user.name setting](https://help.github.com/articles/setting-your-username-in-git) can be anything, although we recommend using your real name.  The user.email setting should match an email that you have associated with your GitHub account.  The push.default setting is just to set the push behavior to the new default for Git 2.0 and avoid notices on the command line.  The remote.origin.prune setting will automatically remove remote branches that have been deleted from GitHub.com.  Finally, the branch.autosetuprebase setting will automatically use `git pull --rebase` when you call `git pull`, which helps avoid messy merge commits and divergent branch history.
 
 There are [many more configuration settings](http://git-scm.com/book/en/Customizing-Git-Git-Configuration) as well.  To see all of your current settings:
 
