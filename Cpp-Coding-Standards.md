@@ -581,6 +581,10 @@ If you do, you risk broaching on names reserved for implementation use: http://s
 
 C++11 introduces `nullptr` which is a special type denoting a null pointer value. This should be used instead of 0 or NULL to indicate a null pointer.
 
+#### Use auto
+
+C++11 introduces `auto` which is a special keyword which evaluates to the correct type.  This feature may be used in cases where the type of the variable is clearly understood and no specific type conversions are required.  The auto keyword should not be used as the return type in a function declaration.
+
 #### Limit Variable Scope
 
 Variables should be declared as late as possible, and ideally, only when it's possible to initialize the object. Reduced variable scope results in less memory being used, more efficient code in general, and helps the compiler optimize the code further.
