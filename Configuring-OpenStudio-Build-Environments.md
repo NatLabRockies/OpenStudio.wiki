@@ -23,7 +23,7 @@
 This is the fastest, most reliable method of getting a working OpenStudio build.  These instructions assume that you have successfully [cloned the OpenStudio repository](Using-OpenStudio-with-Git-and-GitHub#cloning-the-repository-to-your-local-computer) already.
 
 ### Windows
-Install Visual Studio 2013, [Visual Studio 2013 Update 3](http://www.microsoft.com/en-us/download/details.aspx?id=43721), [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.2-win32-x86.exe), [Qt](http://qt.mirror.constant.com/archive/qt/5.3/5.3.2/qt-opensource-windows-x86-msvc2013_opengl-5.3.2.exe), [msysGit](http://msysgit.github.io/), and [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/download/SetEPlusV810009-win-64.exehttp://apps1.eere.energy.gov/buildings/energyplus/download/SetEPlusV810009-win-64.exe).
+Install Visual Studio 2013, [Visual Studio 2013 Update 3](http://www.microsoft.com/en-us/download/details.aspx?id=43721), [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.2-win32-x86.exe), [Qt](http://qt.mirror.constant.com/archive/qt/5.3/5.3.2/qt-opensource-windows-x86-msvc2013_opengl-5.3.2.exe), [msysGit](http://msysgit.github.io/), and [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/download/SetEPlusV810009-win-64.exe).
 
 Add `C:\Qt\Qt5.3.2\5.3\msvc2013_opengl\bin` to the System `Path` variable.
 
