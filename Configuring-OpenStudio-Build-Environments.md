@@ -34,7 +34,7 @@ Clone the repository, create a build directory, and launch CMake:
 ### Linux
 Install the command line tools and [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/register.cfm?goto=eplus).
 
-    sudo apt-get install dpkg-dev git cmake-curses-gui libqt4-dev libboost-all-dev libxt-dev
+    sudo apt-get install dpkg-dev git cmake-curses-gui qt5-default libqt5webkit5-dev libboost1.55-all-dev swig ruby2.0 libssl-dev libxt-dev
 
 Clone the repository, create a build directory, and launch CMake:
 
@@ -117,19 +117,7 @@ The `MSVC_IS_EXPRESS` CMake option is required and should be enabled.
 ### Ubuntu 14.04 (x64)
 Build Dependencies:
 ```bash
-sudo apt-get install dpkg-dev git cmake-curses-gui qt5-default libqt5webkit5-dev libboost1.55-all-dev swig libssl-dev libxt-dev doxygen graphviz
-
-wget ftp://ftp.ruby-lang.org/pub/ruby/2.0/ruby-2.0.0-p451.tar.gz
-tar -xzf ruby-2.0.0-p451.tar.gz
-rm ruby-2.0.0-p451.tar.gz
-cd ruby-2.0.0-p451
-./configure --enable-shared --prefix=/usr/local
-make -j2
-sudo make install
-cd ..
-rm -rf ruby-2.0.0-p451
-
-sudo ln -fs /usr/local/bin/ruby /usr/bin/ruby
+sudo apt-get install dpkg-dev git cmake-curses-gui qt5-default libqt5webkit5-dev libboost1.55-all-dev swig ruby2.0 libssl-dev libxt-dev doxygen graphviz
 ```
 
 For much faster builds, compile with Clang:
