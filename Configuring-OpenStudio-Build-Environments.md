@@ -23,16 +23,16 @@
 This is the fastest, most reliable method of getting a working OpenStudio build.  These instructions assume that you have successfully [cloned the OpenStudio repository](Using-OpenStudio-with-Git-and-GitHub#cloning-the-repository-to-your-local-computer) already.
 
 ### Windows
-Install Visual Studio 2013, [Visual Studio 2013 Update 3](http://www.microsoft.com/en-us/download/details.aspx?id=43721), [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.1-win32-x86.exe), [Qt](http://qt.mirror.constant.com/archive/qt/5.3/5.3.1/qt-opensource-windows-x86-msvc2013_opengl-5.3.1.exe), [msysGit](http://msysgit.github.io/), and [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/register.cfm?goto=eplus).
+Install Visual Studio 2013, [Visual Studio 2013 Update 3](http://www.microsoft.com/en-us/download/details.aspx?id=43721), [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.2-win32-x86.exe), [Qt](http://qt.mirror.constant.com/archive/qt/5.3/5.3.2/qt-opensource-windows-x86-msvc2013_opengl-5.3.2.exe), [msysGit](http://msysgit.github.io/), and [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/download/SetEPlusV810009-win-64.exehttp://apps1.eere.energy.gov/buildings/energyplus/download/SetEPlusV810009-win-64.exe).
 
-Add `C:\Qt\Qt5.3.1\5.3\msvc2013_opengl\bin` to the System `Path` variable.
+Add `C:\Qt\Qt5.3.2\5.3\msvc2013_opengl\bin` to the System `Path` variable.
 
 Clone the repository, create a build directory, and launch CMake:
 
 [[/images/Configuring-OpenStudio-Build-Environments/cmake.windows.png]]
 
 ### Linux
-Install the command line tools and [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/register.cfm?goto=eplus).
+Install the command line tools and [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/download/SetEPlusV810009-lin-64.sh).
 
     sudo apt-get install dpkg-dev git cmake-curses-gui qt5-default libqt5webkit5-dev libboost1.55-all-dev swig ruby2.0 libssl-dev libxt-dev
 
@@ -41,7 +41,7 @@ Clone the repository, create a build directory, and launch CMake:
 [[/images/Configuring-OpenStudio-Build-Environments/cmake.linux.png]]
 
 ### Mac
-Install Xcode, [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-universal.dmg), and [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/register.cfm?goto=eplus).
+Install Xcode, [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.2-Darwin64-universal.dmg), and [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/download/SetEPlusV810009-mac-64.dmg).
 
 Clone the repository, create a build directory, and launch CMake:
 
@@ -56,14 +56,14 @@ Clone the repository, create a build directory, and launch CMake:
 ### Prerequisites
 Install [msysGit](http://msysgit.github.io/)
 
-Install [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.1-win32-x86.exe)
-> _Latest v3.0.1 tested and working_
+Install [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.2-win32-x86.exe)
+> _Latest v3.0.2 tested and working_
 
-Install [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/register.cfm?goto=eplus)
+Install [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/download/SetEPlusV810009-win-64.exe)
 
 #### For Building Documentation
-Install [Doxygen](http://ftp.stack.nl/pub/users/dimitri/doxygen-1.8.7-setup.exe)
-> _Latest v1.8.7 tested and working_
+Install [Doxygen](http://ftp.stack.nl/pub/users/dimitri/doxygen-1.8.8-setup.exe)
+> _Latest v1.8.8 tested and working_
 
 Install [Graphviz](http://www.graphviz.org/pub/graphviz/stable/windows/graphviz-2.38.msi)
 > _Latest v2.38 tested and working_
@@ -73,8 +73,8 @@ Install [Radiance](https://openstudio.nrel.gov/accept/file/1043) using the insta
 > _Latest v4.2a tested and working_
 
 #### For Building Installer Packages
-Install [NSIS](http://prdownloads.sourceforge.net/nsis/nsis-2.46-setup.exe?download)
-> _v2.46 tested and working_
+Install [NSIS](http://prdownloads.sourceforge.net/nsis/nsis-3.0b1-setup.exe?download)
+> _Latest v3.0b1 tested and working_
 
 ### Windows 7/8.1, Visual Studio 2013
 
@@ -83,12 +83,12 @@ Install Visual Studio 2013, as well as [Visual Studio 2013 Update 3](http://www.
 #### 32-bit
 
 Install [Boost](http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/boost_1_55_0-msvc-12.0-32.exe/download), or use the CMake option `BUILD_BOOST`
-> _Latest v1.55.0 build2 tested and working_
+> _v1.55.0 build2 tested and working_
 
-Install [Qt](http://download.qt-project.org/official_releases/qt/5.3/5.3.1/qt-opensource-windows-x86-msvc2013_opengl-5.3.1.exe)
+Install [Qt](http://download.qt-project.org/official_releases/qt/5.3/5.3.2/qt-opensource-windows-x86-msvc2013_opengl-5.3.2.exe)
 
-Append `C:\Qt\Qt5.3.1\5.3\msvc2013_opengl\bin;` to the System `Path` variable
-> _Latest v5.3.1 VS2013 OpenGL tested and working_
+Append `C:\Qt\Qt5.3.2\5.3\msvc2013_opengl\bin;` to the System `Path` variable
+> _Latest v5.3.2 VS2013 OpenGL tested and working_
 
 Extract [SWIG](http://developer.nrel.gov/downloads/buildings/openstudio/src/swigwin-3.0.2.zip) to `C:\swig`
 
@@ -99,9 +99,9 @@ Append `C:\swig\swigwin-3.0.2;` to the System `Path` variable
 Install [Boost](http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/boost_1_55_0-msvc-12.0-64.exe/download)
 > _v1.55.0 build2 x64 tested and working_
 
-Install [Qt](http://download.qt-project.org/official_releases/qt/5.3/5.3.1/qt-opensource-windows-x86-msvc2013_64_opengl-5.3.1.exe)
-Append `C:\Qt\Qt5.3.1\5.3\msvc2013_64_opengl\bin;` to the System `Path` variable
-> _v5.3.1 VS2013 x64 OpenGL tested and working_
+Install [Qt](http://download.qt-project.org/official_releases/qt/5.3/5.3.2/qt-opensource-windows-x86-msvc2013_64_opengl-5.3.2.exe)
+Append `C:\Qt\Qt5.3.2\5.3\msvc2013_64_opengl\bin;` to the System `Path` variable
+> _Latest v5.3.2 VS2013 x64 OpenGL tested and working_
 
 The `BUILD_SWIG` CMake option is _required_ for 64-bit builds, so it should be enabled.
 
@@ -125,42 +125,39 @@ For much faster builds, compile with Clang:
 sudo su
 wget -O - http://llvm.org/apt/llvm-snapshot.gpg.key|apt-key add -
 apt-add-repository 'deb http://llvm.org/apt/trusty/ llvm-toolchain-trusty-3.5 main'
+apt-get install clang-3.5
 exit
-echo 'export CC=/usr/bin/clang-3.5' >> ~/.bashrc
-echo 'export CXX=/usr/bin/clang++-3.5' >> ~/.bashrc
+echo 'export CC=/usr/bin/clang' >> ~/.bashrc
+echo 'export CXX=/usr/bin/clang++' >> ~/.bashrc
 
 ```
 
 EnergyPlus 8.1
 ```bash
-sudo su
-wget -O - http://llvm.org/apt/llvm-snapshot.gpg.key|apt-key add -
-apt-add-repository 'deb http://llvm.org/apt/trusty/ llvm-toolchain-trusty-3.5 main'
-exit
-echo 'export CC=/usr/bin/clang-3.5' >> ~/.bashrc
-echo 'export CXX=/usr/bin/clang++-3.5' >> ~/.bashrc
+wget http://apps1.eere.energy.gov/buildings/energyplus/download/SetEPlusV810009-lin-64.sh
+sudo sh SetEPlusV810009-lin-64.sh
 ```
 
 ## Mac Configuration
 
 ### Prerequisites
-Install [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/register.cfm?goto=eplus)
+Install [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/download/SetEPlusV810009-mac-64.dmg)
 
-Install [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-universal.dmg) with the option of creating symbolic links in /usr/bin
+Install [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.2-Darwin64-universal.dmg) with the option of creating symbolic links in /usr/bin
 
 Install Xcode from the App Store
 
 Install [SWIG](http://developer.nrel.gov/downloads/buildings/openstudio/src/swig-3.0.2.tar.gz)
 ```bash
-curl -LO ftp://ftp.csx.cam.ac.uk/pub/software/programming/pcre/pcre-8.35.tar.gz
-tar -xzf pcre-8.35.tar.gz
-rm pcre-8.35.tar.gz
-cd pcre-8.35
+curl -LO ftp://ftp.csx.cam.ac.uk/pub/software/programming/pcre/pcre-8.36.tar.gz
+tar -xzf pcre-8.36.tar.gz
+rm pcre-8.36.tar.gz
+cd pcre-8.36
 ./configure
 make
 sudo make install
 cd ..
-rm -rf pcre-8.35
+rm -rf pcre-8.36
 curl -LO http://developer.nrel.gov/downloads/buildings/openstudio/src/swig-3.0.2.tar.gz
 tar -xzf swig-3.0.2.tar.gz
 rm swig-3.0.2.tar.gz
@@ -184,7 +181,7 @@ export MACOSX_DEPLOYMENT_TARGET=10.9
 > Download the Auxiliary Tools for Xcode - Late July 2012 from https://developer.apple.com/downloads/ then drag PackageMaker.app to `/Applications/`
 
 #### For Building Documentation
-Download [Doxygen](http://ftp.stack.nl/pub/users/dimitri/Doxygen-1.8.6.dmg) and drag it to Applications
+Download [Doxygen](http://ftp.stack.nl/pub/users/dimitri/Doxygen-1.8.8.dmg) and drag it to Applications
 
 Install [Graphviz](http://www.graphviz.org/pub/graphviz/stable/macos/mountainlion/graphviz-2.36.0.pkg)
 
@@ -202,17 +199,17 @@ cd ..
 rm -rf boost_1_55_0
 ```
 
-Install [Qt](http://qt.mirror.constant.com/archive/qt/5.3/5.3.1/single/qt-everywhere-opensource-src-5.3.1.tar.gz)
+Install [Qt](http://qt.mirror.constant.com/archive/qt/5.3/5.3.2/single/qt-everywhere-opensource-src-5.3.2.tar.gz)
 ```bash
-curl -LO http://qt.mirror.constant.com/archive/qt/5.3/5.3.1/single/qt-everywhere-opensource-src-5.3.1.tar.gz
-tar -xzf qt-everywhere-opensource-src-5.3.1.tar.gz
-rm qt-everywhere-opensource-src-5.3.1.tar.gz
-cd qt-everywhere-opensource-src-5.3.1
+curl -LO http://qt.mirror.constant.com/archive/qt/5.3/5.3.2/single/qt-everywhere-opensource-src-5.3.2.tar.gz
+tar -xzf qt-everywhere-opensource-src-5.3.2.tar.gz
+rm qt-everywhere-opensource-src-5.3.2.tar.gz
+cd qt-everywhere-opensource-src-5.3.2
 cp -r ~/openstudio/dependencies/qt/macx-clang-32-64 qtbase/mkspecs/
 ./configure -v -sdk macosx10.9 -platform macx-clang-32-64 -release -opensource -openssl -no-pch -no-ssse3 -qt-sql-sqlite -plugin-sql-sqlite -skip enginio -no-compile-examples -nomake examples -nomake tests -nomake tools -skip qtmultimedia -confirm-license
 make -j2
 sudo make install
 cd ..
-rm -rf qt-everywhere-opensource-src-5.3.1
-echo 'export PATH=$PATH:/usr/local/Qt-5.3.1/bin' >> ~/.bash_profile
+rm -rf qt-everywhere-opensource-src-5.3.2
+echo 'export PATH=$PATH:/usr/local/Qt-5.3.2/bin' >> ~/.bash_profile
 ```
