@@ -10,6 +10,7 @@
 * [[Configuring OpenStudio Build Environments]]
 * [[Suggested Visual Studio 2013 Configuration]]
 * [C++ Coding Standards](Cpp-Coding-Standards)
+* [[Building Additional Language Bindings]]
 
 ### Additional Documentation
 * [[Measure Writing Guide]]
