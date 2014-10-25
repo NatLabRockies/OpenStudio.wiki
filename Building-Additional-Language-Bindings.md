@@ -33,6 +33,18 @@ Install the [appropriate JDK](http://www.oracle.com/technetwork/java/javase/down
 
 Build as normal, the bindings will be in a `Products/Java` subfolder.
 
+## Testing
+
+```sh
+cd OSCore-prefix/src/OSCore-build
+ctest -R Java
+```
+
+
+## More Information
+
+https://github.com/NREL/OpenStudio/tree/develop/openstudiocore/java
+
 --------------------------------------------------------------
 
 # C# / .NET Bindings
@@ -110,7 +122,7 @@ sudo apt-get install python2.7-dev
 
 ### Windows 
 
-https://www.python.org/downloads/ Allow the installer to add python to the path. Only Python 2.7 is tested currently.
+https://www.python.org/downloads/ Allow the installer to add python to the path. Only Python 2.7 is tested currently. Only 32bit is tested currently.
 
 ### MacOS
 
@@ -126,6 +138,12 @@ Python should already be installed.
 ## Build
 
 Build as normal, the bindings will be in a `Products/Python` subfolder
+
+```sh
+cd OSCore-prefix/src/OSCore-build
+ctest -R Python
+```
+
 
 ## More Information
 
