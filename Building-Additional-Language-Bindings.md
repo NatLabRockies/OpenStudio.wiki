@@ -122,7 +122,7 @@ sudo apt-get install python2.7-dev
 
 ### Windows 
 
-https://www.python.org/downloads/ Allow the installer to add python to the path. *Only Python 2.7 is tested currently. Only 32bit is tested currently.*
+https://www.python.org/downloads/ Allow the installer to add python to the path. *Only Python 2.7 is tested currently. Only 32bit is tested currently. Only Release is tested.*
 
 ### MacOS
 
