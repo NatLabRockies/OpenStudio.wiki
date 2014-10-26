@@ -112,6 +112,8 @@ https://github.com/NREL/OpenStudio/tree/develop/openstudiocore/v8-node
 
 Have a proper [build environment](https://github.com/NREL/OpenStudio/wiki/Configuring-OpenStudio-Build-Environments) set up for normal OpenStudio builds for the architecture and platform you are interested in.
 
+**Packaging is untested on all platforms**
+
 ## Install Python
 
 ### Linux
@@ -132,7 +134,6 @@ Python should already be installed.
 
  * Enable `BUILD_PYTHON_BINDINGS` in CMake
  * Enable `BUILD_SWIG` to make sure you get the most appropriate version of SWIG for the bindings you are building
- * Make sure `BUILD_PACKAGE` is enabled if you want an installer package to be produced.
  * Consider enabling `MAXIMIZE_CPU_USAGE` to fully utilize the CPU (and use more memory).
 
 ## Build
@@ -143,7 +144,6 @@ Build as normal, the bindings will be in a `Products/Python` subfolder
 cd OSCore-prefix/src/OSCore-build
 ctest -R Python
 ```
-
 
 ## More Information
 
