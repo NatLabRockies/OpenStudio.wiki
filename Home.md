@@ -14,5 +14,4 @@
 
 ### Additional Documentation
 * [[Ruby Coding Standards]] (Under development)
-* [[OpenStudio Life Cycle Costing Examples]] (Under development) 
 * [[EnergyPlus Version Change]]
