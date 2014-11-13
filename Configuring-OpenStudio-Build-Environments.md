@@ -98,7 +98,7 @@ The `BUILD_SWIG` CMake option is _required_ for 64-bit builds, so it should be e
 Within CMake, choose _Visual Studio 12 2013 Win64_ as the generator for the project.
 
 #### Express
-Install [Visual Studio Express 2013](http://www.microsoft.com/en-us/download/details.aspx?id=40787) (all of the optional installs are unnecessary and may be unchecked), as well as [Visual Studio 2013 Update 4](http://go.microsoft.com/fwlink/?LinkId=510314)
+Install [Visual Studio Express 2013](http://www.microsoft.com/en-us/download/details.aspx?id=43733) (all of the optional installs are unnecessary and may be unchecked), as well as [Visual Studio 2013 Update 4](http://go.microsoft.com/fwlink/?LinkId=510314)
 
 ## Linux Configuration
 
