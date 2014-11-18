@@ -65,6 +65,9 @@ Install [Doxygen v1.8.8](http://ftp.stack.nl/pub/users/dimitri/doxygen-1.8.8-set
 
 Install [Graphviz v2.38](http://www.graphviz.org/pub/graphviz/stable/windows/graphviz-2.38.msi)
 
+#### For Building C# Bindings
+Ensure that you have the [.NET Framework 3.5 SP1](http://www.microsoft.com/en-us/download/details.aspx?id=22) installed
+
 #### For Using Radiance
 Install [Radiance v4.2a](https://openstudio.nrel.gov/accept/file/1043) using the installer
 
