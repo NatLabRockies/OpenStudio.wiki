@@ -2,6 +2,41 @@
 
 ## AWS Ruby Packages
 
+#### Windows 32-bit
+(Using Git Bash)
+
+Download and install [Ruby 2.0p594](http://dl.bintray.com/oneclick/rubyinstaller/rubyinstaller-2.0.0-p594.exe?direct)
+```bash
+cd /C/Ruby200/
+rm -rf doc share unins000.* lib/libmsvcrt-ruby200-static.a
+cd bin
+gem install aws-sdk --no-rdoc --no-ri
+gem install net-scp --no-rdoc --no-ri
+cd ..
+rm -rf lib/ruby/gems/2.0.0/cache/*
+mkdir ruby-2.0.0-aws-win32
+cp -r bin include lib ruby-2.0.0-aws-win32/
+```
+Right click --> Send to --> Compressed (zipped) folder `ruby-2.0.0p594-aws-win32.zip`
+
+#### Windows 64-bit
+(Using Git Bash)
+
+Download and install [Ruby 2.0p594 x64](http://dl.bintray.com/oneclick/rubyinstaller/rubyinstaller-2.0.0-p594-x64.exe?direct)
+```bash
+cd /C/Ruby200-x64/
+rm -rf doc share unins000.* lib/libx64-msvcrt-ruby200-static.a
+cd bin
+gem install aws-sdk --no-rdoc --no-ri
+gem install net-scp --no-rdoc --no-ri
+cd ..
+rm -rf lib/ruby/gems/2.0.0/cache/*
+mkdir ruby-2.0.0-aws-win64
+cp -r bin include lib ruby-2.0.0-aws-win64/
+```
+Right click --> Send to --> Compressed (zipped) folder `ruby-2.0.0p594-aws-win64.zip`
+```
+
 #### OS X Mavericks (Yosemite is untested)
 Build OpenSSL and Ruby
 ```bash
