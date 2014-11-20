@@ -35,7 +35,6 @@ mkdir ruby-2.0.0-aws-win64
 cp -r bin include lib ruby-2.0.0-aws-win64/
 ```
 Right click --> Send to --> Compressed (zipped) folder `ruby-2.0.0p594-aws-win64.zip`
-```
 
 #### OS X Mavericks (Yosemite is untested)
 Build OpenSSL and Ruby
