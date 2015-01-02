@@ -108,7 +108,7 @@ Install [Visual Studio Express 2013](http://www.microsoft.com/en-us/download/det
 ### Ubuntu 14.04 (x64)
 Build Dependencies:
 ```bash
-sudo apt-get install dpkg-dev git cmake-curses-gui qt5-default libqt5webkit5-dev libboost1.55-all-dev swig ruby2.0 libssl-dev libxt-dev doxygen graphviz
+sudo apt-get install dpkg-dev git qt5-default libqt5webkit5-dev libboost1.55-all-dev ruby2.0 ruby2.0-dev libssl-dev libxt-dev doxygen graphviz
 ```
 
 For much faster builds, compile with Clang:
@@ -120,6 +120,16 @@ apt-get install clang-3.5
 exit
 echo 'export CC=/usr/bin/clang' >> ~/.bashrc
 echo 'export CXX=/usr/bin/clang++' >> ~/.bashrc
+```
+
+Build CMake 3:
+```bash
+sudo apt-get install libncurses5-dev
+wget http://www.cmake.org/files/v3.1/cmake-3.1.0.tar.gz
+tar -xzf cmake-3.1.0.tar.gz
+cd cmake-3.1.0
+./configure
+make -j2
 ```
 
 EnergyPlus 8.2.0 Update 1
