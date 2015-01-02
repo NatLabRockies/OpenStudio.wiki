@@ -23,7 +23,7 @@
 This is the fastest, most reliable method of getting a working OpenStudio build.  These instructions assume that you have successfully [cloned the OpenStudio repository](Using-OpenStudio-with-Git-and-GitHub#cloning-the-repository-to-your-local-computer) already.
 
 ### Windows
-Install Visual Studio 2013, [Visual Studio 2013 Update 4](http://go.microsoft.com/fwlink/?LinkId=510314), [CMake v3.0.2](http://www.cmake.org/files/v3.0/cmake-3.0.2-win32-x86.exe), [Qt v5.3.2 OpenGL](http://qt.mirror.constant.com/archive/qt/5.3/5.3.2/qt-opensource-windows-x86-msvc2013_opengl-5.3.2.exe), [msysGit](http://msysgit.github.io/), and [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/download/SetEPlusV810009-win-64.exe).
+Install Visual Studio 2013, [Visual Studio 2013 Update 4](http://go.microsoft.com/fwlink/?LinkId=510314), [CMake v3.1.0](http://www.cmake.org/files/v3.1/cmake-3.1.0-win32-x86.exe), [Qt v5.3.2 OpenGL](http://qt.mirror.constant.com/archive/qt/5.3/5.3.2/qt-opensource-windows-x86-msvc2013_opengl-5.3.2.exe), [msysGit](http://msysgit.github.io/), and [EnergyPlus 8.2.0 Update 1](https://github.com/NREL/EnergyPlus/releases/download/v8.2.0-Update-1.2/EnergyPlus-8.2.0-8397c2e30b-Windows-x86_64.exe).
 
 Add `C:\Qt\Qt5.3.2\5.3\msvc2013_opengl\bin` to the System `Path` variable.
 
@@ -32,7 +32,7 @@ Clone the repository, create a build directory, and launch CMake:
 [[/images/Configuring-OpenStudio-Build-Environments/cmake.windows.png]]
 
 ### Linux
-Install the command line tools and [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/download/SetEPlusV810009-lin-64.sh).
+Install the command line tools and [EnergyPlus 8.2.0 Update 1](https://github.com/NREL/EnergyPlus/releases/download/v8.2.0-Update-1.2/EnergyPlus-8.2.0-8397c2e30b-Linux-x86_64.sh).
 
     sudo apt-get install dpkg-dev git cmake-curses-gui qt5-default libqt5webkit5-dev libboost1.55-all-dev swig ruby2.0 libssl-dev libxt-dev
 
@@ -41,7 +41,7 @@ Clone the repository, create a build directory, and launch CMake:
 [[/images/Configuring-OpenStudio-Build-Environments/cmake.linux.png]]
 
 ### Mac
-Install Xcode, [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.2-Darwin64-universal.dmg), and [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/download/SetEPlusV810009-mac-64.dmg).
+Install Xcode, [CMake](http://www.cmake.org/files/v3.1/cmake-3.1.0-Darwin-universal.dmg), and [EnergyPlus 8.2.0 Update 1](https://github.com/NREL/EnergyPlus/releases/download/v8.2.0-Update-1.2/EnergyPlus-8.2.0-8397c2e30b-Darwin-x86_64-Debug.dmg).
 
 Clone the repository, create a build directory, and launch CMake:
 
@@ -56,12 +56,12 @@ Clone the repository, create a build directory, and launch CMake:
 ### Prerequisites
 Install [msysGit](http://msysgit.github.io/)
 
-Install [CMake v3.0.2](http://www.cmake.org/files/v3.0/cmake-3.0.2-win32-x86.exe)
+Install [CMake v3.1.0](http://www.cmake.org/files/v3.1/cmake-3.1.0-win32-x86.exe)
 
-Install [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/download/SetEPlusV810009-win-64.exe)
+Install [EnergyPlus 8.2.0 Update 1](https://github.com/NREL/EnergyPlus/releases/download/v8.2.0-Update-1.2/EnergyPlus-8.2.0-8397c2e30b-Windows-x86_64.exe)
 
 #### For Building Documentation
-Install [Doxygen v1.8.8](http://ftp.stack.nl/pub/users/dimitri/doxygen-1.8.8-setup.exe)
+Install [Doxygen v1.8.9](http://ftp.stack.nl/pub/users/dimitri/doxygen-1.8.9-setup.exe)
 
 Install [Graphviz v2.38](http://www.graphviz.org/pub/graphviz/stable/windows/graphviz-2.38.msi)
 
@@ -122,18 +122,18 @@ echo 'export CC=/usr/bin/clang' >> ~/.bashrc
 echo 'export CXX=/usr/bin/clang++' >> ~/.bashrc
 ```
 
-EnergyPlus 8.1
+EnergyPlus 8.2.0 Update 1
 ```bash
-wget http://apps1.eere.energy.gov/buildings/energyplus/download/SetEPlusV810009-lin-64.sh
-sudo sh SetEPlusV810009-lin-64.sh
+wget https://github.com/NREL/EnergyPlus/releases/download/v8.2.0-Update-1.2/EnergyPlus-8.2.0-8397c2e30b-Linux-x86_64.sh
+sudo sh EnergyPlus-8.2.0-8397c2e30b-Linux-x86_64.sh
 ```
 
 ## Mac Configuration
 
 ### Prerequisites
-Install [EnergyPlus 8.1](http://apps1.eere.energy.gov/buildings/energyplus/download/SetEPlusV810009-mac-64.dmg)
+Install [EnergyPlus 8.2.0 Update 1](https://github.com/NREL/EnergyPlus/releases/download/v8.2.0-Update-1.2/EnergyPlus-8.2.0-8397c2e30b-Darwin-x86_64.dmg)
 
-Install [CMake v3.0.2](http://www.cmake.org/files/v3.0/cmake-3.0.2-Darwin64-universal.dmg) with the option of creating symbolic links in /usr/bin
+Install [CMake v3.1.0](http://www.cmake.org/files/v3.1/cmake-3.1.0-Darwin-universal.dmg) with the option of creating symbolic links in /usr/bin
 
 Install Xcode from the App Store
 
@@ -171,7 +171,7 @@ echo 'export SDKROOT=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX
 > Download the Auxiliary Tools for Xcode - Late July 2012 from https://developer.apple.com/downloads/ then drag PackageMaker.app to `/Applications/`
 
 #### For Building Documentation
-Download [Doxygen v1.8.8](http://ftp.stack.nl/pub/users/dimitri/Doxygen-1.8.8.dmg) and drag it to Applications
+Download [Doxygen v1.8.9](http://ftp.stack.nl/pub/users/dimitri/Doxygen-1.8.9.dmg) and drag it to Applications
 
 Install [Graphviz v2.36.0](http://www.graphviz.org/pub/graphviz/stable/macos/mountainlion/graphviz-2.36.0.pkg)
 
