@@ -5,8 +5,8 @@ Describes the impact of a bug to the end user, i.e. how severe it is to an exist
 
 * Blocker (1) - Blocks development and/or testing work, crashes
 * Major (2) - major loss of functionality, impacts most users, no workarounds
-* Normal (3) - regular issue, some loss of functionality under specific circumstances
-* Minor (4) - minor loss of function, or other problem where easy workaround is present
+* Normal (3) - some loss of functionality under specific circumstances, impacts few users
+* Minor (4) - minor loss of function, easy workaround is present
 
 ## Priority
 Describes the importance and order in which a bug should be fixed. This field is utilized by the project manager/release planner to prioritize the work to be done. The available priorities range from 1 (high priority) to 3 (low priority). When users report an issue the priority of that issue should be raised as we know this issue is impacting people.
