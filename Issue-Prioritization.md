@@ -1,4 +1,4 @@
-Properly labeling github issues helps everyone understand which issues are most important.  Please use the following labels to classify OpenStudio issues in github.  Issues should be assigned to milestones for tracking. Issues should be added to Pivotal when they are scheduled for work.
+Properly labeling github issues helps everyone understand which issues are most important.  Please use the following labels to classify OpenStudio issues in github.  Issues should be assigned an owner as soon as possible so they are not lost.  Issues should be assigned to milestones for tracking. Issues should be added to Pivotal when they are scheduled for work.
 
 ## Severity
 Describes the impact of a bug to the end user, i.e. how severe it is to an existing user or a user that has not experienced it yet but it may. The severity can be a number (1 being the most severe, 5 the least) or a word, like Bugzilla does. See below. The key here is impartiality and objectivity in judging the bug’s severity. Personal preferences are not a criteria for giving a bug a severity!
