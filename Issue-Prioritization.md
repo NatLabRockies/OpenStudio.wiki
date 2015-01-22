@@ -3,8 +3,8 @@ Properly labeling github issues helps everyone understand which issues are most 
 ## Severity
 Describes the impact of a bug to the end user, i.e. how severe it is to an existing user or a user that has not experienced it yet but it may. The severity can be a number (1 being the most severe, 5 the least) or a word, like Bugzilla does. See below. The key here is impartiality and objectivity in judging the bug’s severity. Personal preferences are not a criteria for giving a bug a severity!
 
-* Blocker (1) - Blocks development and/or testing work, crashes, major loss of data
-* Major (2) - major loss of functionality
+* Blocker (1) - Blocks development and/or testing work, crashes
+* Major (2) - major loss of functionality, impacts most users, no workarounds
 * Normal (3) - regular issue, some loss of functionality under specific circumstances
 * Minor (4) - minor loss of function, or other problem where easy workaround is present
 
