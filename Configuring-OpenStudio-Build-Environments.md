@@ -118,8 +118,8 @@ wget -O - http://llvm.org/apt/llvm-snapshot.gpg.key|apt-key add -
 apt-add-repository 'deb http://llvm.org/apt/trusty/ llvm-toolchain-trusty-3.5 main'
 apt-get install clang-3.5
 exit
-echo 'export CC=/usr/bin/clang' >> ~/.bashrc
-echo 'export CXX=/usr/bin/clang++' >> ~/.bashrc
+echo 'export CC=/usr/bin/clang-3.5' >> ~/.bashrc
+echo 'export CXX=/usr/bin/clang++-3.5' >> ~/.bashrc
 ```
 
 Build CMake 3:
