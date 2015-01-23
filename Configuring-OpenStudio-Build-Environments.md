@@ -61,7 +61,7 @@ Install [CMake v3.1.0](http://www.cmake.org/files/v3.1/cmake-3.1.0-win32-x86.exe
 Install [EnergyPlus 8.2.0 Update 1](https://github.com/NREL/EnergyPlus/releases/download/v8.2.0-Update-1.2/EnergyPlus-8.2.0-8397c2e30b-Windows-x86_64.exe)
 
 #### For Building Documentation
-Install [Doxygen v1.8.9](http://ftp.stack.nl/pub/users/dimitri/doxygen-1.8.9-setup.exe)
+Install [Doxygen v1.8.8](http://ftp.stack.nl/pub/users/dimitri/doxygen-1.8.8-setup.exe) (v1.8.9 may cause issues generating inheritance diagrams)
 
 Install [Graphviz v2.38](http://www.graphviz.org/pub/graphviz/stable/windows/graphviz-2.38.msi)
 
@@ -181,7 +181,7 @@ echo 'export SDKROOT=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX
 > Download the Auxiliary Tools for Xcode - Late July 2012 from https://developer.apple.com/downloads/ then drag PackageMaker.app to `/Applications/`
 
 #### For Building Documentation
-Download [Doxygen v1.8.9](http://ftp.stack.nl/pub/users/dimitri/Doxygen-1.8.9.dmg) and drag it to Applications
+Download [Doxygen v1.8.8](http://ftp.stack.nl/pub/users/dimitri/Doxygen-1.8.8.dmg) and drag it to Applications (v1.8.9 may cause issues generating inheritance diagrams)
 
 Install [Graphviz v2.36.0](http://www.graphviz.org/pub/graphviz/stable/macos/mountainlion/graphviz-2.36.0.pkg)
 
