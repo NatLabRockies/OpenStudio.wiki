@@ -5,7 +5,7 @@ All bugs should be assigned a severity describing the impact of a bug to the end
 
 * Blocker - total loss of functionality, file corruption, or crashes
 * Major - major loss of functionality, no workarounds
-* Normal - some loss of functionality under specific circumstances, may or may not be a workaround
+* Normal - some loss of functionality under specific circumstances, may or may not have a workaround
 * Minor - minor loss of functionality, easy workaround is present
 
 ## Feature Request
