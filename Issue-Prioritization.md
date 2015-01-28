@@ -1,7 +1,7 @@
 Properly labeling github issues helps everyone understand which issues are most important.  Please use the following labels to classify OpenStudio issues in github. 
 
 ## Severity
-All bugs should be assigned a severity describing the impact of a bug to the end user. The key here is impartiality and objectivity in judging the bug’s severity. Personal preferences are not a criteria for giving a bug a severity!
+All bugs should be assigned a severity describing the impact of a bug to the end user. The key here is impartiality and objectivity in judging the bug’s severity. Remember that all bugs seem urgent when you first hear about them.  However, personal preferences are not a criteria for giving a bug a severity!
 
 * Blocker - total loss of functionality, file corruption, or crashes
 * Major - major loss of functionality, no workarounds
