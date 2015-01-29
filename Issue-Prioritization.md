@@ -38,6 +38,9 @@ If the issue is closed but not fixed, label the final resolution and provide a n
 ## EnergyPlus Issue
 If the issue relates to a bug or missing feature in EnergyPlus then apply this label, link to the EnergyPlus issue if it exists.
 
+## High Demand
+If an issue has been independently requested by several users then apply this label.
+
 ## Low Frequency
 If an issue is known to impact only a small number of users then apply the Low Frequency label.
 
