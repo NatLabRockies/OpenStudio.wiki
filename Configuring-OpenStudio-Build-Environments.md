@@ -23,7 +23,7 @@
 This is the fastest, most reliable method of getting a working OpenStudio build.  These instructions assume that you have successfully [cloned the OpenStudio repository](Using-OpenStudio-with-Git-and-GitHub#cloning-the-repository-to-your-local-computer) already.
 
 ### Windows
-Install Visual Studio 2013, [Visual Studio 2013 Update 4](http://go.microsoft.com/fwlink/?LinkId=510314), [CMake v3.1.0](http://www.cmake.org/files/v3.1/cmake-3.1.0-win32-x86.exe), [Qt v5.3.2 OpenGL](http://qt.mirror.constant.com/archive/qt/5.3/5.3.2/qt-opensource-windows-x86-msvc2013_opengl-5.3.2.exe), [msysGit](http://msysgit.github.io/), and [EnergyPlus 8.2.0 Update 1](https://github.com/NREL/EnergyPlus/releases/download/v8.2.0-Update-1.2/EnergyPlus-8.2.0-8397c2e30b-Windows-x86_64.exe).
+Install Visual Studio 2013, [Visual Studio 2013 Update 4](http://go.microsoft.com/fwlink/?LinkId=510314), [CMake v3.1.1](http://www.cmake.org/files/v3.1/cmake-3.1.1-win32-x86.exe), [Qt v5.3.2 OpenGL](http://qt.mirror.constant.com/archive/qt/5.3/5.3.2/qt-opensource-windows-x86-msvc2013_opengl-5.3.2.exe), [msysGit](http://msysgit.github.io/), and [EnergyPlus 8.2.0 Update 1](https://github.com/NREL/EnergyPlus/releases/download/v8.2.0-Update-1.2/EnergyPlus-8.2.0-8397c2e30b-Windows-x86_64.exe).
 
 Add `C:\Qt\Qt5.3.2\5.3\msvc2013_opengl\bin` to the System `Path` variable.
 
@@ -41,7 +41,7 @@ Clone the repository, create a build directory, and launch CMake:
 [[/images/Configuring-OpenStudio-Build-Environments/cmake.linux.png]]
 
 ### Mac
-Install Xcode, [CMake](http://www.cmake.org/files/v3.1/cmake-3.1.0-Darwin-universal.dmg), and [EnergyPlus 8.2.0 Update 1](https://github.com/NREL/EnergyPlus/releases/download/v8.2.0-Update-1.2/EnergyPlus-8.2.0-8397c2e30b-Darwin-x86_64-Debug.dmg).
+Install Xcode, [CMake](http://www.cmake.org/files/v3.1/cmake-3.1.1-Darwin-universal.dmg), and [EnergyPlus 8.2.0 Update 1](https://github.com/NREL/EnergyPlus/releases/download/v8.2.0-Update-1.2/EnergyPlus-8.2.0-8397c2e30b-Darwin-x86_64-Debug.dmg).
 
 Clone the repository, create a build directory, and launch CMake:
 
@@ -56,7 +56,7 @@ Clone the repository, create a build directory, and launch CMake:
 ### Prerequisites
 Install [msysGit](http://msysgit.github.io/)
 
-Install [CMake v3.1.0](http://www.cmake.org/files/v3.1/cmake-3.1.0-win32-x86.exe)
+Install [CMake v3.1.1](http://www.cmake.org/files/v3.1/cmake-3.1.1-win32-x86.exe)
 
 Install [EnergyPlus 8.2.0 Update 1](https://github.com/NREL/EnergyPlus/releases/download/v8.2.0-Update-1.2/EnergyPlus-8.2.0-8397c2e30b-Windows-x86_64.exe)
 
@@ -125,9 +125,9 @@ echo 'export CXX=/usr/bin/clang++-3.5' >> ~/.bashrc
 Build CMake 3:
 ```bash
 sudo apt-get install libncurses5-dev
-wget http://www.cmake.org/files/v3.1/cmake-3.1.0.tar.gz
-tar -xzf cmake-3.1.0.tar.gz
-cd cmake-3.1.0
+wget http://www.cmake.org/files/v3.1/cmake-3.1.1.tar.gz
+tar -xzf cmake-3.1.1.tar.gz
+cd cmake-3.1.1
 ./configure
 make -j2
 ```
@@ -143,7 +143,7 @@ sudo sh EnergyPlus-8.2.0-8397c2e30b-Linux-x86_64.sh
 ### Prerequisites
 Install [EnergyPlus 8.2.0 Update 1](https://github.com/NREL/EnergyPlus/releases/download/v8.2.0-Update-1.2/EnergyPlus-8.2.0-8397c2e30b-Darwin-x86_64.dmg)
 
-Install [CMake v3.1.0](http://www.cmake.org/files/v3.1/cmake-3.1.0-Darwin-universal.dmg) with the option of creating symbolic links in /usr/bin
+Install [CMake v3.1.1](http://www.cmake.org/files/v3.1/cmake-3.1.1-Darwin-universal.dmg) with the option of creating symbolic links in /usr/bin
 
 Install Xcode from the App Store
 
