@@ -128,6 +128,12 @@ sudo apt-get install python2.7-dev
 
 https://www.python.org/downloads/ Allow the installer to add python to the path. *Only Python 2.7 is tested currently. Only 32bit is tested currently. Only Release is tested.*
 
+To use the Python bindings from your build directory (e.g. C:\openstudio-python\build) copy all the OpenStudio dlls (along with dependencies) to C:\openstudio-python\build\OSCore-prefix\src\OSCore-build\Products\python\Release then set the following environment variable:
+
+```sh
+set PYTHONPATH = C:\openstudio-python\build\OSCore-prefix\src\OSCore-build\Products\python;C:\openstudio-python\build\OSCore-prefix\src\OSCore-build\Products\python\Release;C:\openstudio-python\openstudiocore\python;
+```
+
 ### MacOS
 
 Python should already be installed.
