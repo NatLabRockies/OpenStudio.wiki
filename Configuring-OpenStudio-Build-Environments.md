@@ -69,7 +69,7 @@ Install [Graphviz v2.38](http://www.graphviz.org/pub/graphviz/stable/windows/gra
 Ensure that you have the [.NET Framework 3.5 SP1](http://www.microsoft.com/en-us/download/details.aspx?id=22) installed
 
 #### For Using Radiance
-Install [Radiance v4.2a](https://openstudio.nrel.gov/accept/file/1043) using the installer
+Install [Radiance v4.2.2](https://github.com/NREL/Radiance/releases/tag/4.2.2)
 
 #### For Building Installer Packages
 Install [NSIS v3.0b1](http://prdownloads.sourceforge.net/nsis/nsis-3.0b1-setup.exe?download)
