@@ -86,9 +86,9 @@ Install [Qt v5.3.2 OpenGL](http://download.qt-project.org/official_releases/qt/5
 
 Append `C:\Qt\Qt5.3.2\5.3\msvc2013_opengl\bin;` to the System `Path` variable
 
-Extract [Swig v3.0.2](http://developer.nrel.gov/downloads/buildings/openstudio/src/swigwin-3.0.2.zip) to `C:\swig`
+Extract [Swig v3.0.5](http://prdownloads.sourceforge.net/swig/swigwin-3.0.5.zip) to `C:\swig`
 
-Append `C:\swig\swigwin-3.0.2;` to the System `Path` variable
+Append `C:\swig\swigwin-3.0.5;` to the System `Path` variable
 
 #### 64-bit
 Install [Boost v1.55.0b2 x64](http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/boost_1_55_0-msvc-12.0-64.exe/download)
@@ -147,7 +147,7 @@ Install [CMake v3.0.1](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-univ
 
 Install Xcode from the App Store
 
-Install [Swig v3.0.2](http://developer.nrel.gov/downloads/buildings/openstudio/src/swig-3.0.2.tar.gz)
+Install [Swig v3.0.5](http://prdownloads.sourceforge.net/swig/swig-3.0.5.tar.gz)
 ```bash
 curl -LO ftp://ftp.csx.cam.ac.uk/pub/software/programming/pcre/pcre-8.36.tar.gz
 tar -xzf pcre-8.36.tar.gz
@@ -158,16 +158,15 @@ make
 sudo make install
 cd ..
 rm -rf pcre-8.36
-curl -LO http://developer.nrel.gov/downloads/buildings/openstudio/src/swig-3.0.2.tar.gz
-tar -xzf swig-3.0.2.tar.gz
-rm swig-3.0.2.tar.gz
-cd swig-3.0.2
-patch -p1 < ~/openstudio/dependencies/swig_ruby_patch.patch
+curl -LO http://developer.nrel.gov/downloads/buildings/openstudio/src/swig-3.0.5.tar.gz
+tar -xzf swig-3.0.5.tar.gz
+rm swig-3.0.5.tar.gz
+cd swig-3.0.5
 ./configure
 make
 sudo make install
 cd ..
-rm -rf swig-3.0.2
+rm -rf swig-3.0.5
 ```
 
 Modify `~/.bash_profile` to help give CMake defaults for the build options
