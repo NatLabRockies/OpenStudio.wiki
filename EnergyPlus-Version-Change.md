@@ -40,8 +40,6 @@ Update ModelToRad.rb version strings.
 
 Update DaylightSim_Test.rb version strings.
 
-Update ModelToRad_Test.rb version strings.
-
 Update AdvancedRubyWorkflow1_Test.rb version strings.
 
 Update AdvancedRubyWorkflow3_Test.rb version strings.
