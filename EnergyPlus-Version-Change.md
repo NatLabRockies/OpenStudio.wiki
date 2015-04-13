@@ -36,10 +36,6 @@ Update IddFile_GTest.cpp version strings.
 
 Update RunManagerHelpers.rb version strings.
 
-Update ModelToRad.rb version strings.
-
-Update DaylightSim_Test.rb version strings.
-
 Update AdvancedRubyWorkflow1_Test.rb version strings.
 
 Update AdvancedRubyWorkflow3_Test.rb version strings.
