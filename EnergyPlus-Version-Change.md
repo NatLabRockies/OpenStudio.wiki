@@ -36,8 +36,6 @@ Update IddFile_GTest.cpp version strings.
 
 Update RunManagerHelpers.rb version strings.
 
-Update TimeDependentValuation_Test.rb version strings.
-
 Update ModelToRad.rb version strings.
 
 Update DaylightSim_Test.rb version strings.
