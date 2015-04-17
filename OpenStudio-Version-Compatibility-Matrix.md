@@ -1,9 +1,8 @@
-OpenStudio Release Builds: http://developer.nrel.gov/downloads/buildings/openstudio/releases/
-
-OpenStudio Iteration Builds: http://developer.nrel.gov/downloads/buildings/openstudio/builds/
-
 | OS Ver  | EnergyPlus       | SketchUp   | Ruby |
 |---------|------------------|------------|------|
+| v1.7.2  | 8.3.0            | 2015       | 2.0  |
+| v1.7.1  | 8.2.0-8397c2e30b | 2015       | 2.0  |
+| v1.7.0  | 8.2.0-8397c2e30b | 2015       | 2.0  |
 | v1.6.3  | 8.2.0-8397c2e30b | 2015       | 2.0  |
 | v1.6.2  | 8.2.0-8397c2e30b | 2015       | 2.0  |
 | v1.6.1  | 8.2.0-8397c2e30b | 2015       | 2.0  |
