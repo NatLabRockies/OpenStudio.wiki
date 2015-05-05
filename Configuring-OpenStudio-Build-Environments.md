@@ -23,7 +23,7 @@
 This is the fastest, most reliable method of getting a working OpenStudio build.  These instructions assume that you have successfully [cloned the OpenStudio repository](Using-OpenStudio-with-Git-and-GitHub#cloning-the-repository-to-your-local-computer) already.
 
 ### Windows
-Install Visual Studio 2013, [Visual Studio 2013 Update 4](http://go.microsoft.com/fwlink/?LinkId=510314), [CMake v3.2.0-rc2](http://www.cmake.org/files/v3.2/cmake-3.2.0-rc2-win32-x86.exe), [Qt v5.4.1](http://download.qt-project.org/official_releases/qt/5.4/5.4.1/qt-opensource-windows-x86-msvc2013-5.4.1.exe), [msysGit](http://msysgit.github.io/), and [EnergyPlus 8.2.0 Update 1](https://github.com/NREL/EnergyPlus/releases/download/v8.2.0-Update-1.2/EnergyPlus-8.2.0-8397c2e30b-Windows-x86_64.exe).
+Install Visual Studio 2013, [Visual Studio 2013 Update 4](http://go.microsoft.com/fwlink/?LinkId=510314), [CMake v3.2.0](http://www.cmake.org/files/v3.2/cmake-3.2.0-win32-x86.exe), [Qt v5.4.1](http://download.qt-project.org/official_releases/qt/5.4/5.4.1/qt-opensource-windows-x86-msvc2013-5.4.1.exe), [msysGit](http://msysgit.github.io/), and [EnergyPlus 8.3.0](https://github.com/NREL/EnergyPlus/releases/download/v8.3.0/EnergyPlus-8.3.0-6d97d074ea-Windows-x86_64.exe).
 
 Add `C:\Qt\Qt5.4.1\5.4\msvc2013\bin` to the System `Path` variable.
 
@@ -32,7 +32,7 @@ Clone the repository, create a build directory, and launch CMake:
 [[/images/Configuring-OpenStudio-Build-Environments/cmake.windows.png]]
 
 ### Linux
-Install the command line tools and [EnergyPlus 8.2.0 Update 1](https://github.com/NREL/EnergyPlus/releases/download/v8.2.0-Update-1.2/EnergyPlus-8.2.0-8397c2e30b-Linux-x86_64.sh).
+Install the command line tools and [EnergyPlus 8.3.0](https://github.com/NREL/EnergyPlus/releases/download/v8.3.0/EnergyPlus-8.3.0-6d97d074ea-Linux-x86_64.sh).
 
     sudo apt-get install dpkg-dev git cmake-curses-gui qt5-default libqt5webkit5-dev libboost1.55-all-dev swig ruby2.0 libssl-dev libxt-dev
 
@@ -41,7 +41,7 @@ Clone the repository, create a build directory, and launch CMake:
 [[/images/Configuring-OpenStudio-Build-Environments/cmake.linux.png]]
 
 ### Mac
-Install Xcode, [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-universal.dmg), and [EnergyPlus 8.2.0 Update 1](https://github.com/NREL/EnergyPlus/releases/download/v8.2.0-Update-1.2/EnergyPlus-8.2.0-8397c2e30b-Darwin-x86_64-Debug.dmg).
+Install Xcode, [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-universal.dmg), and [EnergyPlus 8.3.0](https://github.com/NREL/EnergyPlus/releases/download/v8.3.0/EnergyPlus-8.3.0-6d97d074ea-Darwin-x86_64.dmg).
 
 Clone the repository, create a build directory, and launch CMake:
 
@@ -56,9 +56,9 @@ Clone the repository, create a build directory, and launch CMake:
 ### Prerequisites
 Install [msysGit](http://msysgit.github.io/)
 
-Install [CMake v3.2.0-rc2](http://www.cmake.org/files/v3.2/cmake-3.2.0-rc2-win32-x86.exe)
+Install [CMake v3.2.0](http://www.cmake.org/files/v3.2/cmake-3.2.0-win32-x86.exe)
 
-Install [EnergyPlus 8.2.0 Update 1](https://github.com/NREL/EnergyPlus/releases/download/v8.2.0-Update-1.2/EnergyPlus-8.2.0-8397c2e30b-Windows-x86_64.exe)
+Install [EnergyPlus 8.3.0](https://github.com/NREL/EnergyPlus/releases/download/v8.3.0/EnergyPlus-8.3.0-6d97d074ea-Windows-x86_64.exe)
 
 #### For Building Documentation
 Install [Doxygen v1.8.8](http://ftp.stack.nl/pub/users/dimitri/doxygen-1.8.8-setup.exe) (v1.8.9 may cause issues generating inheritance diagrams)
@@ -125,23 +125,23 @@ echo 'export CXX=/usr/bin/clang++-3.5' >> ~/.bashrc
 Build CMake 3:
 ```bash
 sudo apt-get install libncurses5-dev
-wget http://www.cmake.org/files/v3.2/cmake-3.2.0-rc2.tar.gz
-tar -xzf cmake-3.2.0-rc2.tar.gz
-cd cmake-3.2.0-rc2
+wget http://www.cmake.org/files/v3.2/cmake-3.2.0.tar.gz
+tar -xzf cmake-3.2.0.tar.gz
+cd cmake-3.2.0
 ./configure
 make -j2
 ```
 
-EnergyPlus 8.2.0 Update 1
+EnergyPlus 8.3.0
 ```bash
-wget https://github.com/NREL/EnergyPlus/releases/download/v8.2.0-Update-1.2/EnergyPlus-8.2.0-8397c2e30b-Linux-x86_64.sh
-sudo sh EnergyPlus-8.2.0-8397c2e30b-Linux-x86_64.sh
+wget https://github.com/NREL/EnergyPlus/releases/download/v8.3.0/EnergyPlus-8.3.0-6d97d074ea-Linux-x86_64.sh
+sudo sh EnergyPlus-8.3.0-6d97d074ea-Linux-x86_64.sh
 ```
 
 ## Mac Configuration
 
 ### Prerequisites
-Install [EnergyPlus 8.2.0 Update 1](https://github.com/NREL/EnergyPlus/releases/download/v8.2.0-Update-1.2/EnergyPlus-8.2.0-8397c2e30b-Darwin-x86_64.dmg)
+Install [EnergyPlus 8.3.0](https://github.com/NREL/EnergyPlus/releases/download/v8.3.0/EnergyPlus-8.3.0-6d97d074ea-Darwin-x86_64.dmg)
 
 Install [CMake v3.0.1](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-universal.dmg) with the option of creating symbolic links in /usr/bin.  CMake v3.1.1 and later may cause the build/packaging to fail on mac.
 
