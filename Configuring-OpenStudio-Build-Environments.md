@@ -130,6 +130,7 @@ tar -xzf cmake-3.2.0.tar.gz
 cd cmake-3.2.0
 ./configure
 make -j2
+sudo make install
 ```
 
 EnergyPlus 8.3.0
