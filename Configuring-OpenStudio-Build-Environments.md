@@ -111,26 +111,26 @@ Build Dependencies:
 sudo apt-get install dpkg-dev git qt5-default libqt5webkit5-dev libboost1.55-all-dev ruby2.0 ruby2.0-dev libssl-dev libxt-dev doxygen graphviz
 ```
 
+Build CMake 3:
+```bash
+sudo apt-get install libncurses5-dev
+wget http://www.cmake.org/files/v3.2/cmake-3.2.2.tar.gz
+tar -xzf cmake-3.2.2.tar.gz
+cd cmake-3.2.2
+./configure
+make -j2
+sudo make install
+```
+
 For much faster builds, compile with Clang:
 ```bash
 sudo su
 wget -O - http://llvm.org/apt/llvm-snapshot.gpg.key|apt-key add -
-apt-add-repository 'deb http://llvm.org/apt/trusty/ llvm-toolchain-trusty-3.5 main'
-apt-get install clang-3.5
+apt-add-repository 'deb http://llvm.org/apt/trusty/ llvm-toolchain-trusty-3.6 main'
+apt-get install clang-3.6
 exit
-echo 'export CC=/usr/bin/clang-3.5' >> ~/.bashrc
-echo 'export CXX=/usr/bin/clang++-3.5' >> ~/.bashrc
-```
-
-Build CMake 3:
-```bash
-sudo apt-get install libncurses5-dev
-wget http://www.cmake.org/files/v3.2/cmake-3.2.0.tar.gz
-tar -xzf cmake-3.2.0.tar.gz
-cd cmake-3.2.0
-./configure
-make -j2
-sudo make install
+echo 'export CC=/usr/bin/clang-3.6' >> ~/.bashrc
+echo 'export CXX=/usr/bin/clang++-3.6' >> ~/.bashrc
 ```
 
 EnergyPlus 8.3.0
