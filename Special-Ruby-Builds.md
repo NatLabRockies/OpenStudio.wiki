@@ -84,5 +84,5 @@ bin/gem install bundler --no-rdoc --no-ri
 rm lib/libruby-static.a
 rm lib/ruby/gems/2.0.0/cache/*
 cd ..
-tar -jcvf ruby-2.0.0-p594-aws-Linux-x86_64.tar.bz2 ruby-2.0.0-aws-Linux-x86_64
+tar -jcvf ruby-2.0.0-p645-aws-Linux-x86_64.tar.bz2 ruby-2.0.0-aws-Linux-x86_64
 ```
