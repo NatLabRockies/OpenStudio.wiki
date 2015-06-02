@@ -23,9 +23,9 @@
 This is the fastest, most reliable method of getting a working OpenStudio build.  These instructions assume that you have successfully [cloned the OpenStudio repository](Using-OpenStudio-with-Git-and-GitHub#cloning-the-repository-to-your-local-computer) already.
 
 ### Windows
-Install Visual Studio 2013, [Visual Studio 2013 Update 4](http://go.microsoft.com/fwlink/?LinkId=510314), [CMake v3.2.0](http://www.cmake.org/files/v3.2/cmake-3.2.0-win32-x86.exe), [Qt v5.4.1](http://download.qt-project.org/official_releases/qt/5.4/5.4.1/qt-opensource-windows-x86-msvc2013-5.4.1.exe), [msysGit](http://msysgit.github.io/), and [EnergyPlus 8.3.0](https://github.com/NREL/EnergyPlus/releases/download/v8.3.0/EnergyPlus-8.3.0-6d97d074ea-Windows-x86_64.exe).
+Install Visual Studio 2013, [Visual Studio 2013 Update 4](http://go.microsoft.com/fwlink/?LinkId=510314), [CMake v3.2.3](http://www.cmake.org/files/v3.2/cmake-3.2.3-win32-x86.exe), [Qt v5.3.2](http://download.qt.io/archive/qt/5.3/5.3.2/qt-opensource-windows-x86-msvc2013_64_opengl-5.3.2.exe), [msysGit](http://msysgit.github.io/), and [EnergyPlus 8.3.0](https://github.com/NREL/EnergyPlus/releases/download/v8.3.0/EnergyPlus-8.3.0-6d97d074ea-Windows-x86_64.exe).
 
-Add `C:\Qt\Qt5.4.1\5.4\msvc2013\bin` to the System `Path` variable.
+Add `C:\Qt\Qt5.3.2\5.3\msvc2013_64_opengl\bin` to the System `Path` variable.
 
 Clone the repository, create a build directory, and launch CMake:
 
@@ -56,12 +56,12 @@ Clone the repository, create a build directory, and launch CMake:
 ### Prerequisites
 Install [msysGit](http://msysgit.github.io/)
 
-Install [CMake v3.2.0](http://www.cmake.org/files/v3.2/cmake-3.2.0-win32-x86.exe)
+Install [CMake v3.2.3](http://www.cmake.org/files/v3.2/cmake-3.2.3-win32-x86.exe)
 
 Install [EnergyPlus 8.3.0](https://github.com/NREL/EnergyPlus/releases/download/v8.3.0/EnergyPlus-8.3.0-6d97d074ea-Windows-x86_64.exe)
 
 #### For Building Documentation
-Install [Doxygen v1.8.8](http://ftp.stack.nl/pub/users/dimitri/doxygen-1.8.8-setup.exe) (v1.8.9 may cause issues generating inheritance diagrams)
+Install [Doxygen v1.8.9.1]http://ftp.stack.nl/pub/users/dimitri/doxygen-1.8.9.1-setup.exe)
 
 Install [Graphviz v2.38](http://www.graphviz.org/pub/graphviz/stable/windows/graphviz-2.38.msi)
 
@@ -82,9 +82,9 @@ Install Visual Studio 2013, as well as [Visual Studio 2013 Update 4](http://go.m
 
 Install [Boost v1.55.0b2](http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/boost_1_55_0-msvc-12.0-32.exe/download), or use the CMake option `BUILD_BOOST`
 
-Install [Qt v5.4.1](http://download.qt-project.org/official_releases/qt/5.4/5.4.1/qt-opensource-windows-x86-msvc2013-5.4.1.exe)
+Install [Qt v5.3.2](http://download.qt.io/archive/qt/5.3/5.3.2/qt-opensource-windows-x86-msvc2013_opengl-5.3.2.exe)
 
-Append `C:\Qt\Qt5.4.1\5.4\msvc2013\bin;` to the System `Path` variable
+Append `C:\Qt\Qt5.3.2\5.3\msvc2013_opengl\bin;` to the System `Path` variable
 
 Extract [Swig v3.0.5](http://prdownloads.sourceforge.net/swig/swigwin-3.0.5.zip) to `C:\swig`
 
@@ -93,8 +93,8 @@ Append `C:\swig\swigwin-3.0.5;` to the System `Path` variable
 #### 64-bit
 Install [Boost v1.55.0b2 x64](http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/boost_1_55_0-msvc-12.0-64.exe/download)
 
-Install [Qt v5.4.1 x64](http://download.qt-project.org/official_releases/qt/5.4/5.4.1/qt-opensource-windows-x86-msvc2013_64-5.4.1.exe)
-Append `C:\Qt\Qt5.4.1\5.4\msvc2013_64\bin;` to the System `Path` variable
+Install [Qt v5.3.2 x64](http://download.qt.io/archive/qt/5.3/5.3.2/qt-opensource-windows-x86-msvc2013_64_opengl-5.3.2.exe)
+Append `C:\Qt\Qt5.3.2\5.3\msvc2013_64_opengl\bin;` to the System `Path` variable
 
 The `BUILD_SWIG` CMake option is _required_ for 64-bit builds, so it should be enabled.
 
@@ -114,9 +114,9 @@ sudo apt-get install dpkg-dev git qt5-default libqt5webkit5-dev libboost1.55-all
 Build CMake 3:
 ```bash
 sudo apt-get install libncurses5-dev
-wget http://www.cmake.org/files/v3.2/cmake-3.2.2.tar.gz
-tar -xzf cmake-3.2.2.tar.gz
-cd cmake-3.2.2
+wget http://www.cmake.org/files/v3.2/cmake-3.2.3.tar.gz
+tar -xzf cmake-3.2.3.tar.gz
+cd cmake-3.2.3
 ./configure
 make -j2
 sudo make install
@@ -181,7 +181,7 @@ echo 'export SDKROOT=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX
 > Download the Auxiliary Tools for Xcode - Late July 2012 from https://developer.apple.com/downloads/ then drag PackageMaker.app to `/Applications/`
 
 #### For Building Documentation
-Download [Doxygen v1.8.8](http://ftp.stack.nl/pub/users/dimitri/Doxygen-1.8.8.dmg) and drag it to Applications (v1.8.9 may cause issues generating inheritance diagrams)
+Download [Doxygen v1.8.9.1](http://ftp.stack.nl/pub/users/dimitri/Doxygen-1.8.9.1.dmg) and drag it to Applications
 
 Install [Graphviz v2.36.0](http://www.graphviz.org/pub/graphviz/stable/macos/mountainlion/graphviz-2.36.0.pkg)
 
@@ -200,7 +200,7 @@ cd ..
 rm -rf boost_1_55_0
 ```
 
-Install [Qt v5.4.1](http://download.qt-project.org/official_releases/qt/5.4/5.4.1/qt-opensource-mac-x64-clang-5.4.1.dmg) to `/usr/local/Qt5.4.1`, and add the bin directory to the path
+Install [Qt v5.3.2]http://download.qt.io/archive/qt/5.3/5.3.2/qt-opensource-mac-x64-clang-5.3.2.dmg) to `/usr/local/Qt5.3.2`, and add the bin directory to the path
 ```bash
-echo 'export PATH=$PATH:/usr/local/Qt5.4.1/5.4/clang_64/bin' >> ~/.bash_profile
+echo 'export PATH=$PATH:/usr/local/Qt5.3.2/5.3/clang_64/bin' >> ~/.bash_profile
 ```
