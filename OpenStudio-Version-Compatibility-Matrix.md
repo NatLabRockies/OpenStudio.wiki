@@ -99,7 +99,7 @@
 | v0.4.1  | 6.0              | 7, 8       | 1.8  |            | 2011-07-01 |
 | v0.4.0  | 6.0              | 7, 8       | 1.8  |            | 2011-06-24 |
 
-Legacy OpenStudio SketchUp Plug-in: http://developer.nrel.gov/downloads/buildings/openstudio/legacy-plugin/
+Legacy OpenStudio SketchUp Plug-in: https://github.com/NREL/legacy-openstudio/releases
 
 | Legacy  | EnergyPlus | SketchUp      | 
 |---------|------------|---------------|
