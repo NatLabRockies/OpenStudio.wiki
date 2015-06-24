@@ -61,7 +61,9 @@ Install [CMake v3.2.3](http://www.cmake.org/files/v3.2/cmake-3.2.3-win32-x86.exe
 Install [EnergyPlus 8.3.0](https://github.com/NREL/EnergyPlus/releases/download/v8.3.0/EnergyPlus-8.3.0-6d97d074ea-Windows-x86_64.exe)
 
 #### For Building Documentation
-Install [Doxygen v1.8.9.1]http://ftp.stack.nl/pub/users/dimitri/doxygen-1.8.9.1-setup.exe)
+Install [Doxygen v1.8.8]http://ftp.stack.nl/pub/users/dimitri/doxygen-1.8.8-setup.exe)
+
+(The searchengine feature in >=1.8.9 is broken)
 
 Install [Graphviz v2.38](http://www.graphviz.org/pub/graphviz/stable/windows/graphviz-2.38.msi)
 
@@ -181,7 +183,9 @@ echo 'export SDKROOT=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX
 > Download the Auxiliary Tools for Xcode - Late July 2012 from https://developer.apple.com/downloads/ then drag PackageMaker.app to `/Applications/`
 
 #### For Building Documentation
-Download [Doxygen v1.8.9.1](http://ftp.stack.nl/pub/users/dimitri/Doxygen-1.8.9.1.dmg) and drag it to Applications
+Download [Doxygen v1.8.8](http://ftp.stack.nl/pub/users/dimitri/Doxygen-1.8.8.dmg) and drag it to Applications
+
+(The searchengine feature in >=1.8.9 is broken)
 
 Install [Graphviz v2.36.0](http://www.graphviz.org/pub/graphviz/stable/macos/mountainlion/graphviz-2.36.0.pkg)
 
