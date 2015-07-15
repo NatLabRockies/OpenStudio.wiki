@@ -204,7 +204,7 @@ cd ..
 rm -rf boost_1_55_0
 ```
 
-Install [Qt v5.3.2]http://download.qt.io/archive/qt/5.3/5.3.2/qt-opensource-mac-x64-clang-5.3.2.dmg) to `/usr/local/Qt5.3.2`, and add the bin directory to the path
+Download the [Qt Online Installer](http://download.qt.io/official_releases/online_installers/qt-unified-mac-x64-online.dmg), and install `5.3 clang 64-bit` to `/usr/local/Qt`, and then add the bin directory to the path
 ```bash
-echo 'export PATH=$PATH:/usr/local/Qt5.3.2/5.3/clang_64/bin' >> ~/.bash_profile
+echo 'export PATH=$PATH:/usr/local/Qt/5.3/clang_64/bin' >> ~/.bash_profile
 ```
