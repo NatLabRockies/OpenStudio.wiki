@@ -23,7 +23,7 @@
 This is the fastest, most reliable method of getting a working OpenStudio build.  These instructions assume that you have successfully [cloned the OpenStudio repository](Using-OpenStudio-with-Git-and-GitHub#cloning-the-repository-to-your-local-computer) already.
 
 ### Windows
-Install Visual Studio 2013, [Visual Studio 2013 Update 4](http://go.microsoft.com/fwlink/?LinkId=510314), [CMake v3.2.3](http://www.cmake.org/files/v3.2/cmake-3.2.3-win32-x86.exe), [Qt v5.3.2](http://download.qt.io/archive/qt/5.3/5.3.2/qt-opensource-windows-x86-msvc2013_64_opengl-5.3.2.exe), [msysGit](http://msysgit.github.io/), and [EnergyPlus 8.3.0](https://github.com/NREL/EnergyPlus/releases/download/v8.3.0/EnergyPlus-8.3.0-6d97d074ea-Windows-x86_64.exe).
+Install Visual Studio 2013, [Visual Studio 2013 Update 4](http://go.microsoft.com/fwlink/?LinkId=510314), [CMake v3.3.0](http://www.cmake.org/files/v3.2/cmake-3.3.0-win32-x86.exe), [Qt v5.3.2](http://download.qt.io/archive/qt/5.3/5.3.2/qt-opensource-windows-x86-msvc2013_64_opengl-5.3.2.exe), [msysGit](http://msysgit.github.io/), and [EnergyPlus 8.3.0](https://github.com/NREL/EnergyPlus/releases/download/v8.3.0/EnergyPlus-8.3.0-6d97d074ea-Windows-x86_64.exe).
 
 Add `C:\Qt\Qt5.3.2\5.3\msvc2013_64_opengl\bin` to the System `Path` variable.
 
@@ -56,7 +56,7 @@ Clone the repository, create a build directory, and launch CMake:
 ### Prerequisites
 Install [msysGit](http://msysgit.github.io/)
 
-Install [CMake v3.2.3](http://www.cmake.org/files/v3.2/cmake-3.2.3-win32-x86.exe)
+Install [CMake v3.3.0](http://www.cmake.org/files/v3.2/cmake-3.3.0-win32-x86.exe)
 
 Install [EnergyPlus 8.3.0](https://github.com/NREL/EnergyPlus/releases/download/v8.3.0/EnergyPlus-8.3.0-6d97d074ea-Windows-x86_64.exe)
 
@@ -88,9 +88,9 @@ Install [Qt v5.3.2](http://download.qt.io/archive/qt/5.3/5.3.2/qt-opensource-win
 
 Append `C:\Qt\Qt5.3.2\5.3\msvc2013_opengl\bin;` to the System `Path` variable
 
-Extract [Swig v3.0.5](http://prdownloads.sourceforge.net/swig/swigwin-3.0.5.zip) to `C:\swig`
+Extract [Swig v3.0.6](http://prdownloads.sourceforge.net/swig/swigwin-3.0.6.zip) to `C:\swig`
 
-Append `C:\swig\swigwin-3.0.5;` to the System `Path` variable
+Append `C:\swig\swigwin-3.0.6;` to the System `Path` variable
 
 #### 64-bit
 Install [Boost v1.55.0b2 x64](http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/boost_1_55_0-msvc-12.0-64.exe/download)
@@ -116,9 +116,9 @@ sudo apt-get install dpkg-dev git qt5-default libqt5webkit5-dev libboost1.55-all
 Build CMake 3:
 ```bash
 sudo apt-get install libncurses5-dev
-wget http://www.cmake.org/files/v3.2/cmake-3.2.3.tar.gz
-tar -xzf cmake-3.2.3.tar.gz
-cd cmake-3.2.3
+wget http://www.cmake.org/files/v3.2/cmake-3.3.0.tar.gz
+tar -xzf cmake-3.3.0.tar.gz
+cd cmake-3.3.0
 ./configure
 make -j2
 sudo make install
@@ -150,7 +150,7 @@ Install [CMake v3.0.1](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-univ
 
 Install Xcode from the App Store
 
-Install [Swig v3.0.5](http://prdownloads.sourceforge.net/swig/swig-3.0.5.tar.gz)
+Install [Swig v3.0.6](http://prdownloads.sourceforge.net/swig/swig-3.0.6.tar.gz)
 ```bash
 curl -LO ftp://ftp.csx.cam.ac.uk/pub/software/programming/pcre/pcre-8.36.tar.gz
 tar -xzf pcre-8.36.tar.gz
@@ -161,15 +161,15 @@ make
 sudo make install
 cd ..
 rm -rf pcre-8.36
-curl -LO http://developer.nrel.gov/downloads/buildings/openstudio/src/swig-3.0.5.tar.gz
-tar -xzf swig-3.0.5.tar.gz
-rm swig-3.0.5.tar.gz
-cd swig-3.0.5
+curl -LO http://developer.nrel.gov/downloads/buildings/openstudio/src/swig-3.0.6.tar.gz
+tar -xzf swig-3.0.6.tar.gz
+rm swig-3.0.6.tar.gz
+cd swig-3.0.6
 ./configure
 make
 sudo make install
 cd ..
-rm -rf swig-3.0.5
+rm -rf swig-3.0.6
 ```
 
 Modify `~/.bash_profile` to help give CMake defaults for the build options
