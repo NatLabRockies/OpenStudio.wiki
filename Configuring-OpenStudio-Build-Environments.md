@@ -61,7 +61,7 @@ Install [CMake v3.3.0](http://www.cmake.org/files/v3.2/cmake-3.3.0-win32-x86.exe
 Install [EnergyPlus 8.3.0](https://github.com/NREL/EnergyPlus/releases/download/v8.3.0/EnergyPlus-8.3.0-6d97d074ea-Windows-x86_64.exe)
 
 #### For Building Documentation
-Install [Doxygen v1.8.8]http://ftp.stack.nl/pub/users/dimitri/doxygen-1.8.8-setup.exe)
+Install [Doxygen v1.8.8](http://ftp.stack.nl/pub/users/dimitri/doxygen-1.8.8-setup.exe)
 
 (The searchengine feature in >=1.8.9 is broken)
 
