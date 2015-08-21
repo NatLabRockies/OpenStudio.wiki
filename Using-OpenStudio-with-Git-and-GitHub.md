@@ -99,13 +99,13 @@ The [user.name setting](https://help.github.com/articles/setting-your-username-i
 On Windows, it is recommended to check out code using Windows style line endings and commit Unix-style line endings:
 
 ```bash
-git config --global user.autocrlf true
+git config --global core.autocrlf true
 ```
 
 On other platforms, it is recommended to checkout as-is, commit Unix-style line endings:
 
 ```bash
-git config --global user.autocrlf input
+git config --global core.autocrlf input
 ```
 
 There are [many more configuration settings](http://git-scm.com/book/en/Customizing-Git-Git-Configuration) as well.  To see all of your current settings:
