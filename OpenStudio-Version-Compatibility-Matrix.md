@@ -1,7 +1,8 @@
 |         | EnergyPlus       | Radiance | SketchUp   | Ruby | SHA        | Released   |
 |---------|------------------|----------|------------|------|------------|------------|
-| v1.8.4  | 8.3.0            | 5.0.a.4  | 2015       | 2.0  |            |            |
-| v1.8.3  | 8.3.0            |          | 2015       | 2.0  |            |            |
+| v1.8.5  | 8.3.0            | 5.0.a.4  | 2015       | 2.0  | e1a622b890 | 2015-09-04 |
+| v1.8.4  | 8.3.0            | 5.0.a.4  | 2015       | 2.0  | 338a99f809 | 2015-08-27 |
+| v1.8.3  | 8.3.0            |          | 2015       | 2.0  | 05cc91dce4 | 2015-08-10 |
 | v1.8.2  | 8.3.0            |          | 2015       | 2.0  | b03973519a | 2015-07-24 |
 | v1.8.1  | 8.3.0            |          | 2015       | 2.0  | 5d1aadadea | 2015-07-14 |
 | v1.8.0  | 8.3.0            |          | 2015       | 2.0  | 97b69c8a8d | 2015-06-26 |
@@ -112,7 +113,7 @@
 - [multi_json v1.11.0](https://rubygems.org/gems/multi_json/versions/1.11.0)
 - [net-scp v1.2.1](https://rubygems.org/gems/net-scp/versions/1.2.1)
 - [net-ssh v2.9.2](https://rubygems.org/gems/net-ssh/versions/2.9.2)
-- [openstudio-aws v0.4.0](https://rubygems.org/gems/openstudio-aws/versions/0.4.0.alpha2)
+- [openstudio-aws v0.4.0.pre1](https://rubygems.org/gems/openstudio-aws/versions/0.4.0.pre1)
 - [rake v0.9.6](https://rubygems.org/gems/rake/versions/0.9.6)
 - [rdoc v4.0.0](https://rubygems.org/gems/rdoc/versions/4.0.0)
 - [semantic v1.4.1](https://rubygems.org/gems/semantic/versions/1.4.1)
