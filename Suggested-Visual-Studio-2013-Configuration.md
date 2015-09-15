@@ -5,7 +5,7 @@ This document recommends resources and modifications that may improve your exper
 ## Strongly Recommended:
 
 #### Debugger Visualizers
-Copy the contents of the [Visualizers](https://github.com/NREL/OpenStudio/tree/DependencyUpdate/developer/msvc/Visualizers) directory to `C:\Program Files (x86)\Microsoft Visual Studio 12.0\Common7\Packages\Debugger\Visualizers`.  This will allow you to easily inspect and debug Boost and Qt objects within Visual Studio.
+Copy the contents of the [Visualizers](https://github.com/NREL/OpenStudio/tree/develop/developer/msvc/Visualizers) directory to `C:\Program Files (x86)\Microsoft Visual Studio 12.0\Common7\Packages\Debugger\Visualizers`.  This will allow you to easily inspect and debug Boost and Qt objects within Visual Studio.
 
 #### Add Syntax Highlighting to .i Files
 In `TOOLS -> Options -> Text Editor -> File Extension`, add the `i` extension with the `Microsoft Visual C++` editor.
