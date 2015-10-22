@@ -28,6 +28,8 @@ In openstudiocore/ruby/openstudio/sketchup_plugin/lib/PluginManager.rb, update t
 
 In top level CMakeLists.txt update ENERGYPLUS_VERSION.
 
+In openstudiocore/CMakeLists.txt update E+ version
+
 Update IddFile_GTest.cpp version strings.
 
 Update RunManagerHelpers.rb version strings.
@@ -41,8 +43,6 @@ Update ParallelEnergyPlus_Test.rb version strings.
 Update RunManagerWatcher_Test.rb version strings.
 
 Version translate openstudiocore/resources/runmanager/5ZoneWarmest.idf
-
-Update #define ENERGYPLUS_VERSION "8.1" in ForwardTranslator.cpp
 
 When field names change leave the field name unmodified in the Model API, but add a comment indicating the new name of the field in EnergyPlus.  See [here](https://github.com/NREL/OpenStudio/blob/c5bad04b2c03ddecf3bae3dd7d7721a56029212b/openstudiocore/src/model/ZoneHVACHighTemperatureRadiant.hpp#L62) for example.
 
