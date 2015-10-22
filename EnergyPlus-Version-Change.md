@@ -14,8 +14,6 @@ Copy new Energy+.idd from EnergyPlus installation to openstudiocore/resources/en
 
 Version translate idf files located in openstudiocore/resources/ using the EnergyPlus version translator.
 
-Update openstudiocore/ruby/openstudio/energyplus/find_energyplus.rb build_version method.
-
 Update various example files in openstudiocore/ruby/openstudio/examples which use find_energyplus.
 
 Update various test files in openstudiocore/ruby/openstudio/examples/test which use find_energyplus.
