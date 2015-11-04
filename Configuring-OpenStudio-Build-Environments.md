@@ -23,7 +23,7 @@
 This is the fastest, most reliable method of getting a working OpenStudio build.  These instructions assume that you have successfully [cloned the OpenStudio repository](Using-OpenStudio-with-Git-and-GitHub#cloning-the-repository-to-your-local-computer) already.
 
 ### Windows
-Install Visual Studio 2013, [Visual Studio 2013 Update 5](http://go.microsoft.com/fwlink/?LinkId=510314), [CMake v3.3.0](http://www.cmake.org/files/v3.3/cmake-3.3.0-win32-x86.exe), [Qt v5.3.2](http://download.qt.io/archive/qt/5.3/5.3.2/qt-opensource-windows-x86-msvc2013_64_opengl-5.3.2.exe), [msysGit](http://msysgit.github.io/), and [EnergyPlus 8.3.0](https://github.com/NREL/EnergyPlus/releases/download/v8.3.0/EnergyPlus-8.3.0-6d97d074ea-Windows-x86_64.exe).
+Install Visual Studio 2013, [Visual Studio 2013 Update 5](http://go.microsoft.com/fwlink/?LinkId=510314), [CMake v3.3.0](http://www.cmake.org/files/v3.3/cmake-3.3.0-win32-x86.exe), [Qt v5.3.2](http://download.qt.io/archive/qt/5.3/5.3.2/qt-opensource-windows-x86-msvc2013_64_opengl-5.3.2.exe), and [msysGit](http://msysgit.github.io/).
 
 Add `C:\Qt\Qt5.3.2\5.3\msvc2013_64_opengl\bin` to the System `Path` variable.
 
@@ -32,8 +32,6 @@ Clone the repository, create a build directory, and launch CMake:
 [[/images/Configuring-OpenStudio-Build-Environments/cmake.windows.png]]
 
 ### Linux
-Install the command line tools and [EnergyPlus 8.3.0](https://github.com/NREL/EnergyPlus/releases/download/v8.3.0/EnergyPlus-8.3.0-6d97d074ea-Linux-x86_64.sh).
-
     sudo apt-get install dpkg-dev git cmake-curses-gui qt5-default libqt5webkit5-dev libboost1.55-all-dev swig ruby2.0 libssl-dev libxt-dev
 
 Clone the repository, create a build directory, and launch CMake:
@@ -41,7 +39,7 @@ Clone the repository, create a build directory, and launch CMake:
 [[/images/Configuring-OpenStudio-Build-Environments/cmake.linux.png]]
 
 ### Mac
-Install Xcode, [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-universal.dmg), and [EnergyPlus 8.3.0](https://github.com/NREL/EnergyPlus/releases/download/v8.3.0/EnergyPlus-8.3.0-6d97d074ea-Darwin-x86_64.dmg).
+Install Xcode and [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-universal.dmg).
 
 Clone the repository, create a build directory, and launch CMake:
 
@@ -57,8 +55,6 @@ Clone the repository, create a build directory, and launch CMake:
 Install [msysGit](http://msysgit.github.io/)
 
 Install [CMake v3.3.0](http://www.cmake.org/files/v3.3/cmake-3.3.0-win32-x86.exe)
-
-Install [EnergyPlus 8.3.0](https://github.com/NREL/EnergyPlus/releases/download/v8.3.0/EnergyPlus-8.3.0-6d97d074ea-Windows-x86_64.exe)
 
 #### For Building Documentation
 Install [Doxygen v1.8.8](http://ftp.stack.nl/pub/users/dimitri/doxygen-1.8.8-setup.exe)
@@ -135,17 +131,9 @@ echo 'export CC=/usr/bin/clang-3.6' >> ~/.bashrc
 echo 'export CXX=/usr/bin/clang++-3.6' >> ~/.bashrc
 ```
 
-EnergyPlus 8.3.0
-```bash
-wget https://github.com/NREL/EnergyPlus/releases/download/v8.3.0/EnergyPlus-8.3.0-6d97d074ea-Linux-x86_64.sh
-sudo sh EnergyPlus-8.3.0-6d97d074ea-Linux-x86_64.sh
-```
-
 ## Mac Configuration
 
 ### Prerequisites
-Install [EnergyPlus 8.3.0](https://github.com/NREL/EnergyPlus/releases/download/v8.3.0/EnergyPlus-8.3.0-6d97d074ea-Darwin-x86_64.dmg)
-
 Install [CMake v3.0.1](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-universal.dmg) with the option of creating symbolic links in /usr/bin.  CMake v3.1.1 and later may cause the build/packaging to fail on mac.
 
 Install Xcode from the App Store
