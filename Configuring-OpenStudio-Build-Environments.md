@@ -84,10 +84,6 @@ Install [Qt v5.3.2](http://download.qt.io/archive/qt/5.3/5.3.2/qt-opensource-win
 
 Append `C:\Qt\Qt5.3.2\5.3\msvc2013_opengl\bin;` to the System `Path` variable
 
-Extract [Swig v3.0.6](http://prdownloads.sourceforge.net/swig/swigwin-3.0.6.zip) to `C:\swig`
-
-Append `C:\swig\swigwin-3.0.6;` to the System `Path` variable
-
 #### 64-bit
 Install [Boost v1.55.0b2 x64](http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/boost_1_55_0-msvc-12.0-64.exe/download)
 
@@ -137,28 +133,6 @@ echo 'export CXX=/usr/bin/clang++-3.6' >> ~/.bashrc
 Install [CMake v3.0.1](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-universal.dmg) with the option of creating symbolic links in /usr/bin.  CMake v3.1.1 and later may cause the build/packaging to fail on mac.
 
 Install Xcode from the App Store
-
-Install [Swig v3.0.6](http://prdownloads.sourceforge.net/swig/swig-3.0.6.tar.gz)
-```bash
-curl -LO ftp://ftp.csx.cam.ac.uk/pub/software/programming/pcre/pcre-8.36.tar.gz
-tar -xzf pcre-8.36.tar.gz
-rm pcre-8.36.tar.gz
-cd pcre-8.36
-./configure
-make
-sudo make install
-cd ..
-rm -rf pcre-8.36
-curl -LO http://developer.nrel.gov/downloads/buildings/openstudio/src/swig-3.0.6.tar.gz
-tar -xzf swig-3.0.6.tar.gz
-rm swig-3.0.6.tar.gz
-cd swig-3.0.6
-./configure
-make
-sudo make install
-cd ..
-rm -rf swig-3.0.6
-```
 
 Modify `~/.bash_profile` to help give CMake defaults for the build options
 
