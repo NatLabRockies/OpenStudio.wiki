@@ -161,7 +161,7 @@ cd boost_1_55_0
 patch -p1 < ~/openstudio/dependencies/Boost/xcode_51.patch
 patch -p1 < ~/openstudio/dependencies/Boost/fchmodat.patch
 sh ./bootstrap.sh
-sudo ./b2 toolset=clang cxxflags="-std=c11 -std=c++11 -stdlib=libc++" linkflags="-std=c11 -std=c++11 -stdlib=libc++" variant=debug,release define=BOOST_CHRONO_HEADER_ONLY --layout=tagged --with-filesystem --with-regex --with-program_options --with-system --with-thread --with-date_time --with-log install --prefix=/usr/local -j2
+sudo ./b2 toolset=clang macosx-version-min=10.9 cxxflags="-std=c11 -std=c++11 -stdlib=libc++" linkflags="-std=c11 -std=c++11 -stdlib=libc++" variant=debug,release define=BOOST_CHRONO_HEADER_ONLY --layout=tagged --with-filesystem --with-regex --with-program_options --with-system --with-thread --with-date_time --with-log install --prefix=/usr/local -j2
 cd ..
 rm -rf boost_1_55_0
 ```
