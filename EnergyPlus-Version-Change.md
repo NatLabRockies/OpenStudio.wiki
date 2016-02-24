@@ -8,10 +8,6 @@ Create new ProposedEnergy+.idd.  I do this by diffing previous version idd and n
 
 Analyze diffs in idd versions and adjust the energyplus translator as needed to write valid idf files in the new version.  Changes may also be made to the OpenStudio Model classes but they must not break the existing api.
 
-Rename file openstudiocore/resources/energyplus/Energy+.idd to openstudiocore/resources/energyplus/VX-Y-Z-Energy+.idd.  This is an archive of the previous version idd file in its unmodified form.
-
-Copy new Energy+.idd from EnergyPlus installation to openstudiocore/resources/energyplus/Energy+.idd
-
 Version translate idf files located in openstudiocore/resources/ using the EnergyPlus version translator.
 
 Update various example files in openstudiocore/ruby/openstudio/examples which use find_energyplus.
