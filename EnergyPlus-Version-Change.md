@@ -58,3 +58,11 @@ printf "full\nyes\nno\n $1 \n" | ./Transition-V8-4-0-to-V8-5-0
 mv "`echo $1 | sed 's/\.idf/\.idfnew/'`" "$1"
 rm "`echo $1 | sed 's/\.idf/\.VCpErr/'`"
 ```
+
+Run this script from the E+ build/Products folder in a developer setup. Transition exe likes the idd files right next to the exe, which is the case in a the E+ Products folder. Argument $1 should be a full path to an idf file to update.
+
+Use find to grep for the idf files that need updating in the OS dev tree.
+
+```
+find /Users/kbenne/Development/OpenStudio2 -not -path "/Users/kbenne/Development/OpenStudio2/build/*" -not -path "/Users/kbenne/Development/OpenStudio2/.git/*" -name *.idf -exec ./test.sh {} \;
+```
