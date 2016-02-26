@@ -46,7 +46,7 @@
 
 ## Utilities
 
-The following script can be helpful to apply the E+ transition program in a non interactive script.
+The following script can be helpful to apply the E+ transition program in a non interactive script. I saved it as test.sh in the E+ products folder.
 
 ```
 #!/bin/bash
