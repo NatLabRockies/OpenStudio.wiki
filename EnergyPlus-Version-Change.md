@@ -4,9 +4,9 @@
 
 ## Procedure:
 
-*Create new ProposedEnergy+.idd.  I do this by diffing previous version idd and new version idd and copying over changes.
+* Create new ProposedEnergy+.idd.  I do this by diffing previous version idd and new version idd and copying over changes.
 
-*Analyze diffs in idd versions and adjust the energyplus translator as needed to write valid idf files in the new version.  Changes may also be made to the OpenStudio Model classes but they must not break the existing api.
+* Analyze diffs in idd versions and adjust the energyplus translator as needed to write valid idf files in the new version.  Changes may also be made to the OpenStudio Model classes but they must not break the existing api.
 
 *Version translate idf files located in openstudiocore/resources/ using the EnergyPlus version translator.
 
