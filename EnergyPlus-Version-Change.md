@@ -44,3 +44,17 @@
 
 * Update resource files in openstudiocore\resources\utilities\SqlFile, update SqlFileFixture.Regressions regression test.
 
+## Utilities
+
+The following script can be helpful to apply the E+ transition program in a non interactive script.
+
+```
+#!/bin/bash
+
+set +e
+
+printf "full\nyes\nno\n $1 \n" | ./Transition-V8-4-0-to-V8-5-0
+
+mv "`echo $1 | sed 's/\.idf/\.idfnew/'`" "$1"
+rm "`echo $1 | sed 's/\.idf/\.VCpErr/'`"
+```
