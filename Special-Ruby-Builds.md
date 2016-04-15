@@ -117,4 +117,6 @@ rm -rf lib/ruby/gems/2.0.0/cache/* lib/ruby/gems/2.0.0/doc/*
 mkdir ruby-2.0.0-p648-windows
 cp -r bin include lib ruby-2.0.0-p648-windows/
 ```
+Remove Devkit changes
+
 Right click --> Send to --> Compressed (zipped) folder `ruby-2.0.0p648-windows.zip`
