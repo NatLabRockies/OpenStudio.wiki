@@ -86,3 +86,35 @@ rm lib/ruby/gems/2.0.0/cache/*
 cd ..
 tar -jcvf ruby-2.0.0-p645-aws-Linux-x86_64.tar.bz2 ruby-2.0.0-aws-Linux-x86_64
 ```
+
+## PAT 2.0 Ruby Packages
+
+#### Windows
+(Using Git Bash)
+
+Download and install [Ruby 2.0-p648](http://dl.bintray.com/oneclick/rubyinstaller/rubyinstaller-2.0.0-p648.exe), adding the `bin` directory to your path
+Download and install [Devkit](http://dl.bintray.com/oneclick/rubyinstaller/DevKit-mingw64-32-4.7.2-20130224-1151-sfx.exe) to `C:\Devkit\`
+```bash
+cd /C/Devkit/
+../Ruby200/bin/ruby.exe dk.rb init
+```
+Edit `C:\Devkit\config.yml` to include only `C:/Ruby200`
+```bash
+../Ruby200/bin/ruby.exe dk.rb install
+cd ~
+gem update --system
+gem install bundler --no-rdoc --no-ri
+git clone git@github.com:NREL/OpenStudio-server.git -b windows-support-ubuntu
+cd OpenStudio-server
+bundler install --without test development
+cd server
+bundler install --without test development
+cd /C/Ruby200/
+rm -rf doc share unins000.* lib/libmsvcrt-ruby200-static.a lib/libmsvcrt-ruby200.dll.a
+cd bin
+cd ..
+rm -rf lib/ruby/gems/2.0.0/cache/* lib/ruby/gems/2.0.0/doc/*
+mkdir ruby-2.0.0-p648-windows
+cp -r bin include lib ruby-2.0.0-p648-windows/
+```
+Right click --> Send to --> Compressed (zipped) folder `ruby-2.0.0p648-windows.zip`
