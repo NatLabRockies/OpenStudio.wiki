@@ -120,3 +120,43 @@ cp -r bin include lib ruby-2.0.0-p648-windows/
 Remove Devkit changes
 
 Right click --> Send to --> Compressed (zipped) folder `ruby-2.0.0p648-windows.zip`
+
+
+#### OS X El Capitan
+Build OpenSSL and Ruby
+```bash
+curl -LO http://openssl.org/source/openssl-1.0.2g.tar.gz
+tar -xzf openssl-1.0.2g.tar.gz
+rm openssl-1.0.2g.tar.gz
+cd openssl-1.0.2g
+./configure darwin64-x86_64-cc --prefix=$HOME/openssl
+make -j8
+make install
+cd ..
+rm -rf openssl-1.0.2g
+```
+
+```bash
+curl -LO http://cache.ruby-lang.org/pub/ruby/2.0/ruby-2.0.0-p648.tar.gz
+tar -xzf ruby-2.0.0-p648.tar.gz
+rm ruby-2.0.0-p648.tar.gz
+cd ruby-2.0.0-p648
+./configure --enable-load-relative --disable-install-doc --prefix=$HOME/ruby-2.0.0-Darwin --with-openssl-dir=$HOME/openssl
+make -j8
+make install
+cd ..
+rm -rf ruby-2.0.0-p648
+cd $HOME/ruby-2.0.0-Darwin/
+bin/gem update --system
+bin/gem install bundler --no-rdoc --no-ri
+rm -rf share
+# rm lib/libruby-static.a
+rm lib/ruby/gems/2.0.0/cache/*
+cd ..
+git clone git@github.com:NREL/OpenStudio-server.git -b windows-support-ubuntu
+cd OpenStudio-server
+bundler install --without test development
+cd server
+bundler install --without test development
+tar -jcvf ruby-2.0.0-p645-aws-Darwin.tar.bz2 ruby-2.0.0-aws-Darwin
+```
