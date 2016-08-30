@@ -133,11 +133,12 @@ make install
 cd ..
 rm -rf ruby-2.0.0-p648
 cd $HOME/ruby-2.0.0-Darwin/
-bin/gem update --system
+bin/gem update --system --no-document
 bin/gem install bundler --no-rdoc --no-ri
 rm -rf share
 # rm lib/libruby-static.a
 rm lib/ruby/gems/2.0.0/cache/*
+rm -rf lib/ruby/gems/2.0.0/doc/*
 cd..
-tar -jcvf ruby-2.0.0-p645-aws-Darwin.tar.bz2 ruby-2.0.0-aws-Darwin
+tar -jcvf ruby-2.0.0-p648-Darwin.tar.bz2 ruby-2.0.0-Darwin
 ```
