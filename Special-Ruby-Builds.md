@@ -127,7 +127,7 @@ curl -LO http://cache.ruby-lang.org/pub/ruby/2.0/ruby-2.0.0-p648.tar.gz
 tar -xzf ruby-2.0.0-p648.tar.gz
 rm ruby-2.0.0-p648.tar.gz
 cd ruby-2.0.0-p648
-./configure --enable-load-relative --disable-install-doc --prefix=$HOME/ruby-2.0.0-Darwin --with-openssl-dir=$HOME/openssl
+./configure --enable-load-relative --enable-shared --disable-install-doc --prefix=$HOME/ruby-2.0.0-Darwin --with-openssl-dir=$HOME/openssl
 make -j8
 make install
 cd ..
@@ -138,11 +138,6 @@ bin/gem install bundler --no-rdoc --no-ri
 rm -rf share
 # rm lib/libruby-static.a
 rm lib/ruby/gems/2.0.0/cache/*
-cd ..
-git clone git@github.com:NREL/OpenStudio-server.git -b windows-support-ubuntu
-cd OpenStudio-server
-bundler install --without test development
-cd server
-bundler install --without test development
+cd..
 tar -jcvf ruby-2.0.0-p645-aws-Darwin.tar.bz2 ruby-2.0.0-aws-Darwin
 ```
