@@ -1,11 +1,11 @@
 |         | EnergyPlus       | Radiance | SketchUp   | Ruby | SHA        | Released   | Gemfile |
 |---------|------------------|----------|------------|------|------------|------------|---------
 | v1.12.5 | 8.6.0            | 5.0.a.8  | 2016       | 2.0  | de88f6a99d | 2016-09-09 | [Gemfile](https://github.com/NREL/OpenStudio/blob/v1.12.5/dependencies/ruby/Gemfile) |
-| v1.12.4 | 8.5.0            | 5.0.a.8  | 2016       | 2.0  | f7575bc388 | 2016-08-10 |
-| v1.12.3 | 8.5.0            | 5.0.a.8  | 2016       | 2.0  | 735d925b63 | 2016-08-10 |
-| v1.12.2 | 8.5.0            | 5.0.a.8  | 2016       | 2.0  | 462ae9e746 | 2016-07-25 |
-| v1.12.1 | 8.5.0            | 5.0.a.8  | 2016       | 2.0  | 7d1634ec2e | 2016-07-07 |
-| v1.12.0 | 8.5.0            | 5.0.a.8  | 2016       | 2.0  | ef50b89958 | 2016-07-01 |
+| v1.12.4 | 8.5.0            | 5.0.a.8  | 2016       | 2.0  | f7575bc388 | 2016-08-10 | [Gemfile](https://github.com/NREL/OpenStudio/blob/v1.12.4/dependencies/ruby/Gemfile) |
+| v1.12.3 | 8.5.0            | 5.0.a.8  | 2016       | 2.0  | 735d925b63 | 2016-08-10 | [Gemfile](https://github.com/NREL/OpenStudio/blob/v1.12.3/dependencies/ruby/Gemfile) |
+| v1.12.2 | 8.5.0            | 5.0.a.8  | 2016       | 2.0  | 462ae9e746 | 2016-07-25 | [Gemfile](https://github.com/NREL/OpenStudio/blob/v1.12.2/dependencies/ruby/Gemfile) |
+| v1.12.1 | 8.5.0            | 5.0.a.8  | 2016       | 2.0  | 7d1634ec2e | 2016-07-07 | [Gemfile](https://github.com/NREL/OpenStudio/blob/v1.12.1/dependencies/ruby/Gemfile) |
+| v1.12.0 | 8.5.0            | 5.0.a.8  | 2016       | 2.0  | ef50b89958 | 2016-07-01 | [Gemfile](https://github.com/NREL/OpenStudio/blob/v1.12.0/dependencies/ruby/Gemfile) |
 | v1.11.6 | 8.5.0            | 5.0.a.8  | 2016       | 2.0  | 28148a307b | 2016-06-24 |
 | v1.11.5 | 8.5.0            | 5.0.a.8  | 2016       | 2.0  | 458a1f041d | 2016-06-13 |
 | v1.11.4 | 8.5.0            | 5.0.a.8  | 2016       | 2.0  | 9e88fc5505 | 2016-05-27 |
