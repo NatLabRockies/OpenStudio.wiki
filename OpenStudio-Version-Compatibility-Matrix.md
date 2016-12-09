@@ -1,5 +1,6 @@
 |         | EnergyPlus       | Radiance | SketchUp   | Ruby | SHA        | Released   | Gemfile |
 |---------|------------------|----------|------------|------|------------|------------|---------
+| v1.14.0 | 8.6.0            | 5.0.a.8  | 2016       | 2.0  | 2181d73b03 | 2016-12-16 | [Gemfile](https://github.com/NREL/OpenStudio/blob/v1.13.4/dependencies/ruby/Gemfile) |
 | v1.13.4 | 8.6.0            | 5.0.a.8  | 2016       | 2.0  | 29731010e1 | 2016-12-05 | [Gemfile](https://github.com/NREL/OpenStudio/blob/v1.13.4/dependencies/ruby/Gemfile) |
 | v1.13.3 | 8.6.0            | 5.0.a.8  | 2016       | 2.0  | 44ac130fa7 | 2016-11-10 | [Gemfile](https://github.com/NREL/OpenStudio/blob/v1.13.3/dependencies/ruby/Gemfile) |
 | v1.13.2 | 8.6.0            | 5.0.a.8  | 2016       | 2.0  | 6103d54380 | 2016-10-27 | [Gemfile](https://github.com/NREL/OpenStudio/blob/v1.13.2/dependencies/ruby/Gemfile) |
