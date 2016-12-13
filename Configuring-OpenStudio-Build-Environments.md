@@ -10,8 +10,9 @@ Build instructions have changed as of OpenStudio 1.9.0. For instructions on buil
 
 **Advanced**: [Building OpenStudio Dependencies](#openstudio-dependencies)
 - [Build Ruby](#build-ruby)
-- [Linux Configuration](#linux-configuration)
-- [Mac Configuration](#mac-configuration)
+- [Build OpenStudio Gems](#build-openstudio-gems)
+- [Build Boost](#build-boost)
+- [Build Qt](#build-qt)
 
 # OpenStudio Core
 This is the fastest, most reliable method of getting a working OpenStudio build.  These instructions assume that you have successfully [cloned the OpenStudio repository](Using-OpenStudio-with-Git-and-GitHub#cloning-the-repository-to-your-local-computer) already. For these instructions we will refer to the root of the OpenStudio checkout as `.`.
@@ -21,39 +22,39 @@ This is the fastest, most reliable method of getting a working OpenStudio build.
 ### Windows
 Install Visual Studio 2013, [Visual Studio 2013 Update 5](http://go.microsoft.com/fwlink/?LinkId=510314), [CMake v3.3.0](http://www.cmake.org/files/v3.3/cmake-3.3.0-win32-x86.exe), and [msysGit](http://msysgit.github.io/).
 
-Clone the repository, launch the CMake GUI, and select the source and build directories.  Configure build options and press generate.  Certain configuration options may require installation of additional dependencies, these are documented below.  After generating, open OpenStudio.sln in the build directory with Visual Studio and choose Build Solution.  
+Clone the OpenStudio repository, launch the CMake GUI, and select the source and build directories.  Configure build options and press generate.  Certain configuration options may require installation of additional dependencies, these are documented below.  After generating, open OpenStudio.sln in the build directory with Visual Studio and choose Build Solution.  
 
-#### For Building Documentation
+#### Building Documentation
 Install [Doxygen v1.8.8](http://ftp.stack.nl/pub/users/dimitri/doxygen-1.8.8-setup.exe)
 
 (The searchengine feature in >=1.8.9 is broken)
 
 Install [Graphviz v2.38](http://www.graphviz.org/pub/graphviz/stable/windows/graphviz-2.38.msi)
 
-#### For Building C# Bindings
+#### Building C# Bindings
 Ensure that you have the [.NET Framework 3.5 SP1](http://www.microsoft.com/en-us/download/details.aspx?id=22) installed
 
-#### For Building Installer Packages
+#### Building Installer Packages
 Install [NSIS v3.0b1](http://prdownloads.sourceforge.net/nsis/nsis-3.0b1-setup.exe?download)
 
 ### Linux
-    sudo apt-get install dpkg-dev git cmake-curses-gui libssl-dev libxt-dev
+    sudo apt-get install dpkg-dev git cmake-curses-gui cmake-gui libssl-dev libxt-dev
 
-Clone the repository, launch the CMake GUI, and select the source and build directories.  Configure build options and press generate.  Certain configuration options may require installation of additional dependencies, these are documented below.  After generating, open OpenStudio.sln in the build directory with Visual Studio and choose Build Solution.  
+Clone the OpenStudio repository, launch the CMake GUI, and select the source and build directories.  Configure build options and press generate.  Certain configuration options may require installation of additional dependencies, these are documented below.  After generating, open OpenStudio.sln in the build directory with Visual Studio and choose Build Solution.  
 
 ### Mac
 Install Xcode and [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-universal.dmg).
 
-Clone the repository, launch the CMake GUI, and select the source and build directories.  Configure build options and press generate.  Certain configuration options may require installation of additional dependencies, these are documented below.  After generating, open OpenStudio.sln in the build directory with Visual Studio and choose Build Solution.  
+Clone the OpenStudio repository, launch the CMake GUI, and select the source and build directories.  Configure build options and press generate.  Certain configuration options may require installation of additional dependencies, these are documented below.  After generating, open OpenStudio.sln in the build directory with Visual Studio and choose Build Solution.  
 
-#### For Building Documentation
+#### Building Documentation
 Download [Doxygen v1.8.8](http://ftp.stack.nl/pub/users/dimitri/Doxygen-1.8.8.dmg) and drag it to Applications
 
 (The searchengine feature in >=1.8.9 is broken)
 
 Install [Graphviz v2.36.0](http://www.graphviz.org/pub/graphviz/stable/macos/mountainlion/graphviz-2.36.0.pkg)
 
-#### For Building Installer Packages
+#### Building Installer Packages
 > Download the Auxiliary Tools for Xcode - Late July 2012 from https://developer.apple.com/downloads/ then drag PackageMaker.app to `/Applications/`
 
 ---
