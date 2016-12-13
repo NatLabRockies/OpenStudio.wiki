@@ -1,38 +1,50 @@
 > [Wiki](Home) ▸ **Configuring OpenStudio Build Environments**
 
+Note that build instructions have changed as of OpenStudio 1.9.0. For instructions on building the 1.14.X Long Term Support branch please see [[(v1.14.X-LTS)-Configuring-OpenStudio-Build-Environments]].  The new build system is much easier to get started with.  To build OpenStudio, most developers need only follow the [OpenStudio Core](#openstudio-core) instructions, this process will download all necessary dependencies.  Only developers needing to build OpenStudio dependencies need worry about the advanced [OpenStudio Dependencies](#openstudio-dependencies) instructions.
+
 ## Contents
-**Recommended**: [Using the Superbuild](#using-the-superbuild)
+**Recommended**: [Building OpenStudio Core](#openstudio-core)
 - [Windows](#windows)
 - [Linux](#linux)
 - [Mac](#mac)
 
-**Advanced**: [Manual Build Instructions](#manual-build-instructions)
+**Advanced**: [Building OpenStudio Dependencies](#openstudio-dependencies)
 - [Windows Configuration](#windows-configuration)
     * [Prerequisites](#prerequisites)
     * [Windows 7/8.1, Visual Studio 2013](#windows-781-visual-studio-2013)
-        - [32-bit](#32-bit)
-        - [64-bit](#64-bit)
-        - [Express](#express)
 - [Linux Configuration](#linux-configuration)
     * [Ubuntu 14.04 (x64)](#ubuntu-1404-x64)
 - [Mac Configuration](#mac-configuration)
     * [Prerequisites](#prerequisites-1)
     * [OS X 10.9/10.10](#os-x-1091010)
 
-# Using the Superbuild
+# OpenStudio Core
 This is the fastest, most reliable method of getting a working OpenStudio build.  These instructions assume that you have successfully [cloned the OpenStudio repository](Using-OpenStudio-with-Git-and-GitHub#cloning-the-repository-to-your-local-computer) already.
 
-### Windows
-Install Visual Studio 2013, [Visual Studio 2013 Update 5](http://go.microsoft.com/fwlink/?LinkId=510314), [CMake v3.3.0](http://www.cmake.org/files/v3.3/cmake-3.3.0-win32-x86.exe), [Qt v5.3.2](http://download.qt.io/archive/qt/5.3/5.3.2/qt-opensource-windows-x86-msvc2013_64_opengl-5.3.2.exe), and [msysGit](http://msysgit.github.io/).
+*Note that you will want to select `\openstudio\openstudiocore` as the source directory.  Suggested build directory names are `build` or `core-build`, these names are ignored by git.*
 
-Add `C:\Qt\Qt5.3.2\5.3\msvc2013_64_opengl\bin` to the System `Path` variable.
+### Windows
+Install Visual Studio 2013, [Visual Studio 2013 Update 5](http://go.microsoft.com/fwlink/?LinkId=510314), [CMake v3.3.0](http://www.cmake.org/files/v3.3/cmake-3.3.0-win32-x86.exe), and [msysGit](http://msysgit.github.io/).
 
 Clone the repository, create a build directory, and launch CMake:
 
 [[/images/Configuring-OpenStudio-Build-Environments/cmake.windows.png]]
 
+#### For Building Documentation
+Install [Doxygen v1.8.8](http://ftp.stack.nl/pub/users/dimitri/doxygen-1.8.8-setup.exe)
+
+(The searchengine feature in >=1.8.9 is broken)
+
+Install [Graphviz v2.38](http://www.graphviz.org/pub/graphviz/stable/windows/graphviz-2.38.msi)
+
+#### For Building C# Bindings
+Ensure that you have the [.NET Framework 3.5 SP1](http://www.microsoft.com/en-us/download/details.aspx?id=22) installed
+
+#### For Building Installer Packages
+Install [NSIS v3.0b1](http://prdownloads.sourceforge.net/nsis/nsis-3.0b1-setup.exe?download)
+
 ### Linux
-    sudo apt-get install dpkg-dev git cmake-curses-gui qt5-default libqt5webkit5-dev libboost1.55-all-dev swig ruby2.0 libssl-dev libxt-dev
+    sudo apt-get install dpkg-dev git cmake-curses-gui libssl-dev libxt-dev
 
 Clone the repository, create a build directory, and launch CMake:
 
@@ -45,9 +57,23 @@ Clone the repository, create a build directory, and launch CMake:
 
 [[/images/Configuring-OpenStudio-Build-Environments/cmake.mac.png]]
 
+#### For Building Installer Packages
+> Download the Auxiliary Tools for Xcode - Late July 2012 from https://developer.apple.com/downloads/ then drag PackageMaker.app to `/Applications/`
+
+#### For Building Documentation
+Download [Doxygen v1.8.8](http://ftp.stack.nl/pub/users/dimitri/Doxygen-1.8.8.dmg) and drag it to Applications
+
+(The searchengine feature in >=1.8.9 is broken)
+
+Install [Graphviz v2.36.0](http://www.graphviz.org/pub/graphviz/stable/macos/mountainlion/graphviz-2.36.0.pkg)
+
 ---
 
-# Manual Build Instructions
+# OpenStudio Dependencies
+
+Most developers do not have to worry about building OpenStudio dependencies, the correct dependencies will be downloaded as needed when building the [OpenStudio Core](#openstudio-core) project.  Only developers needing to update the version of OpenStudio dependencies or provide dependency builds for new platforms need to read this section.
+
+*Note that you will want to select `\openstudio` as the source directory.  Suggested build directory names are `build` or `super-build`, these names are ignored by git.*
 
 ## Windows Configuration
 
@@ -56,46 +82,9 @@ Install [msysGit](http://msysgit.github.io/)
 
 Install [CMake v3.3.0](http://www.cmake.org/files/v3.3/cmake-3.3.0-win32-x86.exe)
 
-#### For Building Documentation
-Install [Doxygen v1.8.8](http://ftp.stack.nl/pub/users/dimitri/doxygen-1.8.8-setup.exe)
-
-(The searchengine feature in >=1.8.9 is broken)
-
-Install [Graphviz v2.38](http://www.graphviz.org/pub/graphviz/stable/windows/graphviz-2.38.msi)
-
-#### For Building C# Bindings
-Ensure that you have the [.NET Framework 3.5 SP1](http://www.microsoft.com/en-us/download/details.aspx?id=22) installed
-
-#### For Using Radiance
-Install [Radiance v5.0.a.5](https://github.com/NREL/Radiance/releases/tag/5.0.a.5)
-
-#### For Building Installer Packages
-Install [NSIS v3.0b1](http://prdownloads.sourceforge.net/nsis/nsis-3.0b1-setup.exe?download)
-
 ### Windows 7/8.1, Visual Studio 2013
 
 Install Visual Studio 2013, as well as [Visual Studio 2013 Update 5](http://go.microsoft.com/fwlink/?LinkId=510314)
-
-#### 32-bit
-
-Install [Boost v1.55.0b2](http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/boost_1_55_0-msvc-12.0-32.exe/download), or use the CMake option `BUILD_BOOST`
-
-Install [Qt v5.3.2](http://download.qt.io/archive/qt/5.3/5.3.2/qt-opensource-windows-x86-msvc2013_opengl-5.3.2.exe)
-
-Append `C:\Qt\Qt5.3.2\5.3\msvc2013_opengl\bin;` to the System `Path` variable
-
-#### 64-bit
-Install [Boost v1.55.0b2 x64](http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/boost_1_55_0-msvc-12.0-64.exe/download)
-
-Install [Qt v5.3.2 x64](http://download.qt.io/archive/qt/5.3/5.3.2/qt-opensource-windows-x86-msvc2013_64_opengl-5.3.2.exe)
-Append `C:\Qt\Qt5.3.2\5.3\msvc2013_64_opengl\bin;` to the System `Path` variable
-
-The `BUILD_SWIG` CMake option is _required_ for 64-bit builds, so it should be enabled.
-
-Within CMake, choose _Visual Studio 12 2013 Win64_ as the generator for the project.
-
-#### Express
-Install [Visual Studio Express 2013](http://www.microsoft.com/en-us/download/details.aspx?id=43733) (all of the optional installs are unnecessary and may be unchecked), as well as [Visual Studio 2013 Update 5](http://go.microsoft.com/fwlink/?LinkId=510314)
 
 ## Linux Configuration
 
@@ -141,32 +130,4 @@ echo 'export MACOSX_DEPLOYMENT_TARGET=10.9' >> ~/.bash_profile
 echo 'export SDKROOT=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.10.sdk' >> ~/.bash_profile
 ```
 
-#### For Building Installer Packages
-> Download the Auxiliary Tools for Xcode - Late July 2012 from https://developer.apple.com/downloads/ then drag PackageMaker.app to `/Applications/`
-
-#### For Building Documentation
-Download [Doxygen v1.8.8](http://ftp.stack.nl/pub/users/dimitri/Doxygen-1.8.8.dmg) and drag it to Applications
-
-(The searchengine feature in >=1.8.9 is broken)
-
-Install [Graphviz v2.36.0](http://www.graphviz.org/pub/graphviz/stable/macos/mountainlion/graphviz-2.36.0.pkg)
-
 ### OS X 10.9/10.10
-Install [Boost v1.55.0](http://downloads.sourceforge.net/project/boost/boost/1.55.0/boost_1_55_0.tar.gz)
-```bash
-curl -LO http://downloads.sourceforge.net/project/boost/boost/1.55.0/boost_1_55_0.tar.gz
-tar -xzf boost_1_55_0.tar.gz
-rm boost_1_55_0.tar.gz
-cd boost_1_55_0
-patch -p1 < ~/openstudio/dependencies/Boost/xcode_51.patch
-patch -p1 < ~/openstudio/dependencies/Boost/fchmodat.patch
-sh ./bootstrap.sh
-sudo ./b2 toolset=clang macosx-version-min=10.9 cxxflags="-std=c11 -std=c++11 -stdlib=libc++" linkflags="-std=c11 -std=c++11 -stdlib=libc++" variant=debug,release define=BOOST_CHRONO_HEADER_ONLY --layout=tagged --with-filesystem --with-regex --with-program_options --with-system --with-thread --with-date_time --with-log install --prefix=/usr/local -j2
-cd ..
-rm -rf boost_1_55_0
-```
-
-Download the [Qt Online Installer](http://download.qt.io/official_releases/online_installers/qt-unified-mac-x64-online.dmg), and install `5.3 clang 64-bit` to `/usr/local/Qt`, and then add the bin directory to the path
-```bash
-echo 'export PATH=$PATH:/usr/local/Qt/5.3/clang_64/bin' >> ~/.bash_profile
-```
