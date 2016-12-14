@@ -20,7 +20,7 @@ This is the fastest, most reliable method of getting a working OpenStudio build.
 *Note that you will want to select `.\openstudiocore` as the source directory in CMake and not the root of the OpenStudio checkout as in previous versions of OpenStudio.  Suggested build directory names are `.\build` or `.\core-build`, these names are ignored by git.*
 
 ### Windows
-Install Visual Studio 2013, [Visual Studio 2013 Update 5](http://go.microsoft.com/fwlink/?LinkId=510314), [CMake v3.3.0](http://www.cmake.org/files/v3.3/cmake-3.3.0-win32-x86.exe), and [msysGit](http://msysgit.github.io/).
+Install Visual Studio 2013, [Visual Studio 2013 Update 5](http://go.microsoft.com/fwlink/?LinkId=510314), [CMake v3.3.0](http://www.cmake.org/files/v3.3/cmake-3.3.0-win32-x86.exe), and [msysGit](http://msysgit.github.io/).  Set the `PreferredToolArchitecture` environment variable to `x64`, this will use 64 bit compiler tools and performs much better (you may still create 32 bit builds with the 64 bit compiler tools).
 
 Clone the OpenStudio repository, launch the CMake GUI, and select the source and build directories.  Configure build options and press generate.  Certain configuration options may require installation of additional dependencies, these are documented below.  After generating, open OpenStudio.sln in the build directory with Visual Studio and choose Build Solution.  
 
