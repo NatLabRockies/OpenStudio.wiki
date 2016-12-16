@@ -38,9 +38,26 @@ Ensure that you have the [.NET Framework 3.5 SP1](http://www.microsoft.com/en-us
 Install [NSIS v3.0b1](http://prdownloads.sourceforge.net/nsis/nsis-3.0b1-setup.exe?download)
 
 ### Linux
-    sudo apt-get install dpkg-dev git cmake-curses-gui cmake-gui libssl-dev libxt-dev
+    sudo apt-get install dpkg-dev git cmake-curses-gui cmake-gui libssl-dev libxt-dev libncurses5-dev libgl1-mesa-dev autoconf
 
-Clone the OpenStudio repository, launch the CMake GUI, and select the source and build directories.  Configure build options and press generate.  Certain configuration options may require installation of additional dependencies, these are documented below.  After generating, change directories into the build directory and run `make`.  
+Install cmake from source:
+
+    wget https://cmake.org/files/v3.7/cmake-3.7.1.tar.gz
+    tar -xzf cmake-3.7.1.tar.gz
+    cd cmake-3.7.1/
+    ./configure
+    make 
+    sudo make install
+
+Clone the OpenStudio repository, create a build directory, and run ccmake:
+
+    git clone git@github.com:NREL/OpenStudio.git
+    cd OpenStudio
+    mkdir build
+    cd build
+    ccmake ../openstudiocore
+
+Configure build options and generate.  Certain configuration options may require installation of additional dependencies, these are documented below.  After generating, change directories into the build directory and run `make`.  
 
 ### Mac
 Install Xcode and [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-universal.dmg).
