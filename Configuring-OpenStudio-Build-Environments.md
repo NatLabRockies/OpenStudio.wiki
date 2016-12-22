@@ -35,7 +35,10 @@ Install [Graphviz v2.38](http://www.graphviz.org/pub/graphviz/stable/windows/gra
 Ensure that you have the [.NET Framework 3.5 SP1](http://www.microsoft.com/en-us/download/details.aspx?id=22) installed
 
 #### Building Installer Packages
-Install [NSIS v3.0b1](http://prdownloads.sourceforge.net/nsis/nsis-3.0b1-setup.exe?download)
+Install [QtIFW](https://download.qt.io/official_releases/qt-installer-framework/2.0.3/QtInstallerFramework-win-x86.exe)
+
+#### Building PAT
+Install [Node](https://nodejs.org/dist/v6.9.2/win-x64/node.exe)
 
 ### Linux
     sudo apt-get install dpkg-dev git cmake-curses-gui cmake-gui libssl-dev libxt-dev libncurses5-dev libgl1-mesa-dev autoconf libexpat1-dev libpng12-dev libfreetype6-dev libdbus-glib-1-dev libglib2.0-dev libfontconfig1-dev libxi-dev libxrender-dev
@@ -59,6 +62,9 @@ Clone the OpenStudio repository, create a build directory, and run ccmake:
 
 Configure build options and generate.  Certain configuration options may require installation of additional dependencies, these are documented below.  After generating, change directories into the build directory and run `make`.  
 
+#### Building Installer Packages
+Install [QtIFW](https://download.qt.io/official_releases/qt-installer-framework/2.0.3/QtInstallerFramework-linux-x64.run)
+
 ### Mac
 Install Xcode and [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-universal.dmg).
 
@@ -72,7 +78,10 @@ Download [Doxygen v1.8.8](http://ftp.stack.nl/pub/users/dimitri/Doxygen-1.8.8.dm
 Install [Graphviz v2.36.0](http://www.graphviz.org/pub/graphviz/stable/macos/mountainlion/graphviz-2.36.0.pkg)
 
 #### Building Installer Packages
-> Download the Auxiliary Tools for Xcode - Late July 2012 from https://developer.apple.com/downloads/ then drag PackageMaker.app to `/Applications/`
+Install [QtIFW](https://download.qt.io/official_releases/qt-installer-framework/2.0.3/QtInstallerFramework-mac-x64.dmg)
+
+#### Building PAT
+Install [Node](https://nodejs.org/dist/v6.9.2/node-v6.9.2.pkg)
 
 ---
 
