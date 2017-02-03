@@ -138,21 +138,9 @@
 | v0.4.0  | 6.0              |          | 7, 8       | 1.8  |            | 2011-06-24 |
 
 `*` EnergyPlus is included in the package since this release.
+
 ### Packaged gems
-##### v1.8.0 - current
-- [aws-sdk-core v2.0.48](https://rubygems.org/gems/aws-sdk-core/versions/2.0.48)
-- [builder v3.2.2](https://rubygems.org/gems/builder/versions/3.2.2)
-- [bundler v1.10.1](https://rubygems.org/gems/bundler/versions/1.10.1)
-- [jmespath v1.0.2](https://rubygems.org/gems/jmespath/versions/1.0.2)
-- [multi_json v1.11.0](https://rubygems.org/gems/multi_json/versions/1.11.0)
-- [net-scp v1.2.1](https://rubygems.org/gems/net-scp/versions/1.2.1)
-- [net-ssh v2.9.2](https://rubygems.org/gems/net-ssh/versions/2.9.2)
-- [openstudio-aws v0.4.0.pre1](https://rubygems.org/gems/openstudio-aws/versions/0.4.0.pre1)
-- [rake v0.9.6](https://rubygems.org/gems/rake/versions/0.9.6)
-- [rdoc v4.0.0](https://rubygems.org/gems/rdoc/versions/4.0.0)
-- [semantic v1.4.1](https://rubygems.org/gems/semantic/versions/1.4.1)
-- [sshkey v1.7.0](https://rubygems.org/gems/sshkey/versions/1.7.0)
-- [test-unit v2.0.0.0](https://rubygems.org/gems/test-unit/versions/2.0.0)
+See link to Gemfile for each release in Matrix above.
 
 ### Legacy OpenStudio SketchUp Plug-in
 Compatibility details and releases can be found in the legacy-openstudio repository:
