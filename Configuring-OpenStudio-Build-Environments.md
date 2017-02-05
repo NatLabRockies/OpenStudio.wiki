@@ -68,7 +68,11 @@ Install [QtIFW](https://download.qt.io/official_releases/qt-installer-framework/
 ### Mac
 Install Xcode and [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-universal.dmg).
 
-Clone the OpenStudio repository, launch the CMake GUI, and select the source and build directories.  Configure build options and press generate.  Certain configuration options may require installation of additional dependencies, these are documented below.   After generating, change directories into the build directory and run `make`.
+Install openssl. On Mac OS X 10.11 and above the development headers are no longer included. 
+```brew install openssl```.
+
+
+Clone the OpenStudio repository, launch the CMake GUI, and select the source and build directories.  Configure build options and press generate. On Mac OS X 10.11 and above manually set the *advanced* cmake configuration variables related to openssl, including OPENSSL_CRYPTO_LIBRARY, OPENSSL_INCLUDE_DIR, and OPENSSL_SSL_LIBRARY.  Certain configuration options may require installation of additional dependencies, these are documented below.   After generating, change directories into the build directory and run `make`.
 
 #### Building Documentation
 Download [Doxygen v1.8.8](http://ftp.stack.nl/pub/users/dimitri/Doxygen-1.8.8.dmg) and drag it to Applications
@@ -106,4 +110,3 @@ Build the Boost target in the OpenStudioMeta.sln. Package the Boost directory.
 
 ### Build Qt
 Configure whether to build static or shared Qt binaries using the Qt5Static variable.  Build the Qt target in the OpenStudioMeta.sln. Package the Qt directory.
-
