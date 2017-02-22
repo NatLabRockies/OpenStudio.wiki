@@ -2,7 +2,7 @@
 |---------|------------------|----------|------------|------|------------|------------|---------
 | v2.0.3  | 8.6.0   | 5.0.a.8  | 2017       | 2.2.4| 40f61c64a3| 2017-02-21 | [Gemfile](https://github.com/NREL/OpenStudio/blob/v2.0.3/dependencies/ruby/Gemfile) |
 | v2.0.2  | 8.6.0   | 5.0.a.8  | 2017       | 2.2.4| fcf99c0dea| 2017-01-25 | [Gemfile](https://github.com/NREL/OpenStudio/blob/v2.0.2/dependencies/ruby/Gemfile) |
-| v2.0.1  | 8.6.0   | 5.0.a.8  | 2017       | 2.2.4| 47ba3cbe19 | 2017-01-25 | [Gemfile](https://github.com/NREL/OpenStudio/blob/v2.0.1/dependencies/ruby/Gemfile) |
+| v2.0.1  | 8.6.0   | 5.0.a.8  | 2017       | 2.2.4| 9c93603b97 | 2017-01-25 | [Gemfile](https://github.com/NREL/OpenStudio/blob/v2.0.1/dependencies/ruby/Gemfile) |
 | v2.0.0  | 8.6.0   | 5.0.a.8  | 2016       | 2.0  | 47ba3cbe19 | 2016-12-21 | [Gemfile](https://github.com/NREL/OpenStudio/blob/v2.0.0/dependencies/ruby/Gemfile) |
 | v1.14.0 | 8.6.0   | 5.0.a.8  | 2016       | 2.0  | 2181d73b03 | 2016-12-16 | [Gemfile](https://github.com/NREL/OpenStudio/blob/v1.14.0/dependencies/ruby/Gemfile) |
 | v1.13.4 | 8.6.0   | 5.0.a.8  | 2016       | 2.0  | 29731010e1 | 2016-12-05 | [Gemfile](https://github.com/NREL/OpenStudio/blob/v1.13.4/dependencies/ruby/Gemfile) |
