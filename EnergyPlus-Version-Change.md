@@ -14,8 +14,6 @@
 
 * Run regression tests in openstudio-resources, especially model simulation tests.
 
-* In openstudiocore/ruby/openstudio/sketchup_plugin/lib/CommandManager.rb, update the IDF import failure message instructing the user to upgrade the idf to the latest version.
-
 * In openstudiocore/ruby/openstudio/sketchup_plugin/lib/PluginManager.rb, update the energyplus_version method to return the latest version.
 
 * In top level CMakeLists.txt update ENERGYPLUS_VERSION.
