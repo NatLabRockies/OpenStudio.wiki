@@ -22,8 +22,6 @@
 
 * When field names change leave the field name unmodified in the Model API, but add a comment indicating the new name of the field in EnergyPlus.  See [here](https://github.com/NREL/OpenStudio/blob/c5bad04b2c03ddecf3bae3dd7d7721a56029212b/openstudiocore/src/model/ZoneHVACHighTemperatureRadiant.hpp#L62) for example.
 
-* Update resource files in openstudiocore\resources\utilities\SqlFile, update SqlFileFixture.Regressions regression test.
-
 ## Utilities
 
 The following script can be helpful to apply the E+ transition program in a non interactive script. I saved it as test.sh in the E+ products folder.
