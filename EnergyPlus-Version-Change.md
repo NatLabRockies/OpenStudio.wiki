@@ -10,10 +10,6 @@
 
 * Version translate idf files located in openstudiocore/resources/ using the EnergyPlus version translator.
 
-* Update various example files in openstudiocore/ruby/openstudio/examples which use find_energyplus.
-
-* Update various test files in openstudiocore/ruby/openstudio/examples/test which use find_energyplus.
-
 * Run unit tests and fix things that are broken. 
 
 * Run regression tests in openstudio-resources, especially model simulation tests.
