@@ -120,4 +120,4 @@ fan.addToNode(loop.supplyOutletNode())
 
 # Potential Improvements
 
-Currently ports are nothing but a field index, but they could be so much more. For starters, they would be better as names instead of indexes, and this improvement would flow naturally with a change from positional based osm format, to a key valued format. Secondly, the is currently only one type of port, a fluid connection, but it would be nice to have port "types" to allow different ports of the same type to be joined.
+Currently ports are nothing but a field index, but they could be enhanced. For starters, ports would be better represented as names instead of indexes, and this improvement would flow naturally with a change from positional based osm format, to a key valued format. Secondly, there is currently only one type of port, a fluid connection, but it would be nice to have port "types" to allow different ports of the same type to be joined.
