@@ -1,3 +1,5 @@
+# OpenStudio Connections
+
 OpenStudio uses a different method of connecting HVAC components compared to EnergyPlus. In EnergyPlus, two components are connected together using a unique node name.
 
 For example in EnergyPlus a heating coil followed by a fan is connected via a unique node name, ```Node 20```.
@@ -113,3 +115,7 @@ fan = OpenStudio::Model::FanConstantVolume.new(m)
 coil.addToNode(loop.supplyOutletNode())
 fan.addToNode(loop.supplyOutletNode())
 ```
+
+# Potential Improvements
+
+Currently ports are nothing but a field index, but they could be so much more. For starters, they would be better as names instead of indexes, and this improvement would flow naturally with a change from positional based osm format, to a key valued format. Secondly, the is currently only one type of port, a fluid connection, but it would be nice to have port "types" to allow different ports of the same type to be joined.
