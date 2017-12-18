@@ -99,3 +99,17 @@ fan = OpenStudio::Model::FanConstantVolume.new(m)
 m.connect(coil, coil.outletPort, node, node.inletPort)
 m.connect(node, node.outletPort, fan, fan.inletPort)
 ```
+
+OpenStudio clients do not generally use the connection API directly. Instead OpenStudio encourages higher level APIs, that use ```connect``` behind the scenes. With ```HVACComponent::addToNode```, nodes and connections are formed automatically given the context of where an HVAC component is added.
+
+```
+m = OpenStudio::Model::Model.new
+
+loop = OpenStudio::Model::AirLoopHVAC.new
+
+coil = OpenStudio::Model::CoilHeatingGas.new(m)
+fan = OpenStudio::Model::FanConstantVolume.new(m)
+
+coil.addToNode(loop.supplyOutletNode())
+fan.addToNode(loop.supplyOutletNode())
+```
