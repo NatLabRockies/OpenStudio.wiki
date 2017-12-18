@@ -84,3 +84,18 @@ OS:Fan:ConstantVolume,
 
 ```
 
+In most cases there is an ```OS:Node``` object between HVAC components, but it is not a requirement. There are a few examples where two OpenStudio HVAC Components connect without an intermediate node, and certainly the connection scheme is designed to be flexible enough to not require a node involved.
+
+The Connection mechanism in OpenStudio involves more data relative to EnergyPlus. Typically this data is not authored directly, but instead connections are formed using OpenStudio's API.
+
+```
+m = OpenStudio::Model::Model.new
+
+coil = OpenStudio::Model::CoilHeatingGas.new(m)
+node = OpenStudio::Model::Node(m)
+fan = OpenStudio::Model::FanConstantVolume.new(m)
+
+
+m.connect(coil, coil.outletPort, node, node.inletPort)
+m.connect(node, node.outletPort, fan, fan.inletPort)
+```
