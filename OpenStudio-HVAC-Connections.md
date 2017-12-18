@@ -86,9 +86,7 @@ OS:Fan:ConstantVolume,
 
 ```
 
-Here is a slightly more visual representation of the data, showing the relationships between the coil, node, and connecting data structure. 
-
-[Here](https://docs.google.com/presentation/d/1NKT7YJzoWFk8EyH1c496dXnqCXlHgACy79H6ZF5zG3k/)
+[Here](https://docs.google.com/presentation/d/1NKT7YJzoWFk8EyH1c496dXnqCXlHgACy79H6ZF5zG3k/) is a slightly more visual representation of the data, showing the relationships between the coil, node, and connecting data structure. 
 
 In most cases there is an ```OS:Node``` object between HVAC components, but it is not a requirement. There are a few examples where two OpenStudio HVAC Components connect without an intermediate node, and certainly the connection scheme is designed to be flexible enough to not require a node involved.
 
