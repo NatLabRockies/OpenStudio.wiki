@@ -27,10 +27,6 @@ Each issue should be tagged with the component or components that the bug impact
 * RunManager - issue is related to the RunManager application
 * SketchUp - issue is related to the OpenStudio SketchUp plug-in
 
-
-## In Progress
-Apply this label when an issue has been scheduled for work in Pivotal.
-
 ## Resolution
 If the issue is closed but not fixed, label the final resolution and provide a note explaining the rationale.
 
@@ -42,8 +38,3 @@ If the issue is closed but not fixed, label the final resolution and provide a n
 ## EnergyPlus Issue
 If the issue relates to a bug or missing feature in EnergyPlus then apply this label, link to the EnergyPlus issue if it exists. If it does not exist, take specific steps to open an EnergyPlus issue.
 
-## High Demand
-If an issue has been independently requested by several users then apply this label.
-
-## Low Frequency
-If an issue is known to impact only a small number of users then apply the Low Frequency label.
