@@ -19,4 +19,4 @@ Package naming examples are as follows:
 * DView-osx.tar.gz
 * DView-windows.zip
 
-The CI behavior is unique for each repository, and is defined by each repository's file titled ".gitlab-ci.yml".
+The CI behavior is unique for each repository, and is defined by each repository's file titled ".gitlab-ci.yml". CI stages which are prone to failures have a "retry" setting which will trigger on any noted failure in that stage.
