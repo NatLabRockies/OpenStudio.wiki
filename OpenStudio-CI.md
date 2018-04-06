@@ -18,3 +18,5 @@ Package naming examples are as follows:
 * DView-linux.tar.gz
 * DView-osx.tar.gz
 * DView-windows.zip
+
+The CI behavior is unique for each repository, and is defined by each repository's file titled ".gitlab-ci.yml".
