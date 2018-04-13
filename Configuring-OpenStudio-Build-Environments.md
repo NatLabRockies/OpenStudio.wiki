@@ -101,9 +101,12 @@ Clone the repository, launch the CMake GUI, and select the source and build dire
 Build the Ruby target in the OpenStudioMeta.sln.  Package the Ruby-install directory.
 
 ### Build OpenStudio Gems
-Update the gems referenced in `\dependencies\ruby\Gemfile`.  Build the openstudio-gems target in the OpenStudioMeta.sln.
 
-    tar -zcvf openstudio-gems-YYYYMMDD.tar.gz openstudio-gems
+* Update the gems referenced in `\dependencies\ruby\Gemfile`.  
+* Build the openstudio-gems target in the OpenStudioMeta.sln.
+* Copy the openstudio-gems-YYYYMMDD.tar.gz file to S3:openstudio-resources/dependencies/. 
+* Find the MD5 Hash (OSX: `md5 openstudio-gems-YYYYMMDD.tar.gz`, Windows: `md5sum openstudio-gems-YYYYMMDD.tar.gz`)
+* Update filename and MD5 hash in openstudiocore/CMakeLists.txt
 
 ### Build Boost
 Build the Boost target in the OpenStudioMeta.sln. Package the Boost directory.
