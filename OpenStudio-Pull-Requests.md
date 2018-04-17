@@ -57,3 +57,6 @@ Sanity testing involves the following:
 * Install package
 * Verify operation by running a model
 
+## Continuous Integration
+
+OpenStudio CI will attempt to build and test your pull request once created. Learn more about [OpenStudio CI](http://https://github.com/NREL/OpenStudio/wiki/OpenStudio-Continuous-Integration).
