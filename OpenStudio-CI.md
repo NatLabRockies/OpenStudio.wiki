@@ -21,4 +21,4 @@ Package naming examples are as follows:
 
 The CI behavior is unique for each repository, and is defined by each repository's file titled ".gitlab-ci.yml". CI stages which are prone to failures have a "retry" setting which will trigger on any noted failure in that stage.
 
-THe GitLab CI repositories each mirror their respective, public-facing GitHub repository. GitHub / GitLab repository is accomplished via pooling which occurs every 5 minutes.
+The GitLab CI repositories each mirror their respective, public-facing GitHub repository. GitHub / GitLab repository is accomplished via pooling which occurs every 5 minutes.
