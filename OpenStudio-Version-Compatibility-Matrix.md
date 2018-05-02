@@ -1,5 +1,6 @@
 |         | E+      | Radiance | SketchUp   | Ruby | SHA        | Released   | Gemfile |
 |---------|------------------|----------|------------|------|------------|------------|---------
+| v2.5.1  | 8.9.0   | 5.0.a.12  | 2017       | 2.2.4| 4f268e2854| 2018-05-02 | [Gemfile](https://github.com/NREL/OpenStudio/blob/v2.5.0/dependencies/ruby/Gemfile) |
 | v2.5.0  | 8.9.0   | 5.0.a.12  | 2017       | 2.2.4| 366cbe0e3a| 2018-03-30 | [Gemfile](https://github.com/NREL/OpenStudio/blob/v2.5.0/dependencies/ruby/Gemfile) |
 | v2.4.3  | 8.9.0   | 5.0.a.12  | 2017       | 2.2.4| 29a61f6637| 2018-03-07 | [Gemfile](https://github.com/NREL/OpenStudio/blob/v2.4.3/dependencies/ruby/Gemfile) |
 | v2.4.1  | 8.8.0   | 5.0.a.12  | 2017       | 2.2.4| fcd9a4317a| 2018-02-02 | [Gemfile](https://github.com/NREL/OpenStudio/blob/v2.4.1/dependencies/ruby/Gemfile) |
