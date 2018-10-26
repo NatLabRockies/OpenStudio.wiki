@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ **Configuring OpenStudio Build Environments**
 
-Build instructions have changed as of OpenStudio 2.0.0. For instructions on building the 1.14.X Long Term Support branch please see [[(v1.14.X-LTS)-Configuring-OpenStudio-Build-Environments]].  The new build system is much easier to get started with.  To build OpenStudio, most developers need only follow the [OpenStudio Core](#openstudio-core) instructions, this process will download all necessary dependencies.  Only developers needing to build OpenStudio dependencies need worry about the advanced [OpenStudio Dependencies](#openstudio-dependencies) instructions.
+Build instructions have changed as of OpenStudio 2.8.0. For instructions on building the 1.14.X Long Term Support branch please see [[(v1.14.X-LTS)-Configuring-OpenStudio-Build-Environments]]. For instructions on building previous 2.X branches please see [[Configuring OpenStudio Build Environments]].  The new build system is much easier to get started with.  To build OpenStudio, most developers need only follow the [OpenStudio Core](#openstudio-core) instructions, this process will download all necessary dependencies.  Only developers needing to build OpenStudio dependencies need worry about the advanced [OpenStudio Dependencies](#openstudio-dependencies) instructions.
 
 ## Contents
 **Recommended**: [Building OpenStudio Core](#openstudio-core)
@@ -20,7 +20,10 @@ This is the fastest, most reliable method of getting a working OpenStudio build.
 *Note that you will want to select `.\openstudiocore` as the source directory in CMake and not the root of the OpenStudio checkout as in previous versions of OpenStudio.  Suggested build directory names are `.\build` or `.\core-build`, these names are ignored by git.*
 
 ### Windows
-Install Visual Studio 2013 Professional (paid) or [Community](https://www.visualstudio.com/en-us/news/releasenotes/vs2013-community-vs) (free for open source development), [Visual Studio 2013 Update 5](https://www.visualstudio.com/vs/older-downloads/), [CMake 3.7 or greater](https://cmake.org/download/), and [msysGit](http://msysgit.github.io/).  Look at the [Suggested Visual Studio 2013 Configuration](https://github.com/NREL/OpenStudio/wiki/Suggested-Visual-Studio-2013-Configuration) to configure Visual Studio. Set the `PreferredToolArchitecture` environment variable to `x64`, this will use 64 bit compiler tools and performs much better (you may still create 32 bit builds with the 64 bit compiler tools). _Note: Visual Studio 2013 Express does not have the 64-bit compiler tools and will not work._
+Install [Visual Studio 2017](https://docs.microsoft.com/en-us/visualstudio/releasenotes/vs2017-relnotes) Professional or Community (free for open source development), [CMake 3.10 or greater](https://cmake.org/download/), and [msysGit](http://msysgit.github.io/).  
+
+NEEDS UPDATE:
+Look at the [Suggested Visual Studio 2013 Configuration](https://github.com/NREL/OpenStudio/wiki/Suggested-Visual-Studio-2013-Configuration) to configure Visual Studio. Set the `PreferredToolArchitecture` environment variable to `x64`, this will use 64 bit compiler tools and performs much better (you may still create 32 bit builds with the 64 bit compiler tools). _Note: Visual Studio 2013 Express does not have the 64-bit compiler tools and will not work._
 
 Clone the OpenStudio repository, launch the CMake GUI, and select the source and build directories.  Configure build options and press generate.  Certain configuration options may require installation of additional dependencies, these are documented below.  After generating, open OpenStudio.sln in the build directory with Visual Studio and choose Build Solution.  
 
@@ -41,16 +44,12 @@ Install [QtIFW](https://download.qt.io/official_releases/qt-installer-framework/
 Install [Node](https://nodejs.org/dist/v6.9.2/win-x64/node.exe)
 
 ### Linux
+OLD
     sudo apt-get install dpkg-dev git cmake-curses-gui cmake-gui libssl-dev libxt-dev libncurses5-dev libgl1-mesa-dev autoconf libexpat1-dev libpng12-dev libfreetype6-dev libdbus-glib-1-dev libglib2.0-dev libfontconfig1-dev libxi-dev libxrender-dev libgeographic-dev chrpath
 
-Install cmake from source:
+NEW
+    sudo apt install git build-essential cmake cmake-curses-gui cmake-gui
 
-    wget https://cmake.org/files/v3.7/cmake-3.7.1.tar.gz
-    tar -xzf cmake-3.7.1.tar.gz
-    cd cmake-3.7.1/
-    ./configure
-    make 
-    sudo make install
 
 Clone the OpenStudio repository, create a build directory, and run ccmake:
 
