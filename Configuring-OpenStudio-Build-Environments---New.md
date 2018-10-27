@@ -48,7 +48,14 @@ OLD
     sudo apt-get install dpkg-dev git cmake-curses-gui cmake-gui libssl-dev libxt-dev libncurses5-dev libgl1-mesa-dev autoconf libexpat1-dev libpng12-dev libfreetype6-dev libdbus-glib-1-dev libglib2.0-dev libfontconfig1-dev libxi-dev libxrender-dev libgeographic-dev chrpath
 
 NEW
-    sudo apt install git build-essential cmake cmake-curses-gui cmake-gui
+    sudo apt install build-essential git cmake-curses-gui cmake-gui libssl-dev libxt-dev libncurses5-dev libgl1-mesa-dev autoconf libexpat1-dev libpng12-dev libfreetype6-dev libdbus-glib-1-dev libglib2.0-dev libfontconfig1-dev libxi-dev libxrender-dev libgeographic-dev chrpath
+
+To build qt
+    sudo apt install libfontconfig1-dev libfreetype6-dev libx11-dev libxext-dev libxfixes-dev libxi-dev libxrender-dev libxcb1-dev libx11-xcb-dev libxcb-glx0-dev
+
+    sudo apt install libicu-dev libdrm-dev libxcomposite-dev libxcursor-dev libxi-dev libxrandr-dev libxtst-dev libdbus-1-dev libfontconfig-dev libpro libnss3-dev libatspi2.0-dev
+
+    sudo apt install python bison flex gperf
 
 
 Clone the OpenStudio repository, create a build directory, and run ccmake:
