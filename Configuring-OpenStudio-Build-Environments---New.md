@@ -25,6 +25,11 @@ Install [Visual Studio 2017](https://docs.microsoft.com/en-us/visualstudio/relea
 NEEDS UPDATE:
 Look at the [Suggested Visual Studio 2013 Configuration](https://github.com/NREL/OpenStudio/wiki/Suggested-Visual-Studio-2013-Configuration) to configure Visual Studio. Set the `PreferredToolArchitecture` environment variable to `x64`, this will use 64 bit compiler tools and performs much better (you may still create 32 bit builds with the 64 bit compiler tools). _Note: Visual Studio 2013 Express does not have the 64-bit compiler tools and will not work._
 
+Suggest these instead of our own:
+https://marketplace.visualstudio.com/items?itemName=TheQtCompany.QtVisualStudioTools-19123
+
+https://marketplace.visualstudio.com/items?itemName=ArkadyShapkin.CDebuggerVisualizersforVS2017
+
 Clone the OpenStudio repository, launch the CMake GUI, and select the source and build directories.  Configure build options and press generate.  Certain configuration options may require installation of additional dependencies, these are documented below.  After generating, open OpenStudio.sln in the build directory with Visual Studio and choose Build Solution.  
 
 #### Building Documentation
