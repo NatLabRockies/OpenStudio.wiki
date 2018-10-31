@@ -22,6 +22,8 @@ This is the fastest, most reliable method of getting a working OpenStudio build.
 ### Windows
 Install [Visual Studio 2017](https://docs.microsoft.com/en-us/visualstudio/releasenotes/vs2017-relnotes) Professional or Community (free for open source development), [CMake 3.10 or greater](https://cmake.org/download/), and [msysGit](http://msysgit.github.io/).  
 
+NEED SCREENSHOT: show install options, "Desktop Development with C++"
+
 NEEDS UPDATE:
 Look at the [Suggested Visual Studio 2013 Configuration](https://github.com/NREL/OpenStudio/wiki/Suggested-Visual-Studio-2013-Configuration) to configure Visual Studio. Set the `PreferredToolArchitecture` environment variable to `x64`, this will use 64 bit compiler tools and performs much better (you may still create 32 bit builds with the 64 bit compiler tools). _Note: Visual Studio 2013 Express does not have the 64-bit compiler tools and will not work._
 
