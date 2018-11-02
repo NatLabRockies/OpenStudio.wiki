@@ -65,7 +65,7 @@ To build qt
     sudo apt install python bison flex gperf
 
 To build ruby:
-sudo apt install libtool libreadline-dev
+sudo apt install autoconf automake libtool libreadline-dev
 
 sudo apt install libffi-dev libgdbm-dev libqdbm-dev
 
