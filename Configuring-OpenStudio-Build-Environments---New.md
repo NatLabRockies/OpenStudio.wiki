@@ -64,6 +64,14 @@ To build qt
 
     sudo apt install python bison flex gperf
 
+To build ruby:
+sudo apt install libtool libreadline-dev
+
+sudo apt install libffi-dev libgdbm-dev
+
+sudo ln -s /usr/include/gdbm.h /usr/include/ndbm.h # this did not work to configure dbm
+
+
 
 Clone the OpenStudio repository, create a build directory, and run ccmake:
 
