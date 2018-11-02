@@ -67,10 +67,7 @@ To build qt
 To build ruby:
 sudo apt install libtool libreadline-dev
 
-sudo apt install libffi-dev libgdbm-dev
-
-sudo ln -s /usr/include/gdbm.h /usr/include/ndbm.h # this did not work to configure dbm
-
+sudo apt install libffi-dev libgdbm-dev libqdbm-dev
 
 
 Clone the OpenStudio repository, create a build directory, and run ccmake:
