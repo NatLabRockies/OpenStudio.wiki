@@ -55,7 +55,9 @@ On ubuntu 16.04, add a PPA that supports GCC-7 and configure to use GCC 7
 Install Xcode and [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-universal.dmg).
 
 Install openssl. On Mac OS X 10.11 and above the development headers are no longer included. 
-```brew install openssl```.
+```
+brew install openssl
+```
 Install additional ruby runtime dependencies.
 ```
 brew install gmp
