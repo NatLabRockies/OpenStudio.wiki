@@ -56,6 +56,11 @@ Install Xcode and [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-u
 
 Install openssl. On Mac OS X 10.11 and above the development headers are no longer included. 
 ```brew install openssl```.
+Install additional ruby runtime dependencies.
+```
+brew install gmp
+brew install gdbm
+```
 
 Clone the OpenStudio repository, launch the CMake GUI, and select the source and build directories.  Configure build options and press generate. On Mac OS X 10.11 and above manually set the *advanced* cmake configuration variables related to openssl, including OPENSSL_CRYPTO_LIBRARY, OPENSSL_INCLUDE_DIR, and OPENSSL_SSL_LIBRARY.  Certain configuration options may require installation of additional dependencies, these are documented below.   After generating, change directories into the build directory and run `make`.
 
