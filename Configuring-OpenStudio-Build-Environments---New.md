@@ -133,7 +133,7 @@ Clone the repository, launch the CMake GUI, and select the source and build dire
 Build the Ruby target in the OpenStudioMeta.sln.  Package the Ruby-install directory.
 
 #### Ubuntu 18.04
-    sudo apt install autoconf automake libtool libreadline-dev libffi-dev libgdbm-dev libqdbm-dev
+    sudo apt install autoconf automake libtool libreadline-dev libffi-dev libgdbm-dev libqdbm-dev libedit-dev libgmp3-dev
 
 ### Build OpenStudio Gems
 
