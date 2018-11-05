@@ -72,10 +72,11 @@ Clone the OpenStudio repository, create a build directory, and run ccmake:
 Configure build options and generate.  Certain configuration options may require installation of additional dependencies, these are documented below.  After generating, change directories into the build directory and run `make`.  
 
 ### Building C# Bindings (Windows only)
+*NEEDS UPDATE:*
 Ensure that you have the [.NET Framework 3.5 SP1](http://www.microsoft.com/en-us/download/details.aspx?id=22) installed
 
 ### Building PAT
-
+*NEEDS UPDATE:*
 #### Windows
 Install [Node](https://nodejs.org/dist/v6.9.2/win-x64/node.exe)
 
@@ -84,7 +85,7 @@ Install [Node](https://nodejs.org/dist/v6.9.2/node-v6.9.2.pkg)
 
 
 ### Building Documentation
-
+*NEEDS UPDATE:*
 #### Windows
 Install [Doxygen v1.8.8](http://ftp.stack.nl/pub/users/dimitri/doxygen-1.8.8-setup.exe)
 
@@ -101,7 +102,7 @@ Install [Graphviz v2.36.0](http://www.graphviz.org/pub/graphviz/stable/macos/mou
 
 
 ### Building Installer Packages
-
+*NEEDS UPDATE:*
 #### Windows
 Install [QtIFW](https://download.qt.io/official_releases/qt-installer-framework/2.0.3/QtInstallerFramework-win-x86.exe)
 
