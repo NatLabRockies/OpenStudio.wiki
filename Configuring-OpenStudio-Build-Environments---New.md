@@ -150,4 +150,4 @@ Build the Boost target in the OpenStudioMeta.sln. Package the Boost directory.
 Configure whether to build static or shared Qt binaries using the Qt5Static variable.  Build the Qt target in the OpenStudioMeta.sln. Package the Qt directory.
 
 #### Ubuntu 18.04
-    sudo apt install libfontconfig1-dev libfreetype6-dev libx11-dev libxext-dev libxfixes-dev libxi-dev libxrender-dev libxcb1-dev libx11-xcb-dev libxcb-glx0-dev libicu-dev libdrm-dev libxcomposite-dev libxcursor-dev libxi-dev libxrandr-dev libxtst-dev libdbus-1-dev libfontconfig-dev libpro libnss3-dev libatspi2.0-dev python bison flex gperf
+    sudo apt install libfontconfig1-dev libfreetype6-dev libx11-dev libxext-dev libxfixes-dev libxi-dev libxrender-dev libxcb1-dev libx11-xcb-dev libxcb-glx0-dev libicu-dev libdrm-dev libxcomposite-dev libxcursor-dev libxi-dev libxrandr-dev libxtst-dev libdbus-1-dev libfontconfig-dev libpro libnss3-dev libatspi2.0-dev python bison flex gperf ninja-build
