@@ -63,6 +63,12 @@ Install CMake
     make
     sudo make install
     
+Not required but to install Ruby 2.5:
+
+    sudo apt-add-repository ppa:brightbox/ruby-ng
+    sudo apt-get update
+    sudo apt-get install ruby2.5 ruby2.5-dev
+
 ### Mac
 Install Xcode and [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-universal.dmg).
 
