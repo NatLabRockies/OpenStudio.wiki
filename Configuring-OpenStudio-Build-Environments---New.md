@@ -44,6 +44,8 @@ Ubuntu 18.04 is the primary version of Linux supported.  TO install build depend
 #### Ubuntu 16.04
 On ubuntu 16.04, add a PPA that supports GCC-7 and configure to use GCC 7
 
+    sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+    sudo apt update
     sudo apt install gcc-7 g++-7
     sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-5 60 --slave /usr/bin/g++ g++ /usr/bin/g++-5
     sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-7 40 --slave /usr/bin/g++ g++ /usr/bin/g++-7
