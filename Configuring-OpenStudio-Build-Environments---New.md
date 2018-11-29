@@ -52,6 +52,15 @@ On ubuntu 16.04, add a PPA that supports GCC-7 and configure to use GCC 7
     sudo update-alternatives --config gcc
     g++ -v
     7.3.0
+
+Install CMake
+
+    sudo apt remove cmake
+    wget https://cmake.org/files/v3.12/cmake-3.12.4.tar.gz
+    tar xzf cmake-3.12.4.tar.gz
+    cd cmake-3.12.4
+    make
+    sudo make install
     
 ### Mac
 Install Xcode and [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-universal.dmg).
