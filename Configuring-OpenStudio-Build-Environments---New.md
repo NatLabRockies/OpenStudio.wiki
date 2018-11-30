@@ -39,7 +39,8 @@ Clone the OpenStudio repository, launch the CMake GUI, and select the source and
 
 Ubuntu 18.04 is the primary version of Linux supported.  TO install build dependencies:
 
-    sudo apt install build-essential git cmake-curses-gui cmake-gui libssl-dev libxt-dev libncurses5-dev libgl1-mesa-dev autoconf libexpat1-dev libpng-dev libfreetype6-dev libdbus-glib-1-dev libglib2.0-dev libfontconfig1-dev libxi-dev libxrender-dev libgeographic-dev libicu-dev chrpath bison
+    sudo apt install build-essential git cmake-curses-gui cmake-gui libssl-dev libxt-dev libncurses5-dev libgl1-mesa-dev autoconf libexpat1-dev libpng-dev libfreetype6-dev libdbus-glib-1-dev libglib2.0-dev libfontconfig1-dev libxi-dev libxrender-dev libgeographic-dev libicu-dev chrpath bison libffi-dev libgdbm-dev libqdbm-dev libreadline-dev libyaml-dev 
+
     
 #### Ubuntu 16.04
 On ubuntu 16.04, add a PPA that supports GCC-7 and configure to use GCC 7
