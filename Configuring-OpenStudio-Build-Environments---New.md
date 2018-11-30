@@ -1,6 +1,8 @@
 > [Wiki](Home) ▸ **Configuring OpenStudio Build Environments**
 
-Build instructions have changed as of OpenStudio 2.8.0. For instructions on building the 1.14.X Long Term Support branch please see [[(v1.14.X-LTS)-Configuring-OpenStudio-Build-Environments]]. For instructions on building previous 2.X branches please see [[Configuring OpenStudio Build Environments]].  The new build system is much easier to get started with.  To build OpenStudio, most developers need only follow the [OpenStudio Core](#openstudio-core) instructions, this process will download all necessary dependencies.  Only developers needing to build OpenStudio dependencies need worry about the advanced [OpenStudio Dependencies](#openstudio-dependencies) instructions.
+**NOTE: this build configuration is specific for work on the develop3 branch.  Unless you are involved in development of OpenStudio 3, you will want to continue using this document [[Configuring OpenStudio Build Environments]] to build develop.**
+
+Build instructions are changing for OpenStudio 3. For instructions on building the 1.14.X Long Term Support branch please see [[(v1.14.X-LTS)-Configuring-OpenStudio-Build-Environments]]. For instructions on building previous 2.X branches please see [[Configuring OpenStudio Build Environments]].  The new build system is much easier to get started with.  To build OpenStudio, most developers need only follow the [OpenStudio Core](#openstudio-core) instructions, this process will download all necessary dependencies.  Only developers needing to build OpenStudio dependencies need worry about the advanced [OpenStudio Dependencies](#openstudio-dependencies) instructions.
 
 # Contents
 **Recommended**: [Building OpenStudio Core](#openstudio-core)
