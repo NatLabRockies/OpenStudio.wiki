@@ -57,6 +57,7 @@ On ubuntu 16.04, add a PPA that supports GCC-7 and configure to use GCC 7
     7.3.0
 
 Update HarfBuzz
+
     sudo apt remove libharfbuzz-dev
     sudo apt-add-repository ppa:jonathonf/texlive
     sudo apt update
