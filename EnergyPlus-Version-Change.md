@@ -12,15 +12,17 @@
 
 * Run unit tests and fix things that are broken. 
 
-* Run regression tests in openstudio-resources, especially model simulation tests.
-
 * In openstudiocore/sketchup_plugin/openstudio/sketchup_plugin/lib/PluginManager.rb, update the energyplus_version method to return the latest version.
 
 * In openstudiocore/CMakeLists.txt update E+ version
 
 * Update IddFile_GTest.cpp version strings.
 
+* In openstudiocore/src/energyplus/ForwardTranslator.hpp, update `#define ENERGYPLUS_VERSION "X.Y"`
+
 * When field names change leave the field name unmodified in the Model API, but add a comment indicating the new name of the field in EnergyPlus.  See [here](https://github.com/NREL/OpenStudio/blob/c5bad04b2c03ddecf3bae3dd7d7721a56029212b/openstudiocore/src/model/ZoneHVACHighTemperatureRadiant.hpp#L62) for example.
+
+* Run regression tests in openstudio-resources, especially model simulation tests.
 
 ## Utilities
 
