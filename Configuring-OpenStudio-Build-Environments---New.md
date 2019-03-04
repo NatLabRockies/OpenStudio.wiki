@@ -66,9 +66,9 @@ Update HarfBuzz
 Install CMake
 
     sudo apt remove cmake
-    wget https://cmake.org/files/v3.12/cmake-3.12.4.tar.gz
-    tar xzf cmake-3.12.4.tar.gz
-    cd cmake-3.12.4
+    wget https://cmake.org/files/v3.13/cmake-3.13.4.tar.gz
+    tar xzf cmake-3.13.4.tar.gz
+    cd cmake-3.13.4
     ./configure
     make
     sudo make install
