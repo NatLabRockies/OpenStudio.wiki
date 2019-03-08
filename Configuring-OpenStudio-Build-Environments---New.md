@@ -21,6 +21,9 @@ This is the fastest, most reliable method of getting a working OpenStudio build.
 
 *Note that you will want to select `.\openstudiocore` as the source directory in CMake and not the root of the OpenStudio checkout as in previous versions of OpenStudio.  Suggested build directory names are `.\build` or `.\core-build`, these names are ignored by git.*
 
+### Conan
+We are now using [conan](https://conan.io/) to manage build dependencies. To install conan you need to install python (install version 3 or greater) and `pip install --user conan`, and make sure that your python bin dir is in your path. After that the rest of it should be automatic.
+
 ### Windows
 Install [Visual Studio 2017](https://docs.microsoft.com/en-us/visualstudio/releasenotes/vs2017-relnotes) Professional or Community (free for open source development), [CMake 3.10 or greater](https://cmake.org/download/), and [msysGit](http://msysgit.github.io/).  
 
