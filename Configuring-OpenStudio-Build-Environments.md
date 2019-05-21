@@ -41,10 +41,19 @@ Install [QtIFW](https://download.qt.io/official_releases/qt-installer-framework/
 Install [Node](https://nodejs.org/dist/v6.9.2/win-x64/node.exe)
 
 ### Linux
-    sudo apt-get install dpkg-dev git cmake-curses-gui cmake-gui libssl-dev libxt-dev libncurses5-dev libgl1-mesa-dev autoconf libexpat1-dev libpng12-dev libfreetype6-dev libdbus-glib-1-dev libglib2.0-dev libfontconfig1-dev libxi-dev libxrender-dev libgeographic-dev chrpath byacc libicu-dev libgmp3-dev ruby-dev ruby-bundler
+    sudo apt-get install dpkg-dev git cmake-curses-gui cmake-gui libssl-dev libxt-dev libncurses5-dev libgl1-mesa-dev autoconf libexpat1-dev libpng12-dev libfreetype6-dev libdbus-glib-1-dev libglib2.0-dev libfontconfig1-dev libxi-dev libxrender-dev libgeographic-dev chrpath byacc libicu-dev libgmp3-dev curl gpgv2
+
+Install Ruby 2.2.4:
+    curl -sSL https://get.rvm.io -o rvm.sh
+    source ./rvm.sh
+    rvm install 2.2.4
+    /bin/bash --login
+    rvm use 2.2.4
+    gem install bundler -v "1.17.3"
+
+Add `source ~/.rvm/scripts/rvm` to .bashrc
 
 Install cmake from source:
-
     wget https://cmake.org/files/v3.7/cmake-3.7.1.tar.gz
     tar -xzf cmake-3.7.1.tar.gz
     cd cmake-3.7.1/
