@@ -22,10 +22,11 @@ This is the fastest, most reliable method of getting a working OpenStudio build.
 *Note that you will want to select `.\openstudiocore` as the source directory in CMake and not the root of the OpenStudio checkout as in previous versions of OpenStudio.  Suggested build directory names are `.\build` or `.\core-build`, these names are ignored by git.*
 
 ### Conan
-We are now using [conan](https://conan.io/) to manage build dependencies. To install conan you need to install python (install version 3 or greater) and `pip install conan==1.12.3` or `sudo pip install conan==1.12.3`, and make sure that your python bin dir is in your path. After that the rest of it should be automatic.
+
+We are now using [conan](https://conan.io/) to manage build dependencies. To install conan you need to install python (install version 3 or greater) and `pip install conan` or `sudo pip install conan`, and make sure that your python bin dir is in your path. After that the rest of it should be automatic.
 
 ### Windows
-Install [Visual Studio 2017](https://docs.microsoft.com/en-us/visualstudio/releasenotes/vs2017-relnotes) Professional or Community (free for open source development), [CMake 3.10 or greater](https://cmake.org/download/), and [msysGit](http://msysgit.github.io/).  
+Install [Visual Studio 2017](https://docs.microsoft.com/en-us/visualstudio/releasenotes/vs2017-relnotes) Professional or Community (free for open source development) - or better yet install [Visual Studio 2019](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes) but make sure to install also 2017 build tools -, [CMake 3.10 or greater](https://cmake.org/download/), and [msysGit](http://msysgit.github.io/).  
 
 *NEED SCREENSHOT:* 
 show install options, "Desktop Development with C++"
@@ -44,27 +45,32 @@ Clone the OpenStudio repository, launch the CMake GUI, and select the source and
 
 Ubuntu 18.04 is the primary version of Linux supported.  TO install build dependencies:
 
-    sudo apt install build-essential git cmake-curses-gui cmake-gui libssl-dev libxt-dev libncurses5-dev libgl1-mesa-dev autoconf libexpat1-dev libpng-dev libfreetype6-dev libdbus-glib-1-dev libglib2.0-dev libfontconfig1-dev libxi-dev libxrender-dev libgeographic-dev libicu-dev chrpath bison libffi-dev libgdbm-dev libqdbm-dev libreadline-dev libyaml-dev libharfbuzz-dev libgmp-dev patchelf python-pip
-
+```shell
+sudo apt install build-essential git cmake-curses-gui cmake-gui libssl-dev libxt-dev libncurses5-dev libgl1-mesa-dev autoconf libexpat1-dev libpng-dev libfreetype6-dev libdbus-glib-1-dev libglib2.0-dev libfontconfig1-dev libxi-dev libxrender-dev libgeographic-dev libicu-dev chrpath bison libffi-dev libgdbm-dev libqdbm-dev libreadline-dev libyaml-dev libharfbuzz-dev libgmp-dev patchelf python-pip
+```
     
 #### Ubuntu 16.04
 On ubuntu 16.04, add a PPA that supports GCC-7 and configure to use GCC 7
 
-    sudo add-apt-repository ppa:ubuntu-toolchain-r/test
-    sudo apt update
-    sudo apt install gcc-7 g++-7
-    sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-5 60 --slave /usr/bin/g++ g++ /usr/bin/g++-5
-    sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-7 40 --slave /usr/bin/g++ g++ /usr/bin/g++-7
-    sudo update-alternatives --config gcc
-    g++ -v
-    7.3.0
+```shell
+sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+sudo apt update
+sudo apt install gcc-7 g++-7
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-5 60 --slave /usr/bin/g++ g++ /usr/bin/g++-5
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-7 40 --slave /usr/bin/g++ g++ /usr/bin/g++-7
+sudo update-alternatives --config gcc
+g++ -v
+# => 7.3.0
+```
 
 Update HarfBuzz
 
-    sudo apt remove libharfbuzz-dev
-    sudo apt-add-repository ppa:jonathonf/texlive
-    sudo apt update
-    sudo apt install libharfbuzz-dev
+```shell
+sudo apt remove libharfbuzz-dev
+sudo apt-add-repository ppa:jonathonf/texlive
+sudo apt update
+sudo apt install libharfbuzz-dev
+```
 
 Install other dependencies
 
@@ -72,20 +78,23 @@ Install other dependencies
 
 Install CMake
 
-    sudo apt remove cmake
-    wget https://cmake.org/files/v3.13/cmake-3.13.4.tar.gz
-    tar xzf cmake-3.13.4.tar.gz
-    cd cmake-3.13.4
-    ./configure
-    make
-    sudo make install
+```shell
+CMAKE_VERSION=3.15.0 # Update with latest by checking https://cmake.org/download/
+wget https://github.com/Kitware/CMake/releases/download/v$CMAKE_VERSION/cmake-$CMAKE_VERSION.tar.gz
+tar xfz cmake-$CMAKE_VERSION.tar.gz
+cd cmake-$CMAKE_VERSION
+./configure
+make -j$(nproc)
+sudo make install
+```
     
 Not required but to install Ruby 2.5:
 
-    sudo apt-add-repository ppa:brightbox/ruby-ng
-    sudo apt-get update
-    sudo apt-get install ruby2.5 ruby2.5-dev
-
+```shell
+sudo apt-add-repository ppa:brightbox/ruby-ng
+sudo apt-get update
+sudo apt-get install ruby2.5 ruby2.5-dev
+```
 ### Mac
 Install Xcode and [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-universal.dmg).
 
