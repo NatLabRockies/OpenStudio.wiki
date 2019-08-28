@@ -42,7 +42,7 @@ Install [Node](https://nodejs.org/dist/v6.9.2/win-x64/node.exe)
 
 ### Linux
 
-**The official supported Distribution is Ubuntu Xenial (16.04 LTS)**. Build support for OpenStudio 2.x on Ubuntu Bionioc (18.04) is not provided (though it is possible to *install* OpenStudio 2.x on Bionic).
+**The official supported Distribution is Ubuntu Xenial (16.04 LTS)**. Build support for OpenStudio 2.x on Ubuntu Bionioc (18.04) is not provided (though it is possible to *install* OpenStudio 2.x on Bionic). Building with Ubuntu Trusty 14.04 will also work.
 
     sudo apt-get install dpkg-dev git cmake-curses-gui cmake-gui libssl-dev libxt-dev libncurses5-dev libgl1-mesa-dev autoconf libexpat1-dev libpng12-dev libfreetype6-dev libdbus-glib-1-dev libglib2.0-dev libfontconfig1-dev libxi-dev libxrender-dev libgeographic-dev chrpath byacc libicu-dev libgmp3-dev curl gpgv2 ccache
 
