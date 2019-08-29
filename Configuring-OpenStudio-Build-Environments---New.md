@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ **Configuring OpenStudio Build Environments**
 
-**NOTE: this build configuration is specific for work on the develop3 branch.  Unless you are involved in development of OpenStudio 3, you will want to continue using this document [[Configuring OpenStudio Build Environments]] to build develop.**
+**NOTE: this build configuration is specific for work on the **develop3** branch.  Unless you are involved in development of OpenStudio 3, you will want to continue using this document [[Configuring OpenStudio Build Environments]] to build *develop*.**
 
 Build instructions are changing for OpenStudio 3. For instructions on building the 1.14.X Long Term Support branch please see [[(v1.14.X-LTS)-Configuring-OpenStudio-Build-Environments]]. For instructions on building previous 2.X branches please see [[Configuring OpenStudio Build Environments]].  The new build system is much easier to get started with.  To build OpenStudio, most developers need only follow the [OpenStudio Core](#openstudio-core) instructions, this process will download all necessary dependencies.  Only developers needing to build OpenStudio dependencies need worry about the advanced [OpenStudio Dependencies](#openstudio-dependencies) instructions.
 
@@ -11,21 +11,22 @@ Build instructions are changing for OpenStudio 3. For instructions on building t
 - [Mac](#mac)
 
 **Advanced**: [Building OpenStudio Dependencies](#openstudio-dependencies)
-- [Build Ruby](#build-ruby)
-- [Build OpenStudio Gems](#build-openstudio-gems)
-- [Build Boost](#build-boost)
 - [Build Qt](#build-qt)
 
-# OpenStudio Core
+# OpenStudio (Core)
+
 This is the fastest, most reliable method of getting a working OpenStudio build.  These instructions assume that you have successfully [cloned the OpenStudio repository](Using-OpenStudio-with-Git-and-GitHub#cloning-the-repository-to-your-local-computer) already. For these instructions we will refer to the root of the OpenStudio checkout as `.`.
 
-*Note that you will want to select `.\openstudiocore` as the source directory in CMake and not the root of the OpenStudio checkout as in previous versions of OpenStudio.  Suggested build directory names are `.\build` or `.\core-build`, these names are ignored by git.*
+*Note that you will want to select `.` as the source directory in CMake and not the root of the OpenStudio checkout unlike in previous versions of OpenStudio (where is was `./openstudiocore`).  Suggested build directory names are `.\build` or `.\core-build`, these names are ignored by git.*
+
+## Dependencies
 
 ### Conan
 
 We are now using [conan](https://conan.io/) to manage build dependencies. To install conan you need to install python (install version 3 or greater) and `pip install conan` or `sudo pip install conan`, and make sure that your python bin dir is in your path. After that the rest of it should be automatic.
 
 ### Windows
+
 Install [Visual Studio 2017](https://docs.microsoft.com/en-us/visualstudio/releasenotes/vs2017-relnotes) Professional or Community (free for open source development) - or better yet install [Visual Studio 2019](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes) but make sure to install also 2017 build tools -, [CMake 3.10 or greater](https://cmake.org/download/), and [msysGit](http://msysgit.github.io/).  
 
 *NEED SCREENSHOT:* 
@@ -43,7 +44,9 @@ Clone the OpenStudio repository, launch the CMake GUI, and select the source and
 
 ### Linux
 
-Ubuntu 18.04 is the primary version of Linux supported.  TO install build dependencies:
+Ubuntu Bionic 18.04 is the primary version of Linux supported.  TO install build dependencies:
+
+*TODO:* This can be skimmed down now that we rely on conan. gdbm readline qdbm etc.
 
 ```shell
 sudo apt install build-essential git cmake-curses-gui cmake-gui libssl-dev libxt-dev \
@@ -54,7 +57,7 @@ sudo apt install build-essential git cmake-curses-gui cmake-gui libssl-dev libxt
 ```
     
 #### Ubuntu 16.04
-On ubuntu 16.04, add a PPA that supports GCC-7 and configure to use GCC 7
+On Ubuntu Xenial 16.04, add a PPA that supports GCC-7 and configure to use GCC 7
 
 ```shell
 sudo add-apt-repository ppa:ubuntu-toolchain-r/test
@@ -80,6 +83,8 @@ Install other dependencies
 
     sudo apt install libnssn3 libxtst6
 
+----
+
 Install CMake
 
 ```shell
@@ -100,25 +105,21 @@ sudo apt-get update
 sudo apt-get install ruby2.5 ruby2.5-dev
 ```
 ### Mac
-Install Xcode and [CMake](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-universal.dmg).
+Install Xcode and [CMake](https://cmake.org/download/).
 
-Install additional ruby runtime dependencies.
-```
-brew install gmp
-brew install gdbm
-```
-
-Clone the OpenStudio repository, launch the CMake GUI, and select the source and build directories.  Configure build options and press generate. On Mac OS X 10.11 and above manually set the *advanced* cmake configuration variables related to openssl, including OPENSSL_CRYPTO_LIBRARY, OPENSSL_INCLUDE_DIR, and OPENSSL_SSL_LIBRARY.  Certain configuration options may require installation of additional dependencies, these are documented below.   After generating, change directories into the build directory and run `make`.
+Clone the OpenStudio repository, launch the CMake GUI, and select the source and build directories.  Configure build options and press generate.  Certain configuration options may require installation of additional dependencies, these are documented below. After generating, change directories into the build directory and run `make -j$(nproc)`.
 
 ## Clone, configure, and build
 
 Clone the OpenStudio repository, create a build directory, and run ccmake:
 
-    git clone git@github.com:NREL/OpenStudio.git
-    cd OpenStudio
-    mkdir build
-    cd build
-    ccmake ../openstudiocore
+```shell
+git clone git@github.com:NREL/OpenStudio.git
+cd OpenStudio
+mkdir build
+cd build
+ccmake ..
+```
 
 Configure build options and generate.  Certain configuration options may require installation of additional dependencies, these are documented below.  After generating, change directories into the build directory and run `make`.  
 
@@ -155,29 +156,23 @@ Install [Graphviz v2.36.0](http://www.graphviz.org/pub/graphviz/stable/macos/mou
 ### Building Installer Packages
 *NEEDS UPDATE:*
 #### Windows
-Install [QtIFW](https://download.qt.io/official_releases/qt-installer-framework/2.0.3/QtInstallerFramework-win-x86.exe)
+Install [QtIFW](https://download.qt.io/official_releases/qt-installer-framework/3.1.1/QtInstallerFramework-win-x86.exe)
 
 #### Linux
-Install [QtIFW](https://download.qt.io/official_releases/qt-installer-framework/2.0.3/QtInstallerFramework-linux-x64.run)
+Install [QtIFW](https://download.qt.io/official_releases/qt-installer-framework/3.1.1/QtInstallerFramework-linux-x64.run)
 
 #### Mac
-Install [QtIFW](https://download.qt.io/official_releases/qt-installer-framework/2.0.3/QtInstallerFramework-mac-x64.dmg)
+Install [QtIFW](https://download.qt.io/official_releases/qt-installer-framework/3.1.1/QtInstallerFramework-mac-x64.dmg)
 
 ---
 
 # OpenStudio Dependencies
 
-Most developers do not have to worry about building OpenStudio dependencies, the correct dependencies will be downloaded as needed when building the [OpenStudio Core](#openstudio-core) project.  Only developers needing to update the version of OpenStudio dependencies or provide dependency builds for new platforms need to read this section.  After new OpenStudio dependencies are built they are uploaded to Amazon S3 and the `.\openstudiocore\CMakeLists.txt` file is updated to reference the new packages.
+Most developers do not have to worry about building OpenStudio dependencies, the correct dependencies will be downloaded as needed when building the [OpenStudio Core](#openstudio-core) project.  Only developers needing to update the version of OpenStudio dependencies or provide dependency builds for new platforms need to read this section.  After new OpenStudio dependencies are built they are uploaded to Amazon S3 and the `./CMakeLists.txt` file is updated to reference the new packages.
 
-*Note that you will want to select `\openstudio` as the source directory.  Suggested build directory names are `build` or `super-build`, these names are ignored by git.*
+*Note that you will want to select `./meta` as the source directory.  Suggested build directory names are `build` or `super-build`, these names are ignored by git.*
 
 Clone the repository, launch the CMake GUI, and select the source and build directories.  Configure build options and press generate.  Certain configuration options may require installation of additional dependencies, these are documented below.  After generating, open OpenStudioMeta.sln in the build directory with Visual Studio and choose Build Solution.  
-
-### Build Ruby
-Build the Ruby target in the OpenStudioMeta.sln.  Package the Ruby-install directory.
-
-#### Ubuntu 18.04
-    sudo apt install autoconf automake libtool libreadline-dev libffi-dev libgdbm-dev libqdbm-dev libedit-dev libgmp3-dev
 
 ### Build OpenStudio Gems
 
@@ -186,9 +181,6 @@ Build the Ruby target in the OpenStudioMeta.sln.  Package the Ruby-install direc
 * Copy the openstudio-gems-YYYYMMDD.tar.gz file to S3:openstudio-resources/dependencies/. 
 * Find the MD5 Hash (OSX: `md5 openstudio-gems-YYYYMMDD.tar.gz`, Windows: `md5sum openstudio-gems-YYYYMMDD.tar.gz`)
 * Update filename and MD5 hash in openstudiocore/CMakeLists.txt
-
-### Build Boost
-Build the Boost target in the OpenStudioMeta.sln. Package the Boost directory.
 
 ### Build Qt
 Configure whether to build static or shared Qt binaries using the Qt5Static variable.  Build the Qt target in the OpenStudioMeta.sln. Package the Qt directory.
