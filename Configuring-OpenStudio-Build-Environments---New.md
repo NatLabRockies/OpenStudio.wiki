@@ -17,7 +17,7 @@ Build instructions are changing for OpenStudio 3. For instructions on building t
 
 This is the fastest, most reliable method of getting a working OpenStudio build.  These instructions assume that you have successfully [cloned the OpenStudio repository](Using-OpenStudio-with-Git-and-GitHub#cloning-the-repository-to-your-local-computer) already. For these instructions we will refer to the root of the OpenStudio checkout as `.`.
 
-*Note that you will want to select `.` as the source directory in CMake and not the root of the OpenStudio checkout unlike in previous versions of OpenStudio (where is was `./openstudiocore`).  Suggested build directory names are `.\build` or `.\core-build`, these names are ignored by git.*
+*Note that you will want to select `.` as the source directory in CMake, unlike in previous versions of OpenStudio where it was `./openstudiocore`.  Suggested build directory names are `.\build` or `.\core-build`, these names are ignored by git.*
 
 ## Dependencies
 
