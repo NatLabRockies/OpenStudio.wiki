@@ -1,17 +1,17 @@
 > [Wiki](Home) ▸ **Writing Style Guide**
 
-### Contents
+## Contents
 
-1. [Introduction](#1-introduction)
-2. [Editing Process](#2-editing-process)
-3. [Writing Style](#3-writing-style)
-4. [Formatting](#4-formatting)
+- [1. Introduction](#1-introduction)
+- [2. Editing Process](#2-editing-process)
+- [3. Writing Style](#3-writing-style)
+- [4. Formatting](#4-formatting)
 
-### 1. Introduction
+## 1. Introduction
 
 Our written documentation, currently at https://github.com/NREL/OpenStudio/wiki, is OpenStudio's public face to the world.  In order to project a polished and professional appearance, OpenStudio documentation needs to conform to some common standards.  This document will help OpenStudio team members to write using a common voice.  
 
-### 2. Editing Process
+## 2. Editing Process
 
 OpenStudio documentation is written using markdown syntax and is published by committing to the main documentation repository, currently at `git@github.com:NREL/OpenStudio.wiki.git`.  Minor updates to existing documentation may be made by committing directly to the documentation repository.  However, substantial modifications or new material should be reviewed before being published on the main documentation site.  To do this, we follow some of the same procedures that we follow when working on the OpenStudio source code.  Unfortunately, github does not presently support the same interfaces for branching and merging documentation repositories as it does for source code. Therefore, we have to modify this workflow somewhat for documentation tasks.
 
@@ -45,7 +45,7 @@ git push upstream master
 
 If you are reviewing another team member's repository you can add a remote for their repository, merge their changes into your checkout, and push your changes back to their repository or to the main one when you are done.
 
-### 3. Writing Style
+## 3. Writing Style
 
 The following are general guidelines for writing OpenStudio documentation.
 
@@ -56,7 +56,7 @@ The following are general guidelines for writing OpenStudio documentation.
 - Verify that any included hyperlinks are functional
 - And always spell check your work!
 
-### 4. Formatting
+## 4. Formatting
 
 Here are some helpful links:
 

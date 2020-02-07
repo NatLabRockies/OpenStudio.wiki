@@ -1,3 +1,12 @@
+(*TODO* update for OpenStudio Application)
+
+## Contents
+
+- [Uploaded CI Packages](#uploaded-ci-packages)
+- [CI Package Naming Convention](#ci-package-naming-convention)
+- [CI Behavious](#ci-behavior)
+- [Pull Requests](#pull-requests)
+
 OpenStudio's internally-hosted GitLab CI uploads packages of OpenStudio, OpenStudio-server, OpenStudio-PAT, DView to S3 and are available at the following folders:
 
 ## Uploaded CI Packages

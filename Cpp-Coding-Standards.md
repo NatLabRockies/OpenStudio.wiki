@@ -1,27 +1,31 @@
 > [Wiki](Home) ▸ **C++ Coding Standards**
 
-### Contents
+## Contents
 
-1. [Introduction](#1-introduction)
-2. [General Guidelines](#2-general-guidelines)
-3. [External Dependencies](#3-external-dependencies)
-4. [Formatting](#4-formatting)
-5. [Project Layout](#5-project-layout)
-6. [Naming](#6-naming)
-7. [Classes](#7-classes)
-8. [Functions](#8-functions)
-9. [Other](#9-other)
-10. [Portability](#10-portability)
+-  [1. Introduction](#1-introduction)
+-  [2. General Guidelines](#2-general-guidelines)
+-  [3. External Dependencies](#3-external-dependencies)
+- [4. Formatting](#4-formatting)
+- [5. Project Layout](#5-project-layout)
+- [6. Naming](#6-naming)
+- [7. Classes](#7-classes)
+- [8. Functions](#8-functions)
+- [9. Other](#9-other)
+- [10. Portability](#10-portability)
 
 ## 1. Introduction
-This coding standards documentation provides a starting point and reference for OpenStudio development. The purpose of this coding standard is to help existing developers, new team members, and subcontractors work together as a cohesive team to create high quality software. Requiring the use of certain language features while prohibiting or restricting the use of others is one aspect of this coding standard. The other aspect is enforcing common idioms, styles, and conventions to help developers understand each other's code. 
+This coding standards documentation provides a starting point and reference for OpenStudio Application development. The purpose of this coding standard is to help existing developers, new team members, and subcontractors work together as a cohesive team to create high quality software. Requiring the use of certain language features while prohibiting or restricting the use of others is one aspect of this coding standard. The other aspect is enforcing common idioms, styles, and conventions to help developers understand each other's code. 
 
 ## 2. General Guidelines
 These guidelines are not hard and fast rules, but rather general suggestions to keep in mind when making design decisions:
 
 - Create branches for all work and use pull requests to allow review and discussion. Avoid long running branches if possible, keep your branch up to date with develop if it does last for a while.
 - Aim for modularity and reuse. Put code in libraries as opposed to GUIs, break functionality into reusable pieces instead of large single-purpose chunks, and design interfaces to avoid duplicating code.
-- Simplify public interfaces. Outward facing interfaces should not expose templates or advanced programming concepts unless absolutely necessary to keep the public C++ interface as similar as possible to the SWIG interfaces. Remember that the target audience for OpenStudio (users and developers, C++ and SWIG targets) includes engineers with little programming experience.
+- Simplify public interfaces. Outward facing interfaces should not expose templates or advanced
+  programming concepts unless absolutely necessary to keep the public C++ interface as similar as
+  possible to the SWIG interfaces. Remember that the target audience for OpenStudio Application
+  (users and developers, C++ and SWIG targets) includes engineers with little programming
+  experience.
 - Implement generic interfaces first to allow access to the largest amount of functionality. Provide specialized interfaces as needed later.
 - Do not use advanced concepts unnecessarily. For example, objects which need to be shared by many other objects should be implemented with the Pimpl idiom, objects which do not need features offered by Pimpl should not use it.
 - Write unit tests that outline the task first.  The task is complete when unit tests pass. This will help with scope creep, and keep our collection of unit tests up to date.
@@ -30,17 +34,24 @@ These guidelines are not hard and fast rules, but rather general suggestions to 
 - Alphabetize long lists for easy searching.
 - Try to fit in.  Adopt the standards and conventions that you see in surrounding code.
 
-### 3. External Dependencies
+## 3. External Dependencies
+
 Dependencies impose a significant burden on developers and on the project, therefore decisions to add or update dependencies must be discussed by the entire team. Removing unneeded dependencies is encouraged.  To add a new dependency the following conditions must be met:
 
-- Dependency license passes legal review for compatibility with OpenStudio license.
+- Dependency license passes legal review for compatibility with OpenStudio license. (*TODO* -
+  OpenStudio Application license?)
 - Must be active open source project with commercial adoption.
 - Need for new functionality outside of current dependencies must be justified.
 - Must be approved by majority of OpenStudio team.
 
-When selecting classes or items from a library to do a specific task we prefer to use more general libraries and tools first. If the functionality does not already exist in OpenStudio we prefer to use, in order, the C++ Standard Template Library and then Qt.  The use of boost is now discouraged. Small libraries or tools may be included directly in the main OpenStudio project and built using CMake. Large libraries or tools should be installed separately. Certain dependencies may not be required based on conditional configuration variables to reduce the burden on other developers.
+When selecting classes or items from a library to do a specific task we prefer to use more general
+libraries and tools first. If the functionality does not already exist in OpenStudio Application we prefer to
+use, in order, the C++ Standard Template Library and then Qt.  The use of boost is now discouraged.
+Small libraries or tools may be included directly in the main OpenStudio project (*TODO*- update?) and built using
+CMake. Large libraries or tools should be installed separately. Certain dependencies may not be
+required based on conditional configuration variables to reduce the burden on other developers.
  
-### 4. Formatting
+## 4. Formatting
 
 #### Indentation and Wrapping
 
@@ -48,6 +59,7 @@ Wrap lines at 150 columns. If a line needs to be split, then the split should oc
 
 Indentation level/tab character is two spaces as follows:
 
+(*TODO*: Update code for OpenStudio Application)
 ```c++
 #ifndef MODEL_THERMALZONE_HPP // no indent
 #define MODEL_THERMALZONE_HPP
@@ -169,7 +181,7 @@ causes the documentation for `getHandles` to show up on the `WorkspaceObject` (c
 
 Implementation code should be well commented so that the intent of each step in the algorithm is clear. Use C++ style comments, i.e. the double-slash.  Do not use `/*` and `*/` in implementation code as this makes it difficult to comment out code for testing.  Periodically clean up old commented-out code which is no longer related to the surrounding "real" code.  Mark known issues with `//todo` comments and add your initials so other developers know who to ask questions related to a piece of particular code.
 
-### 5. Project Layout
+## 5. Project Layout
 
 #### Project Files
 We use CMake to generate Visual Studio projects and makefiles. Thus, our CMake files, as the definition of the OpenStudio project, are kept in the repository alongside the source files while Visual Studio projects and makefiles are generated files that should not be modified or checked in to the repository.  Any file generated as part of the build process should not be mixed in with the other source files and should not be checked in to the repository.
@@ -259,9 +271,12 @@ The reference tag (`idd_page` in the example) can then be used in that library's
 
 The `\section` command, which should be used in both `mainpage.hpp` and `page.hpp` files to break up the text into logical segments follows a similar convention, and its labels are also available through the `ref` command.
 
-### 6. Naming
+## 6. Naming
 
 #### Naming Descriptiveness
+
+(*TODO*: Update for OpenStudio Application)
+
 Namespace, class, variable, and function names should be sufficiently descriptive that they convey their meaning and typical usage. We prefer to spell out words rather than use abbreviations to maintain clarity and readability. Names should be as specific to the context as possible, e.g. `Coordinate` rather than `Number`. We have seen issues with SWIG when class names are not globally unique, e.g. `openstudio::model::Building` and `openstudio::contam::Building`.  Therefore, class names and function names in the public API should be unique across all OpenStudio namespaces.
 
 #### Namespaces
@@ -280,7 +295,7 @@ Namespace, class, variable, and function names should be sufficiently descriptiv
 - For "getter" type methods (e.g. to get a name) we prefer `object.name()` to `object.name` or `object.getName()`, unless the method accepts an argument. In that case, we prefer a `get` prefix to clarify the verb associated with the argument(s). For example `object.getVariable(const std::string& varName)` is preferred to `object.variable(const std::string& varName)`. The `get` prefix applies even when the argument is an index into an array. For example, `object.getFoo(unsigned index)` is preferred to `object.foo(unsigned index)`.
 - For "setter" type methods (e.g. to set a name) we prefer `object.setName(const std::string& name)` to `object.name(const std::string& name)`.
 
-### 7. Classes
+## 7. Classes
 
 #### Object Oriented Design
 We encourage the use of Object Oriented (OO) design because it helps encapsulate behavior and logic. Care should be taken to limit the coupling between classes so that they can be used in more general ways than originally anticipated.
@@ -365,7 +380,7 @@ __Use the Pimpl Idiom__
 
 A common C++ technique known as the Pimpl Idiom can be used to provide a streamlined interface to a complex, internal class (http://c2.com/cgi/wiki?PimplIdiom, Sutter and Alexandrescu (2004)). This technique is preferred for OpenStudio classes that require both SWIG export and features primarily supported by pointers (polymorphism, data sharing).
 
-### 8. Functions
+## 8. Functions
 
 #### Function Overloading
 Except for constructors, function overloading should be reserved for functions in which the meaning of the overload is clear. Overloading and calling overloaded functions can decrease readability because it may not be clear to the reader which version of the function is being called. Functions should not be overloaded on the const-ness of the input arguments unless absolutely necessary and thoroughly documented.
@@ -547,7 +562,7 @@ Even though SWIG discards const qualifiers (http://swig.org/Doc2.0/SWIGDocumenta
 
 We should be aware (and document where possible) that if both `const` and non-`const` versions of a function exist the `const` version will likely never be called from within our SWIG code.
 
-### 9. Other
+## 9. Other
 
 #### Strings
 We are using `std::string` to store all character data and in all public APIs. We assume that all `std::string` objects are UTF-8 encoded. String conversion functions are provided [`utilities/core/String.hpp`](https://github.com/NREL/OpenStudio/blob/develop/openstudiocore/src/utilities/core/String.hpp). Other types of strings (such as `QString` or `std::wstring`) may be used for implementation purposes but should not be exposed in the public APIs.
@@ -679,7 +694,7 @@ bool isTrouble()
 }
 ```
 
-### 10. Portability
+## 10. Portability
 The following simple rules will help code move more easily from one target platform to another. Word lengths, byte and word order, alignment, argument evaluation, signs, and sign extensions are the major causes of portability problems. To avoid such issues:
 
 - Avoid casting variables.

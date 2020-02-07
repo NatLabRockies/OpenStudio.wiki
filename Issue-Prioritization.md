@@ -1,4 +1,14 @@
-OpenStudio uses github issues to track both bugs and enhancement requests. Properly labeling github issues is crucial for managing and prioritizing the resolution of these issues. Please use the following labels to classify OpenStudio issues in github. 
+
+## Contents
+
+- [Bug Severity](#bug-severity)
+- [Enhancement Request](#enhancement-request)
+- [Documentation Request](#documentation-request)
+- [Component](#component)
+- [Resolution](#resolution)
+
+OpenStudio Application uses github issues to track both bugs and enhancement requests. Properly labeling github issues is crucial for managing and prioritizing the resolution of these issues. Please use the following labels to classify OpenStudio issues in github. 
+
 
 ## Bug Severity
 All bugs should be assigned a severity describing the impact of a bug to the end users. The key here is impartiality and objectivity in judging the bug’s severity. Remember that all bugs seem urgent to you if they impact your own work or deadlines. However, personal preferences must not be a criteria for giving a bug its correct severity! The severity classification must be an impartial and a fair judgment of the impact/scope that the issue has or will have to the end user community as a whole, not you! 
@@ -24,7 +34,4 @@ If the issue is closed but not fixed, label the final resolution and provide a n
 * Duplicate - issue is a duplicate of another issue, add a note to the original issue
 * Won't Fix - issue will not be addressed for some reason, add a note with explanation (the affected component is to be deprecated, etc)
 * Works As Expected - the issue can be duplicated but the behavior is as designed, add a note explaining this
-
-## EnergyPlus Issue
-If the issue relates to a bug or missing feature in EnergyPlus then apply this label, link to the EnergyPlus issue if it exists. If it does not exist, take specific steps to open an EnergyPlus issue.
 

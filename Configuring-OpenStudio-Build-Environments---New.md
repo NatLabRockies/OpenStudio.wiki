@@ -4,7 +4,7 @@
 
 Build instructions are changing for OpenStudio 3. For instructions on building the 1.14.X Long Term Support branch please see [[(v1.14.X-LTS)-Configuring-OpenStudio-Build-Environments]]. For instructions on building previous 2.X branches please see [[Configuring OpenStudio Build Environments]].  The new build system is much easier to get started with.  To build OpenStudio, most developers need only follow the [OpenStudio Core](#openstudio-core) instructions, this process will download all necessary dependencies.  Only developers needing to build OpenStudio dependencies need worry about the advanced [OpenStudio Dependencies](#openstudio-dependencies) instructions.
 
-# Contents
+## Contents
 **Recommended**: [Building OpenStudio Core](#openstudio-core)
 - [Windows](#windows)
 - [Linux](#linux)
@@ -13,7 +13,7 @@ Build instructions are changing for OpenStudio 3. For instructions on building t
 **Advanced**: [Building OpenStudio Dependencies](#openstudio-dependencies)
 - [Build Qt](#build-qt)
 
-# OpenStudio (Core)
+<h1> OpenStudio (Core) </h1>
 
 This is the fastest, most reliable method of getting a working OpenStudio build.  These instructions assume that you have successfully [cloned the OpenStudio repository](Using-OpenStudio-with-Git-and-GitHub#cloning-the-repository-to-your-local-computer) already. For these instructions we will refer to the root of the OpenStudio checkout as `.`.
 
@@ -25,7 +25,7 @@ This is the fastest, most reliable method of getting a working OpenStudio build.
 
 We are now using [conan](https://conan.io/) to manage build dependencies. To install conan you need to install python (install version 3 or greater) and `pip install conan` or `sudo pip install conan`, and make sure that your python bin dir is in your path. After that the rest of it should be automatic.
 
-### Windows
+#### Windows
 
 Install [Visual Studio 2017](https://docs.microsoft.com/en-us/visualstudio/releasenotes/vs2017-relnotes) Professional or Community (free for open source development) - or better yet install [Visual Studio 2019](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes) but make sure to install also 2017 build tools -, [CMake 3.10 or greater](https://cmake.org/download/), and [msysGit](http://msysgit.github.io/).  
 
@@ -42,7 +42,7 @@ https://marketplace.visualstudio.com/items?itemName=ArkadyShapkin.CDebuggerVisua
 
 Clone the OpenStudio repository, launch the CMake GUI, and select the source and build directories.  Configure build options and press generate.  Certain configuration options may require installation of additional dependencies, these are documented below.  After generating, open OpenStudio.sln in the build directory with Visual Studio and choose Build Solution.  
 
-### Linux
+#### Linux
 
 Ubuntu Bionic 18.04 is the primary version of Linux supported.  TO install build dependencies:
 
@@ -104,7 +104,7 @@ sudo apt-add-repository ppa:brightbox/ruby-ng
 sudo apt-get update
 sudo apt-get install ruby2.5 ruby2.5-dev
 ```
-### Mac
+#### Mac
 Install Xcode and [CMake](https://cmake.org/download/).
 
 Clone the OpenStudio repository, launch the CMake GUI, and select the source and build directories.  Configure build options and press generate.  Certain configuration options may require installation of additional dependencies, these are documented below. After generating, change directories into the build directory and run `make -j$(nproc)`.
@@ -166,7 +166,7 @@ Install [QtIFW](https://download.qt.io/official_releases/qt-installer-framework/
 
 ---
 
-# OpenStudio Dependencies
+<h1>OpenStudio Dependencies</h1>
 
 Most developers do not have to worry about building OpenStudio dependencies, the correct dependencies will be downloaded as needed when building the [OpenStudio Core](#openstudio-core) project.  Only developers needing to update the version of OpenStudio dependencies or provide dependency builds for new platforms need to read this section.  After new OpenStudio dependencies are built they are uploaded to Amazon S3 and the `./CMakeLists.txt` file is updated to reference the new packages.
 

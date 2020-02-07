@@ -5,13 +5,8 @@
 ## Developer Resources
 
 ### Building OpenStudio
-* [[Information for Third Party Collaborators]]
-* [[Using OpenStudio with Git and GitHub]]
-* [[Configuring OpenStudio Build Environments]]
-* [[Suggested Visual Studio 2013 Configuration]]
+* [[OpenStudio Application's GitHub Workflow for External Developers]]
+* [[OpenStudio Application's GitHub Workflow for Internal Developers]]
+* [[Configuring OpenStudio Application Build Environments]]
 * [C++ Coding Standards](Cpp-Coding-Standards)
 * [[Building Additional Language Bindings]]
-
-### Additional Documentation
-* [[Ruby Coding Standards]] (Under development)
-* [[EnergyPlus Version Change]]
