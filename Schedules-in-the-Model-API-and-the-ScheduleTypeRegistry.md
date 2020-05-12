@@ -124,6 +124,15 @@ ScheduleTypeRegistrySingleton::ScheduleTypeRegistrySingleton()
     [...]
 ```
 
-For 1), the definition of [isCompatible](https://github.com/NREL/OpenStudio/blob/8ae4d883ed1a6ba704aa8b60003646de69a00f39/src/model/ScheduleTypeRegistry.cpp#L483-L532) will show that basically it'll check the Unit Type and the lower/upper bounds. 
+### When you already have a `ScheduleTypeLimits` assigned
 
-For 2) it'll loop on all `ScheduleTypeLimits` in the model, and call `isCompatible` on them and return the first oen that matches the requirements. If not it'll create a new one with the requirements. cf [ScheduleTypeRegistrySingleton::getOrCreateScheduleTypeLimits](https://github.com/NREL/OpenStudio/blob/8ae4d883ed1a6ba704aa8b60003646de69a00f39/src/model/ScheduleTypeRegistry.cpp#L77-L116)
+For 1) above , the definition of [isCompatible](https://github.com/NREL/OpenStudio/blob/8ae4d883ed1a6ba704aa8b60003646de69a00f39/src/model/ScheduleTypeRegistry.cpp#L483-L532) will show that basically it'll check the Unit Type and the lower/upper bounds, generally speaking (when `isStringent` is false)
+* Check that units are the same between expected and candidate
+* If you expected a lower limit, then check that candidate has a lower limit and that it is higher the expected (more restrictive than the expected)
+* If you expected a higher limit, then check that the candidate has an upper limit and that it is lower than the expected (more restrictive than the expected)
+
+### When you don't already have a `ScheduleTypeLimits` assigned
+
+For 2) when you are using a `Schedule` that doesn't already have a `ScheduleTypeLimits`, it'll loop on all `ScheduleTypeLimits` in the model, and call `isCompatible` on them and return the first one that matches the requirements. 
+
+**If not it'll create a new one with the requirements**. cf [ScheduleTypeRegistrySingleton::getOrCreateScheduleTypeLimits](https://github.com/NREL/OpenStudio/blob/8ae4d883ed1a6ba704aa8b60003646de69a00f39/src/model/ScheduleTypeRegistry.cpp#L77-L116)
