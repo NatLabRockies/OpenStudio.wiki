@@ -1,6 +1,6 @@
 ## General Idea
 
-When calling a method that is trying to set field to point to a Schedule, OpenStudio will try to enforce correspondance of `ScheduleTypeLimits` to the Schedule or assign one if need be. This is meant to avoid user errors, and is/was especially useful for the OpenStudioApplication so that switching to IP units would convert the Schedule values (the display of IP units schedule is based on the `ScheduleTypeLimits`)
+When calling a method that is trying to set field to point to a `Schedule`, OpenStudio will try to enforce correspondance of `ScheduleTypeLimits` to the Schedule or assign one if need be. This is meant to avoid user errors, and is/was especially useful for the OpenStudioApplication so that switching to IP units would convert the Schedule values (the display of IP units schedule is based on the `ScheduleTypeLimits`)
 
 All children of `ModelObject` that can point to Schedules should override the method `ModelObject_Impl::getScheduleTypeKeys(const Schedule&)` method, cf [ModelObject_Impl.hpp#L173-L177](https://github.com/NREL/OpenStudio/blob/8ae4d883ed1a6ba704aa8b60003646de69a00f39/src/model/ModelObject_Impl.hpp#L173-L177)
 
@@ -13,6 +13,8 @@ All children of `ModelObject` that can point to Schedules should override the me
 ```
 
 This method is used to specify what entry in the ScheduleTypeRegistry is meant to be picked up **for the specific field that's trying to be set**.
+
+## ConcreteModelObject's setter and `ModelObject_Impl::setSchedule`
 
 An example of such usage can be found for example in [ZoneVentilationWindandStackOpenArea.cpp#L101-L131](https://github.com/NREL/OpenStudio/blob/8ae4d883ed1a6ba704aa8b60003646de69a00f39/src/model/ZoneVentilationWindandStackOpenArea.cpp#L101-L131), but the general form is something like this:
 
@@ -65,6 +67,7 @@ Here is the detail of the [ModelObject_Impl::setSchedule](https://github.com/NRE
   }
 ```
 
+## `ScheduleTypeRegistry` and the `ScheduleTypeLimits`
 Now we finally call into the `ScheduleTypeRegistry` via the free function [checkOrAssignScheduleTypeLimits](https://github.com/NREL/OpenStudio/blob/8ae4d883ed1a6ba704aa8b60003646de69a00f39/src/model/ScheduleTypeRegistry.cpp#L534-L560)
 
 ```c++
