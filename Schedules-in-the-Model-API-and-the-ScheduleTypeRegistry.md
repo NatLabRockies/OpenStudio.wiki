@@ -68,6 +68,7 @@ Here is the detail of the [ModelObject_Impl::setSchedule](https://github.com/NRE
 ```
 
 ## `ScheduleTypeRegistry` and the `ScheduleTypeLimits`
+
 Now we finally call into the `ScheduleTypeRegistry` via the free function [checkOrAssignScheduleTypeLimits](https://github.com/NREL/OpenStudio/blob/8ae4d883ed1a6ba704aa8b60003646de69a00f39/src/model/ScheduleTypeRegistry.cpp#L534-L560)
 
 ```c++
@@ -100,7 +101,7 @@ bool checkOrAssignScheduleTypeLimits(const std::string& className,
 }
 ```
 
-This should be somewhat self-explanatory since the function are well-named, but there are a couple of things that must be noted at first:
+This should be somewhat self-explanatory since the functions are well-named, but there are a couple of things that must be noted at first:
 
 1. If there is a `ScheduleTypeLimits` assigned to the Schedule that's being used, call `isCompatible` to check if the `ScheduleTypeLimits` in question match what is expected
 2. If not, try to either find a compatible `ScheduleTypeLimits` or create a new one to set it to the `Schedule`
