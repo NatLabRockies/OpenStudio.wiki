@@ -28,3 +28,5 @@ If the issue is closed but not fixed, label the final resolution and provide a n
 ## EnergyPlus Issue
 If the issue relates to a bug or missing feature in EnergyPlus then apply this label, link to the EnergyPlus issue if it exists. If it does not exist, take specific steps to open an EnergyPlus issue.
 
+## Developer Priority 
+For OpenStuduio developers, the priority should be given to work on bug fixes in the order of severity (Blocker -> Major -> Normal -> Minor) followed by Enhancement requests. This is the default order of priority and things change as some enhancement requests are necessary to improve OpenStudio so these can take precedence over bugs.  
