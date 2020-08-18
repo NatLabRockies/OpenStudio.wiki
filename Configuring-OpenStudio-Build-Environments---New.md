@@ -23,7 +23,7 @@ This is the fastest, most reliable method of getting a working OpenStudio build.
 
 ### Conan
 
-We are now using [conan](https://conan.io/) (version 1.24 or newer) to manage build dependencies. To install conan you need to install python (install version 3 or greater) and `pip install conan` or `sudo pip install conan`, and make sure that your python bin dir is in your path. After that the rest of it should be automatic.
+We are now using [conan](https://conan.io/) (version 1.28 or newer) to manage build dependencies. To install conan you need to install python (install version 3 or greater) and `pip install conan` or `sudo pip install conan`, and make sure that your python bin dir is in your path. After that the rest of it should be automatic.
 
 ### Windows
 
