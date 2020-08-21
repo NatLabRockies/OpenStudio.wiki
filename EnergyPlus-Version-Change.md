@@ -16,7 +16,7 @@
 
 * In CMakeLists.txt update E+ version
 
-* Update IddFile_GTest.cpp version strings.
+* Update src/utilities/idd/Test/IddFile_GTest.cpp version string.
 
 * In openstudiocore/src/energyplus/ForwardTranslator.hpp, update `#define ENERGYPLUS_VERSION "X.Y"`
 
