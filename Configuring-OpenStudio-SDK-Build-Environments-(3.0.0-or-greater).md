@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ **Configuring OpenStudio Build Environments**
 
-*Note* For instructions on building previous 2.X branches, please see [[Configuring OpenStudio Build Environments]].  This documnetaion refers to versions >= 3.0.0 and is much easier to use.  To build OpenStudio, most developers need only follow the [OpenStudio Core](#openstudio-core) instructions, this process will download all necessary dependencies.  Only developers needing to build OpenStudio dependencies need worry about the advanced [OpenStudio Dependencies](#openstudio-dependencies) instructions.
+*Note* For instructions on building previous 2.X branches, please see [[Configuring OpenStudio Build Environments]].  This documentation refers to versions >= 3.0.0 and is easier to use due the using conan C++ package manager.  To build OpenStudio, most developers need only follow the [OpenStudio Core](#openstudio-core) instructions, this process will download all necessary dependencies.  Only developers needing to build OpenStudio dependencies need worry about the advanced [OpenStudio Dependencies](#openstudio-dependencies) instructions.
 
 # Contents
 - [Windows](#windows)
@@ -9,38 +9,45 @@
 
 # OpenStudio SDK
 
-This is the fastest, most reliable method of getting a working OpenStudio build.  These instructions assume that you have successfully [cloned the OpenStudio repository](Using-OpenStudio-with-Git-and-GitHub#cloning-the-repository-to-your-local-computer) already. For these instructions we will refer to the root of the OpenStudio checkout as `.`.  Suggested build directory names are `.\build` or `.\core-build`, these names are ignored by git.*
-
-## Dependencies
-
-### Conan
-
-We are now using [conan](https://conan.io/) (version 1.28 or newer) to manage build dependencies. To install conan you need to install python (install version 3 or greater) and `pip install conan` or `sudo pip install conan`, and make sure that your python bin dir is in your path. After that the rest of it should be automatic.
-
-### QT IFW 
-If you want to create binary packages you'll also need to download QT IFW and then add the bin directory to your PATH. 
-
-* Windows: [QtIFW](https://download.qt.io/official_releases/qt-installer-framework/3.2.2/QtInstallerFramework-win-x86.exe)
-* Linux: [QtIFW](https://download.qt.io/official_releases/qt-installer-framework/3.2.2/QtInstallerFramework-linux-x64.run)
-* Mac: [QtIFW](https://download.qt.io/official_releases/qt-installer-framework/3.2.2/QtInstallerFramework-mac-x64.dmg)
-
+This is the fastest, most reliable method of getting a working OpenStudio build.  These instructions assume that you have successfully [cloned the OpenStudio repository](Using-OpenStudio-with-Git-and-GitHub#cloning-the-repository-to-your-local-computer) already. For these instructions, we will refer to the root of the OpenStudio checkout as `.`.  Suggested build directory names are `.\build` or `.\core-build`, these names are ignored by git.*
 
 ## Windows
+ 
+**Required**
+* [Visual Studio 2019](https://visualstudio.microsoft.com/vs/) Community (free for open source development)
+* [CMake 3.15 or greater](https://cmake.org/download/)
+* [conan](https://conan.io/) (version 1.28 or newer)  You need to install python (install version 3 or greater) and then in a terminal run `pip install conan` or `sudo pip install conan`, and make sure that your python bin dir is in your path. After that the rest of it should be automatic.
 
-Install [Visual Studio 2017](https://docs.microsoft.com/en-us/visualstudio/releasenotes/vs2017-relnotes) Professional or Community (free for open source development) - or better yet install [Visual Studio 2019](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes) but make sure to install also 2017 build tools -, [CMake 3.15 or greater](https://cmake.org/download/), and [msysGit](http://msysgit.github.io/).  
+**Optional**
+* [nuget.exe](https://www.nuget.org/downloads) This is for creating nuget packages. You can skip this if you are not planning on building this component by turning off cmake setting. `-DBUILD_NUGET_PACKAGE=OFF` 
+* [QtIFW](https://download.qt.io/official_releases/qt-installer-framework/3.2.2/QtInstallerFramework-win-x86.exe) This for creating binary installer packages. You can skip this by disabling this via cmake setting `-DCPACK_BINARY_IFW=OFF`
+* [Doxygen v1.8.8](http://ftp.stack.nl/pub/users/dimitri/doxygen-1.8.8-setup.exe) You can skip this by turning off `-DBUILD_DOCUMENTATION=OFF`
 
-Below is an example config for Visual Studio 2017 that will build everything. You can turn ON/OFF settings that you do not need. 
+For any installed dep (e.g. cmake, nuget QtIFW) be sure to include these to your PATH. 
 
-`$ cmake -G "Visual Studio 15 2017 Win64" -DBUILD_CSHARP_BINDINGS=ON -DBUILD_RADIANCE=OFF -DBUILD_DOCUMENTATION=ON -DBUILD_TESTING=ON -DBUILD_PACKAGE=ON -DCMAKE_BUILD_TYPE=Release -DCPACK_BINARY_DEB=OFF -DCPACK_BINARY_IFW=ON -DCPACK_BINARY_NSIS=OFF -DCPACK_BINARY_RPM=OFF -DCPACK_BINARY_STGZ=OFF -DCPACK_BINARY_TBZ2=OFF -DCPACK_BINARY_TGZ=ON -DCPACK_BINARY_TXZ=OFF -DCPACK_BINARY_TZ=OFF ../`
+When installing Visual Studio Community 2019, you will be prompted to select which components to install. Below is a link to the `.vsconfig` that we use on the OpenStudio CI build agents. This is using Visual Studio 2019 Community Edition v16.7.1
 
-Once the configure step completes, you can build your target.  
+VS Config: [.vsconfig](https://openstudio-dependencies.s3.amazonaws.com/visual-studio-2019/install-options/config/.vsconfig) 
 
-e.g. 
-This builds the above with selected configure options and also uses QT IFW to build the binary installer.  
+You can import this file using the VS Installer:  
 
-`$cmake --build . --config Release --target PACKAGE `
+![vs-2019-installer](https://openstudio-dependencies.s3.amazonaws.com/visual-studio-2019/install-options/img/vsinstaller.png)
 
-This builds just the openstudio target (skips the binary installer) 
+Once all the dependencies are installed, you go then set up the build using CMake. The example below is for a headless build using PowerShell. 
+
+This setting below is for a `Release` build of OpenStudio.  Note, you can customize the build options by toggling the ON/OFF cmake settings that you do not need. Here is an example of a CMake setup that builds openstudio, csharp, documentation, testing and creates installer packages. 
+
+`cmake -G "Visual Studio 16 2019" -A x64 -DBUILD_CSHARP_BINDINGS=ON -DBUILD_RADIANCE=OFF -DBUILD_DOCUMENTATION=ON -DBUILD_TESTING=ON -DBUILD_PACKAGE=ON -DCMAKE_BUILD_TYPE=Release -DCPACK_BINARY_DEB=OFF -DCPACK_BINARY_IFW=ON -DCPACK_BINARY_NSIS=OFF -DCPACK_BINARY_RPM=OFF -DCPACK_BINARY_STGZ=OFF -DCPACK_BINARY_TBZ2=OFF -DCPACK_BINARY_TGZ=ON -DCPACK_BINARY_TXZ=OFF -DCPACK_BINARY_TZ=OFF -DBUILD_NUGET_PACKAGE=OFF ../`
+
+Here is an example of a debug build with the same settings as above. This is useful if using the Visual Studio debugger tools.   
+
+`cmake -G "Visual Studio 16 2019" -A x64 -DBUILD_CSHARP_BINDINGS=ON -DBUILD_RADIANCE=OFF -DBUILD_DOCUMENTATION=ON -DBUILD_TESTING=ON -DBUILD_PACKAGE=ON -DCMAKE_BUILD_TYPE=Debug -DCPACK_BINARY_DEB=OFF -DCPACK_BINARY_IFW=ON -DCPACK_BINARY_NSIS=OFF -DCPACK_BINARY_RPM=OFF -DCPACK_BINARY_STGZ=OFF -DCPACK_BINARY_TBZ2=OFF -DCPACK_BINARY_TGZ=ON -DCPACK_BINARY_TXZ=OFF -DCPACK_BINARY_TZ=OFF -DBUILD_NUGET_PACKAGE=OFF ../`
+
+Once the CMake configure step completes, you can build your target. In these cases, you can build the target `package` which builds and then uses QTIFW to build create the binary installer.  
+
+`$ cmake --build . --config Release --target package`
+
+If you want to skip the installer, you can also just build openstudio.
 
 `$ cmake --build . --config Release --target openstudio`
 
@@ -50,12 +57,15 @@ This builds just the openstudio target (skips the binary installer)
 #### Ubuntu Bionic 18.04 (primary version of Linux supported).  To install build dependencies:
 
 ```shell
-sudo apt install build-essential git cmake-curses-gui cmake-gui libssl-dev libxt-dev \
+ sudo apt install build-essential git cmake-curses-gui cmake-gui libssl-dev libxt-dev \
     libncurses5-dev libgl1-mesa-dev autoconf libexpat1-dev libpng-dev libfreetype6-dev \
     libdbus-glib-1-dev libglib2.0-dev libfontconfig1-dev libxi-dev libxrender-dev \
     libgeographic-dev libicu-dev chrpath bison libffi-dev libgdbm-dev libqdbm-dev \
     libreadline-dev libyaml-dev libharfbuzz-dev libgmp-dev patchelf python-pip
 ```
+Other dependencies: 
+* [QtIFW](https://download.qt.io/official_releases/qt-installer-framework/3.2.2/QtInstallerFramework-linux-x64.run)
+* [conan](https://conan.io/) (version 1.28 or newer)  You need to install python (install version 3 or greater) and then in a terminal run `pip install conan` or `sudo pip install conan`, and make sure that your python bin dir is in your path. After that the rest of it should be automatic.
     
 #### Ubuntu 16.04 (not recommended) 
 On Ubuntu Xenial 16.04, add a PPA that supports GCC-7 and configure to use GCC 7
@@ -106,6 +116,10 @@ sudo apt-get update
 sudo apt-get install ruby2.5 ruby2.5-dev
 ```
 
+Other 16.04 dependencies: 
+* [QtIFW](https://download.qt.io/official_releases/qt-installer-framework/3.2.2/QtInstallerFramework-linux-x64.run)
+* [conan](https://conan.io/) (version 1.28 or newer)  You need to install python (install version 3 or greater) and then in a terminal run `pip install conan` or `sudo pip install conan`, and make sure that your python bin dir is in your path. After that the rest of it should be automatic.
+
 Then you can clone the repository and run cmake setup. 
 
 e.g. That builds all and create a binary .deb installer package
@@ -119,9 +133,13 @@ e.g. That builds all and create a binary .deb installer package
 
 
 ## Mac
-Install Xcode and [CMake](https://cmake.org/download/).
+Install:
+* [Xcode](https://developer.apple.com/support/xcode/)
+* [CMake](https://cmake.org/download/).
+* [QtIFW](https://download.qt.io/official_releases/qt-installer-framework/3.2.2/QtInstallerFramework-mac-x64.dmg)
+* [conan](https://conan.io/) (version 1.28 or newer)  You need to install python (install version 3 or greater) and then in a terminal run `pip install conan` or `sudo pip install conan`, and make sure that your python bin dir is in your path. After that the rest of it should be automatic.
 
-Clone the OpenStudio repository, launch the CMake GUI, and select the source and build directories.  Configure build options and press generate.  Certain configuration options may require installation of additional dependencies, these are documented below. After generating, change directories into the build directory and run `make -j$(nproc)`.
+Clone the OpenStudio repository, launch the CMake GUI, and select the source and build directories.  Configure build options and press generate. After generating, change directories into the build directory and run `make -j$(nproc)`.
 
 `$ git clone https://github.com/NREL/OpenStudio`  
 `$ cd OpenStudio`  
@@ -129,6 +147,7 @@ Clone the OpenStudio repository, launch the CMake GUI, and select the source and
 `$ cd build `  
 `$ cmake -DCMAKE_OSX_DEPLOYMENT_TARGET=10.12 -DBUILD_TESTING=ON -DBUILD_PACKAGE=ON -DCMAKE_BUILD_TYPE=Release -DCPACK_BINARY_DEB=OFF -DCPACK_BINARY_IFW=ON -DCPACK_BINARY_NSIS=OFF -DCPACK_BINARY_RPM=OFF -DCPACK_BINARY_STGZ=OFF -DCPACK_BINARY_TBZ2=OFF -DCPACK_BINARY_TGZ=ON -DCPACK_BINARY_TXZ=OFF -DCPACK_BINARY_TZ=OFF ../`  
 `$ make -j <num_of_cores> package`  
+
 
 
 ### Building C# Bindings (Windows only)
