@@ -14,7 +14,7 @@
 
 * In openstudiocore/sketchup_plugin/openstudio/sketchup_plugin/lib/PluginManager.rb, update the energyplus_version method to return the latest version.
 
-* In openstudiocore/CMakeLists.txt update E+ version
+* In CMakeLists.txt update E+ version
 
 * Update IddFile_GTest.cpp version strings.
 
