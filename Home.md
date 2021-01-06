@@ -7,7 +7,7 @@
 ### Building OpenStudio
 * [[Information for Third Party Collaborators]]
 * [[Using OpenStudio with Git and GitHub]]
-* [[Configuring OpenStudio Build Environments]]
+* [[Configuring-OpenStudio-SDK-Build-Environments-(3.0.0-or-greater)]]
 * [[Suggested Visual Studio 2013 Configuration]]
 * [C++ Coding Standards](Cpp-Coding-Standards)
 * [[Building Additional Language Bindings]]
