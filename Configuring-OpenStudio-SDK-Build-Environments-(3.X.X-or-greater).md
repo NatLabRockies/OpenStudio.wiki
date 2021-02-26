@@ -16,7 +16,7 @@ This is the fastest, most reliable method of getting a working OpenStudio build.
 **Required**
 * [Visual Studio 2019](https://visualstudio.microsoft.com/vs/) Community (free for open source development)
 * [CMake 3.15 or greater](https://cmake.org/download/)
-* [conan](https://conan.io/) (version 1.28 or newer)  You need to install python (install version 3 or greater) and then in a terminal run `pip install conan` or `sudo pip install conan`, and make sure that your python bin dir is in your path. After that the rest of it should be automatic.
+* [conan](https://conan.io/) (version 1.33 or newer)  You need to install python (install version 3 or greater) and then in a terminal run `pip install conan` or `sudo pip install conan`, and make sure that your python bin dir is in your path. After that the rest of it should be automatic.
 
 **Optional**
 * [nuget.exe](https://www.nuget.org/downloads) This is for creating nuget packages. You can skip this if you are not planning on building this component by turning off cmake setting. `-DBUILD_NUGET_PACKAGE=OFF` 
@@ -65,7 +65,7 @@ If you want to skip the installer, you can also just build openstudio.
 ```
 Other dependencies: 
 * [QtIFW](https://download.qt.io/official_releases/qt-installer-framework/3.2.2/QtInstallerFramework-linux-x64.run)
-* [conan](https://conan.io/) (version 1.28 or newer)  You need to install python (install version 3 or greater) and then in a terminal run `pip install conan` or `sudo pip install conan`, and make sure that your python bin dir is in your path. After that the rest of it should be automatic.
+* [conan](https://conan.io/) (version 1.33 or newer)  You need to install python (install version 3 or greater) and then in a terminal run `pip install conan` or `sudo pip install conan`, and make sure that your python bin dir is in your path. After that the rest of it should be automatic.
     
 #### Ubuntu 16.04 (not recommended) 
 On Ubuntu Xenial 16.04, add a PPA that supports GCC-7 and configure to use GCC 7
@@ -118,7 +118,7 @@ sudo apt-get install ruby2.5 ruby2.5-dev
 
 Other 16.04 dependencies: 
 * [QtIFW](https://download.qt.io/official_releases/qt-installer-framework/3.2.2/QtInstallerFramework-linux-x64.run)
-* [conan](https://conan.io/) (version 1.28 or newer)  You need to install python (install version 3 or greater) and then in a terminal run `pip install conan` or `sudo pip install conan`, and make sure that your python bin dir is in your path. After that the rest of it should be automatic.
+* [conan](https://conan.io/) (version 1.33 or newer)  You need to install python (install version 3 or greater) and then in a terminal run `pip install conan` or `sudo pip install conan`, and make sure that your python bin dir is in your path. After that the rest of it should be automatic.
 
 Then you can clone the repository and run cmake setup. 
 
@@ -137,7 +137,7 @@ Install:
 * [Xcode](https://developer.apple.com/support/xcode/)
 * [CMake](https://cmake.org/download/).
 * [QtIFW](https://download.qt.io/official_releases/qt-installer-framework/3.2.2/QtInstallerFramework-mac-x64.dmg)
-* [conan](https://conan.io/) (version 1.28 or newer)  You need to install python (install version 3 or greater) and then in a terminal run `pip install conan` or `sudo pip install conan`, and make sure that your python bin dir is in your path. After that the rest of it should be automatic.
+* [conan](https://conan.io/) (version 1.33 or newer)  You need to install python (install version 3 or greater) and then in a terminal run `pip install conan` or `sudo pip install conan`, and make sure that your python bin dir is in your path. After that the rest of it should be automatic.
 
 Clone the OpenStudio repository, launch the CMake GUI, and select the source and build directories.  Configure build options and press generate. After generating, change directories into the build directory and run `make -j$(nproc)`.
 
