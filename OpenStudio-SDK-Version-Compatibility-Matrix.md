@@ -1,5 +1,6 @@
 |         | E+      | Radiance | SketchUp   | Ruby | SHA        | Released   | Gemfile |
 |---------|------------------|----------|------------|------|------------|------------|---------
+| v3.2.1  | 9.5.0   | 5.0.a.12  | [See](https://github.com/openstudiocoalition/openstudio-sketchup-plugin/wiki/OpenStudio-SketchUp-Plug-in-Wiki)       | 2.7.2| bdbdbc9da6| 2021-06-25 | [Gemfile](https://github.com/NREL/openstudio-gems/blob/v3.2.1/Gemfile) |
 | v3.2.0  | 9.5.0   | 5.0.a.12  | [See](https://github.com/openstudiocoalition/openstudio-sketchup-plugin/wiki/OpenStudio-SketchUp-Plug-in-Wiki)       | 2.7.2| e11f0a08b2| 2021-05-04 | [Gemfile](https://github.com/NREL/openstudio-gems/blob/v3.2.0/Gemfile) |
 | v3.1.0  | 9.4.0   | 5.0.a.12  | [See](https://github.com/openstudiocoalition/openstudio-sketchup-plugin/wiki/OpenStudio-SketchUp-Plug-in-Wiki)       | 2.5.5| e165090621| 2020-10-16 | [Gemfile](https://github.com/NREL/openstudio-gems/blob/v3.1.0/Gemfile) |
 | v3.0.1  | 9.3.0   | 5.0.a.12  | [See](https://github.com/openstudiocoalition/openstudio-sketchup-plugin/wiki/OpenStudio-SketchUp-Plug-in-Wiki)       | 2.5.5| 09b7c8a554| 2020-06-26 | [Gemfile](https://github.com/NREL/openstudio-gems/blob/v3.0.1/Gemfile) |
