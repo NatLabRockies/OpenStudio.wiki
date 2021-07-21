@@ -22,6 +22,8 @@
 
 * When field names change leave the field name unmodified in the Model API, but add a comment indicating the new name of the field in EnergyPlus.  See [here](https://github.com/NREL/OpenStudio/blob/c5bad04b2c03ddecf3bae3dd7d7721a56029212b/openstudiocore/src/model/ZoneHVACHighTemperatureRadiant.hpp#L62) for example.
 
+* When new objects are added to EnergyPlus but not supported by OpenStudio, or new fields are added to EnergyPlus objects, a GitHub issue may optionally be opened. These issues should be prefixed "E+ 9.3.0:".
+
 * Run regression tests in openstudio-resources, especially model simulation tests.
 
 ## Utilities
