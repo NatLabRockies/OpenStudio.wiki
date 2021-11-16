@@ -10,6 +10,7 @@
 * [[Configuring-OpenStudio-SDK-Build-Environments-(3.X.X-or-greater)]]
 * [[Suggested Visual Studio 2013 Configuration]]
 * [C++ Coding Standards](Cpp-Coding-Standards)
+* [Clang-Format-Style](Clang-Format-Style)
 * [[Building Additional Language Bindings]]
 
 ### Additional Documentation
