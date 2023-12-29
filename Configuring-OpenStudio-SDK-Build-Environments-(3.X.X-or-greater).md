@@ -15,7 +15,7 @@ This is the fastest, most reliable method of getting a working OpenStudio build.
  
 **Required**
 * [Visual Studio 2019](https://visualstudio.microsoft.com/vs/) Community (free for open source development)
-* [CMake 3.15 or greater](https://cmake.org/download/)
+* [CMake 3.20 or greater](https://cmake.org/download/)
 * [conan](https://conan.io/) (version 1.33 or newer)  You need to install python (install version 3 or greater) and then in a terminal run `pip install conan` or `sudo pip install conan`, and make sure that your python bin dir is in your path. After that the rest of it should be automatic.
 
 **Optional**
