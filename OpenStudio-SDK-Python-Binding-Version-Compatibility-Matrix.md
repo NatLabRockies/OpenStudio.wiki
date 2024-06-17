@@ -1,6 +1,11 @@
 | Platform Architecture | OpenStudio SDK Version | Python Versions        |    PyPi     | TestPypi    |
 |-----------------------|------------------------|------------------------|-------------|-------------|
-| win_amd64             | 3.7.0                  | cp37,cp38, cp39, cp310 |      X      |      X      |
+| win_amd64             | 3.8.0                  | cp37,cp38, cp39, cp310, cp311, cp312 |      X      |      X      |
+| linux_x86_64          | 3.8.0                  | py3                    |      X      |      X      |
+| linux_arm64           | 3.8.0                  | py3                    |      X      |      X      |
+| macos_x86_64          | 3.8.0                  | py3                    |      X      |      X      |
+| macosx_11_0_arm64     | 3.8.0                  | py3                    |      X      |      X      |
+| win_amd64             | 3.7.0                  | cp37,cp38, cp39, cp310, cp311 |      X      |      X      |
 | linux_x86_64          | 3.7.0                  | py3                    |      X      |      X      |
 | linux_arm64           | 3.7.0                  | py3                    |      X      |      X      |
 | macos_x86_64          | 3.7.0                  | py3                    |      X      |      X      |
