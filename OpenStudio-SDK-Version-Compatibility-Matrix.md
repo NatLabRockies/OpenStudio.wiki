@@ -1,8 +1,8 @@
 | Version   | EnergyPlus         | Radiance | SketchUp        | Ruby  | Python | SHA        | Released   | Gemfile                                                                              |
 |-----------|--------------------|----------|-----------------|-------|--------|------------|------------|--------------------------------------------------------------------------------------|
-| v3.11.0   | 25.2.0 (python312) | 5.0.a.12 | [See][sketchup] | 3.2.2 | 3.8    | 241b8abb4d | 2026-01-15 | [Gemfile](https://github.com/NREL/openstudio-gems/blob/v3.11.0/Gemfile)              |
-| v3.10.0   | 25.1.0 (python312) | 5.0.a.12 | [See][sketchup] | 3.2.2 | 3.8    | 86d7e215a1 | 2025-06-18 | [Gemfile](https://github.com/NREL/openstudio-gems/blob/v3.10.0-2/Gemfile)            |
-| v3.9.0    | 24.2.0 (python312) | 5.0.a.12 | [See][sketchup] | 3.2.2 | 3.8    | c77fbb9569 | 2024-11-14 | [Gemfile](https://github.com/NREL/openstudio-gems/blob/v3.9.0/Gemfile)               |
+| v3.11.0   | 25.2.0 (python312) | 5.0.a.12 | [See][sketchup] | 3.2.2 | 3.12   | 241b8abb4d | 2026-01-15 | [Gemfile](https://github.com/NREL/openstudio-gems/blob/v3.11.0/Gemfile)              |
+| v3.10.0   | 25.1.0 (python312) | 5.0.a.12 | [See][sketchup] | 3.2.2 | 3.12   | 86d7e215a1 | 2025-06-18 | [Gemfile](https://github.com/NREL/openstudio-gems/blob/v3.10.0-2/Gemfile)            |
+| v3.9.0    | 24.2.0 (python312) | 5.0.a.12 | [See][sketchup] | 3.2.2 | 3.12   | c77fbb9569 | 2024-11-14 | [Gemfile](https://github.com/NREL/openstudio-gems/blob/v3.9.0/Gemfile)               |
 | v3.8.0    | 24.1.0 (python38)  | 5.0.a.12 | [See][sketchup] | 3.2.2 | 3.8    | f953b6fcaf | 2024-05-20 | [Gemfile](https://github.com/NREL/openstudio-gems/blob/v3.8.0/Gemfile)               |
 | v3.7.0    | 23.2.0 (python38)  | 5.0.a.12 | [See][sketchup] | 2.7.2 | 3.8    | d5269793f1 | 2023-11-20 | [Gemfile](https://github.com/NREL/openstudio-gems/blob/v3.7.0/Gemfile)               |
 | v3.6.1    | 23.1.0 (python38)  | 5.0.a.12 | [See][sketchup] | 2.7.2 | 3.8    | bb9481519e | 2023-05-22 | [Gemfile](https://github.com/NREL/openstudio-gems/blob/v3.6.0/Gemfile)               |
